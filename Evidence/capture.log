@@ -1,0 +1,8 @@
+PASS capture ring: layouts, timestamp validity, 13 rejected buffers, 3072 forced drops, 100000 concurrent packets
+PASS synthetic capture: process scope, self-exclusion, permissions, format, silence, delivery, rollback, 256 switches, route and process loss
+Checking C ring: thread
+PASS capture ring: layouts, timestamp validity, 13 rejected buffers, 3072 forced drops, 100000 concurrent packets
+Checking C ring: address,undefined
+PASS capture ring: layouts, timestamp validity, 13 rejected buffers, 3072 forced drops, 100000 concurrent packets
+Checking Swift worker and C bridge: thread
+PASS synthetic capture: process scope, self-exclusion, permissions, format, silence, delivery, rollback, 256 switches, route and process loss

@@ -1,0 +1,21 @@
+#!/bin/zsh
+set -euo pipefail
+cd "${0:A:h:h}"
+mkdir -p .build dist
+destination="$PWD/dist/ENCORE.app"
+bundle="$PWD/.build/ENCORE.app"
+mode=(-O -whole-module-optimization)
+if [[ ${1:-} == debug ]]; then mode=(-Onone -g); fi
+clang -O2 -std=c11 -mmacosx-version-min=14.4 -c Sources/Capture/CaptureRing.c -o .build/ring.o
+swiftc -swift-version 5 -target arm64-apple-macos14.4 -module-name Encore "${mode[@]}" \
+    -import-objc-header Sources/Capture/CaptureBridge.h Sources/**/*.swift .build/ring.o -o .build/Encore
+rm -rf "$bundle"
+mkdir -p "$bundle/Contents/MacOS" "$bundle/Contents/Resources"
+cp .build/Encore "$bundle/Contents/MacOS/Encore"
+cp Packaging/Info.plist "$bundle/Contents/Info.plist"
+cp -R Resources/. "$bundle/Contents/Resources/"
+codesign --force --sign "${ENCORE_SIGN_IDENTITY:--}" --timestamp=none "$bundle"
+codesign --verify --deep --strict "$bundle"
+rm -rf "$destination"
+mv "$bundle" "$destination"
+printf '%s\n' "$destination"

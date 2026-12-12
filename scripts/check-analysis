@@ -1,0 +1,11 @@
+#!/bin/zsh
+set -euo pipefail
+cd "${0:A:h:h}"
+mkdir -p .work/analysis Evidence
+if [[ "${1:-}" == --director ]]; then
+    swiftc -swift-version 5 -O Sources/Analysis/*.swift Sources/Performance/*.swift Sources/Stage/*.swift \
+        Tests/Analysis/{Fixtures,Metrics,Soundcheck}.swift Tests/Analysis/Integration/*.swift -o .work/analysis/check-director
+    exec .work/analysis/check-director
+fi
+swiftc -swift-version 5 -O Sources/Analysis/*.swift Tests/Analysis/*.swift -o .work/analysis/check
+exec .work/analysis/check "$@"

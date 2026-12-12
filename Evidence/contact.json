@@ -1,0 +1,5565 @@
+{
+  "doubleKick" : {
+    "basic" : {
+      "byVoice" : {
+        "kick" : {
+          "expected" : 54,
+          "matches" : 42,
+          "observed" : 42,
+          "precision" : 1,
+          "recall" : 0.77800000000000002
+        }
+      },
+      "count" : 42,
+      "expected" : 54,
+      "extra" : 0,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "maxAbsoluteMs" : 9.0690000000000008,
+      "maxReachMM" : 465.56,
+      "medianAbsoluteMs" : 4.7149999999999999,
+      "medianGapMM" : 0,
+      "missed" : 12,
+      "notForecast" : {
+        "count" : 42,
+        "maxAbsoluteMs" : 9.0690000000000008,
+        "medianAbsoluteMs" : 4.7149999999999999,
+        "p95AbsoluteMs" : 8.0489999999999995,
+        "signedMeanMs" : -1.151,
+        "signedMedianMs" : -1.8580000000000001
+      },
+      "p95AbsoluteMs" : 8.0489999999999995,
+      "p95GapMM" : 0,
+      "planned" : 42,
+      "signedMeanMs" : -1.151,
+      "signedMedianMs" : -1.8580000000000001,
+      "skipped" : 10,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "causal" : {
+      "byVoice" : {
+        "kick" : {
+          "expected" : 54,
+          "matches" : 52,
+          "observed" : 53,
+          "precision" : 0.98099999999999998,
+          "recall" : 0.96299999999999997
+        }
+      },
+      "count" : 52,
+      "expected" : 54,
+      "extra" : 1,
+      "forecast" : {
+        "count" : 23,
+        "maxAbsoluteMs" : 33.695,
+        "medianAbsoluteMs" : 10.634,
+        "p95AbsoluteMs" : 32.652000000000001,
+        "signedMeanMs" : -12.912000000000001,
+        "signedMedianMs" : -10.634
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "maxAbsoluteMs" : 83.719999999999999,
+      "maxReachMM" : 465.56,
+      "medianAbsoluteMs" : 67.620000000000005,
+      "medianGapMM" : 0,
+      "missed" : 2,
+      "notForecast" : {
+        "count" : 29,
+        "maxAbsoluteMs" : 83.719999999999999,
+        "medianAbsoluteMs" : 73.424999999999997,
+        "p95AbsoluteMs" : 81.248000000000005,
+        "signedMeanMs" : 73.488,
+        "signedMedianMs" : 73.424999999999997
+      },
+      "p95AbsoluteMs" : 79.140000000000001,
+      "p95GapMM" : 0,
+      "planned" : 53,
+      "signedMeanMs" : 35.271999999999998,
+      "signedMedianMs" : 67.620000000000005,
+      "skipped" : 0,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 1,
+      "unmatchedForecasts" : 1
+    },
+    "companion" : {
+      "byVoice" : {
+        "kick" : {
+          "expected" : 54,
+          "matches" : 42,
+          "observed" : 42,
+          "precision" : 1,
+          "recall" : 0.77800000000000002
+        }
+      },
+      "count" : 42,
+      "expected" : 54,
+      "extra" : 0,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 30,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "maxAbsoluteMs" : 19.436,
+      "maxReachMM" : 465.56,
+      "medianAbsoluteMs" : 10.768000000000001,
+      "medianGapMM" : 0,
+      "missed" : 12,
+      "notForecast" : {
+        "count" : 42,
+        "maxAbsoluteMs" : 19.436,
+        "medianAbsoluteMs" : 10.768000000000001,
+        "p95AbsoluteMs" : 16.936,
+        "signedMeanMs" : -0.69699999999999995,
+        "signedMedianMs" : -0.69999999999999996
+      },
+      "p95AbsoluteMs" : 16.936,
+      "p95GapMM" : 0,
+      "planned" : 42,
+      "signedMeanMs" : -0.69699999999999995,
+      "signedMedianMs" : -0.69999999999999996,
+      "skipped" : 10,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "local" : {
+      "byVoice" : {
+        "kick" : {
+          "expected" : 54,
+          "matches" : 42,
+          "observed" : 42,
+          "precision" : 1,
+          "recall" : 0.77800000000000002
+        }
+      },
+      "count" : 42,
+      "expected" : 54,
+      "extra" : 0,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "maxAbsoluteMs" : 9.0690000000000008,
+      "maxReachMM" : 465.56,
+      "medianAbsoluteMs" : 4.7149999999999999,
+      "medianGapMM" : 0,
+      "missed" : 12,
+      "notForecast" : {
+        "count" : 42,
+        "maxAbsoluteMs" : 9.0690000000000008,
+        "medianAbsoluteMs" : 4.7149999999999999,
+        "p95AbsoluteMs" : 8.0489999999999995,
+        "signedMeanMs" : -1.151,
+        "signedMedianMs" : -1.8580000000000001
+      },
+      "p95AbsoluteMs" : 8.0489999999999995,
+      "p95GapMM" : 0,
+      "planned" : 42,
+      "signedMeanMs" : -1.151,
+      "signedMedianMs" : -1.8580000000000001,
+      "skipped" : 10,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "reactive" : {
+      "byVoice" : {
+        "kick" : {
+          "expected" : 54,
+          "matches" : 42,
+          "observed" : 42,
+          "precision" : 1,
+          "recall" : 0.77800000000000002
+        }
+      },
+      "count" : 42,
+      "expected" : 54,
+      "extra" : 0,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "maxAbsoluteMs" : 83.719999999999999,
+      "maxReachMM" : 465.56,
+      "medianAbsoluteMs" : 74.650000000000006,
+      "medianGapMM" : 0,
+      "missed" : 12,
+      "notForecast" : {
+        "count" : 42,
+        "maxAbsoluteMs" : 83.719999999999999,
+        "medianAbsoluteMs" : 74.650000000000006,
+        "p95AbsoluteMs" : 81.474999999999994,
+        "signedMeanMs" : 74.245000000000005,
+        "signedMedianMs" : 74.650000000000006
+      },
+      "p95AbsoluteMs" : 81.474999999999994,
+      "p95GapMM" : 0,
+      "planned" : 42,
+      "signedMeanMs" : 74.245000000000005,
+      "signedMedianMs" : 74.650000000000006,
+      "skipped" : 10,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    }
+  },
+  "flams" : {
+    "basic" : {
+      "byVoice" : {
+        "snare" : {
+          "expected" : 60,
+          "matches" : 57,
+          "observed" : 57,
+          "precision" : 1,
+          "recall" : 0.94999999999999996
+        },
+        "tomHigh" : {
+          "expected" : 0,
+          "matches" : 0,
+          "observed" : 1,
+          "precision" : 0,
+          "recall" : null
+        }
+      },
+      "count" : 57,
+      "expected" : 60,
+      "extra" : 1,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "maxAbsoluteMs" : 20.204999999999998,
+      "maxReachMM" : 651.07600000000002,
+      "medianAbsoluteMs" : 5.0579999999999998,
+      "medianGapMM" : 0,
+      "missed" : 3,
+      "notForecast" : {
+        "count" : 57,
+        "maxAbsoluteMs" : 20.204999999999998,
+        "medianAbsoluteMs" : 5.0579999999999998,
+        "p95AbsoluteMs" : 12.473000000000001,
+        "signedMeanMs" : 3.927,
+        "signedMedianMs" : 4.3780000000000001
+      },
+      "p95AbsoluteMs" : 12.473000000000001,
+      "p95GapMM" : 0,
+      "planned" : 58,
+      "signedMeanMs" : 3.927,
+      "signedMedianMs" : 4.3780000000000001,
+      "skipped" : 0,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "causal" : {
+      "byVoice" : {
+        "snare" : {
+          "expected" : 60,
+          "matches" : 56,
+          "observed" : 58,
+          "precision" : 0.96599999999999997,
+          "recall" : 0.93300000000000005
+        },
+        "tomHigh" : {
+          "expected" : 0,
+          "matches" : 0,
+          "observed" : 1,
+          "precision" : 0,
+          "recall" : null
+        }
+      },
+      "count" : 56,
+      "expected" : 60,
+      "extra" : 3,
+      "forecast" : {
+        "count" : 25,
+        "maxAbsoluteMs" : 40.682000000000002,
+        "medianAbsoluteMs" : 5.0579999999999998,
+        "p95AbsoluteMs" : 35.738,
+        "signedMeanMs" : 10.57,
+        "signedMedianMs" : 5.0579999999999998
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "maxAbsoluteMs" : 88.301000000000002,
+      "maxReachMM" : 520.495,
+      "medianAbsoluteMs" : 57.030999999999999,
+      "medianGapMM" : 0,
+      "missed" : 4,
+      "notForecast" : {
+        "count" : 31,
+        "maxAbsoluteMs" : 88.301000000000002,
+        "medianAbsoluteMs" : 60.975999999999999,
+        "p95AbsoluteMs" : 85.397999999999996,
+        "signedMeanMs" : 62.627000000000002,
+        "signedMedianMs" : 60.975999999999999
+      },
+      "p95AbsoluteMs" : 69.004000000000005,
+      "p95GapMM" : 0,
+      "planned" : 59,
+      "signedMeanMs" : 39.387,
+      "signedMedianMs" : 57.030999999999999,
+      "skipped" : 0,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 1,
+      "unmatchedForecasts" : 2
+    },
+    "companion" : {
+      "byVoice" : {
+        "snare" : {
+          "expected" : 60,
+          "matches" : 57,
+          "observed" : 57,
+          "precision" : 1,
+          "recall" : 0.94999999999999996
+        },
+        "tomHigh" : {
+          "expected" : 0,
+          "matches" : 0,
+          "observed" : 1,
+          "precision" : 0,
+          "recall" : null
+        }
+      },
+      "count" : 57,
+      "expected" : 60,
+      "extra" : 1,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 30,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "maxAbsoluteMs" : 22.768999999999998,
+      "maxReachMM" : 520.495,
+      "medianAbsoluteMs" : 9.0449999999999999,
+      "medianGapMM" : 0,
+      "missed" : 3,
+      "notForecast" : {
+        "count" : 57,
+        "maxAbsoluteMs" : 22.768999999999998,
+        "medianAbsoluteMs" : 9.0449999999999999,
+        "p95AbsoluteMs" : 17.484999999999999,
+        "signedMeanMs" : 4.173,
+        "signedMedianMs" : 5.5810000000000004
+      },
+      "p95AbsoluteMs" : 17.484999999999999,
+      "p95GapMM" : 0,
+      "planned" : 58,
+      "signedMeanMs" : 4.173,
+      "signedMedianMs" : 5.5810000000000004,
+      "skipped" : 0,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "local" : {
+      "byVoice" : {
+        "snare" : {
+          "expected" : 60,
+          "matches" : 57,
+          "observed" : 57,
+          "precision" : 1,
+          "recall" : 0.94999999999999996
+        },
+        "tomHigh" : {
+          "expected" : 0,
+          "matches" : 0,
+          "observed" : 1,
+          "precision" : 0,
+          "recall" : null
+        }
+      },
+      "count" : 57,
+      "expected" : 60,
+      "extra" : 1,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "maxAbsoluteMs" : 20.204999999999998,
+      "maxReachMM" : 520.495,
+      "medianAbsoluteMs" : 5.0579999999999998,
+      "medianGapMM" : 0,
+      "missed" : 3,
+      "notForecast" : {
+        "count" : 57,
+        "maxAbsoluteMs" : 20.204999999999998,
+        "medianAbsoluteMs" : 5.0579999999999998,
+        "p95AbsoluteMs" : 12.473000000000001,
+        "signedMeanMs" : 3.927,
+        "signedMedianMs" : 4.3780000000000001
+      },
+      "p95AbsoluteMs" : 12.473000000000001,
+      "p95GapMM" : 0,
+      "planned" : 58,
+      "signedMeanMs" : 3.927,
+      "signedMedianMs" : 4.3780000000000001,
+      "skipped" : 0,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "reactive" : {
+      "byVoice" : {
+        "snare" : {
+          "expected" : 60,
+          "matches" : 57,
+          "observed" : 57,
+          "precision" : 1,
+          "recall" : 0.94999999999999996
+        },
+        "tomHigh" : {
+          "expected" : 0,
+          "matches" : 0,
+          "observed" : 1,
+          "precision" : 0,
+          "recall" : null
+        }
+      },
+      "count" : 57,
+      "expected" : 60,
+      "extra" : 1,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "maxAbsoluteMs" : 70.204999999999998,
+      "maxReachMM" : 651.07600000000002,
+      "medianAbsoluteMs" : 58.753999999999998,
+      "medianGapMM" : 0,
+      "missed" : 3,
+      "notForecast" : {
+        "count" : 57,
+        "maxAbsoluteMs" : 70.204999999999998,
+        "medianAbsoluteMs" : 58.753999999999998,
+        "p95AbsoluteMs" : 68.209999999999994,
+        "signedMeanMs" : 59.482999999999997,
+        "signedMedianMs" : 58.753999999999998
+      },
+      "p95AbsoluteMs" : 68.209999999999994,
+      "p95GapMM" : 0,
+      "planned" : 58,
+      "signedMeanMs" : 59.482999999999997,
+      "signedMedianMs" : 58.753999999999998,
+      "skipped" : 0,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    }
+  },
+  "kickOnly" : {
+    "basic" : {
+      "byVoice" : {
+        "kick" : {
+          "expected" : 23,
+          "matches" : 23,
+          "observed" : 23,
+          "precision" : 1,
+          "recall" : 1
+        }
+      },
+      "count" : 23,
+      "expected" : 23,
+      "extra" : 0,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "maxAbsoluteMs" : 9.8879999999999999,
+      "maxReachMM" : 465.56,
+      "medianAbsoluteMs" : 4.0350000000000001,
+      "medianGapMM" : 0,
+      "missed" : 0,
+      "notForecast" : {
+        "count" : 23,
+        "maxAbsoluteMs" : 9.8879999999999999,
+        "medianAbsoluteMs" : 4.0350000000000001,
+        "p95AbsoluteMs" : 8.5250000000000004,
+        "signedMeanMs" : -3.855,
+        "signedMedianMs" : -4.0119999999999996
+      },
+      "p95AbsoluteMs" : 8.5250000000000004,
+      "p95GapMM" : 0,
+      "planned" : 23,
+      "signedMeanMs" : -3.855,
+      "signedMedianMs" : -4.0119999999999996,
+      "skipped" : 0,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "causal" : {
+      "byVoice" : {
+        "kick" : {
+          "expected" : 23,
+          "matches" : 23,
+          "observed" : 24,
+          "precision" : 0.95799999999999996,
+          "recall" : 1
+        }
+      },
+      "count" : 23,
+      "expected" : 23,
+      "extra" : 1,
+      "forecast" : {
+        "count" : 19,
+        "maxAbsoluteMs" : 8.5250000000000004,
+        "medianAbsoluteMs" : 4.0119999999999996,
+        "p95AbsoluteMs" : 7.9580000000000002,
+        "signedMeanMs" : -4.4729999999999999,
+        "signedMedianMs" : -4.0119999999999996
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "maxAbsoluteMs" : 78.459000000000003,
+      "maxReachMM" : 469.55799999999999,
+      "medianAbsoluteMs" : 5.1909999999999998,
+      "medianGapMM" : 0,
+      "missed" : 0,
+      "notForecast" : {
+        "count" : 4,
+        "maxAbsoluteMs" : 78.459000000000003,
+        "medianAbsoluteMs" : 77.733999999999995,
+        "p95AbsoluteMs" : 78.459000000000003,
+        "signedMeanMs" : 74.082999999999998,
+        "signedMedianMs" : 77.733999999999995
+      },
+      "p95AbsoluteMs" : 77.733999999999995,
+      "p95GapMM" : 0,
+      "planned" : 24,
+      "signedMeanMs" : 9.1890000000000001,
+      "signedMedianMs" : -3.6949999999999998,
+      "skipped" : 0,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 1,
+      "unmatchedForecasts" : 1
+    },
+    "companion" : {
+      "byVoice" : {
+        "kick" : {
+          "expected" : 23,
+          "matches" : 23,
+          "observed" : 23,
+          "precision" : 1,
+          "recall" : 1
+        }
+      },
+      "count" : 23,
+      "expected" : 23,
+      "extra" : 0,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 30,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "maxAbsoluteMs" : 18.614000000000001,
+      "maxReachMM" : 469.37700000000001,
+      "medianAbsoluteMs" : 15.105,
+      "medianGapMM" : 0,
+      "missed" : 0,
+      "notForecast" : {
+        "count" : 23,
+        "maxAbsoluteMs" : 18.614000000000001,
+        "medianAbsoluteMs" : 15.105,
+        "p95AbsoluteMs" : 17.847999999999999,
+        "signedMeanMs" : -4.4349999999999996,
+        "signedMedianMs" : -13.353999999999999
+      },
+      "p95AbsoluteMs" : 17.847999999999999,
+      "p95GapMM" : 0,
+      "planned" : 23,
+      "signedMeanMs" : -4.4349999999999996,
+      "signedMedianMs" : -13.353999999999999,
+      "skipped" : 0,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "local" : {
+      "byVoice" : {
+        "kick" : {
+          "expected" : 23,
+          "matches" : 23,
+          "observed" : 23,
+          "precision" : 1,
+          "recall" : 1
+        }
+      },
+      "count" : 23,
+      "expected" : 23,
+      "extra" : 0,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "maxAbsoluteMs" : 9.8879999999999999,
+      "maxReachMM" : 469.55799999999999,
+      "medianAbsoluteMs" : 4.0350000000000001,
+      "medianGapMM" : 0,
+      "missed" : 0,
+      "notForecast" : {
+        "count" : 23,
+        "maxAbsoluteMs" : 9.8879999999999999,
+        "medianAbsoluteMs" : 4.0350000000000001,
+        "p95AbsoluteMs" : 8.5250000000000004,
+        "signedMeanMs" : -3.855,
+        "signedMedianMs" : -4.0119999999999996
+      },
+      "p95AbsoluteMs" : 8.5250000000000004,
+      "p95GapMM" : 0,
+      "planned" : 23,
+      "signedMeanMs" : -3.855,
+      "signedMedianMs" : -4.0119999999999996,
+      "skipped" : 0,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "reactive" : {
+      "byVoice" : {
+        "kick" : {
+          "expected" : 23,
+          "matches" : 23,
+          "observed" : 23,
+          "precision" : 1,
+          "recall" : 1
+        }
+      },
+      "count" : 23,
+      "expected" : 23,
+      "extra" : 0,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "maxAbsoluteMs" : 81.950999999999993,
+      "maxReachMM" : 465.56,
+      "medianAbsoluteMs" : 77.733999999999995,
+      "medianGapMM" : 0,
+      "missed" : 0,
+      "notForecast" : {
+        "count" : 23,
+        "maxAbsoluteMs" : 81.950999999999993,
+        "medianAbsoluteMs" : 77.733999999999995,
+        "p95AbsoluteMs" : 81.430000000000007,
+        "signedMeanMs" : 75.131,
+        "signedMedianMs" : 77.733999999999995
+      },
+      "p95AbsoluteMs" : 81.430000000000007,
+      "p95GapMM" : 0,
+      "planned" : 23,
+      "signedMeanMs" : 75.131,
+      "signedMedianMs" : 77.733999999999995,
+      "skipped" : 0,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    }
+  },
+  "lastLight" : {
+    "basic" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 13,
+          "matches" : 11,
+          "observed" : 12,
+          "precision" : 0.91700000000000004,
+          "recall" : 0.84599999999999997
+        },
+        "hat" : {
+          "expected" : 162,
+          "matches" : 120,
+          "observed" : 123,
+          "precision" : 0.97599999999999998,
+          "recall" : 0.74099999999999999
+        },
+        "kick" : {
+          "expected" : 101,
+          "matches" : 91,
+          "observed" : 94,
+          "precision" : 0.96799999999999997,
+          "recall" : 0.90100000000000002
+        },
+        "openHat" : {
+          "expected" : 33,
+          "matches" : 32,
+          "observed" : 37,
+          "precision" : 0.86499999999999999,
+          "recall" : 0.96999999999999997
+        },
+        "snare" : {
+          "expected" : 92,
+          "matches" : 80,
+          "observed" : 83,
+          "precision" : 0.96399999999999997,
+          "recall" : 0.87
+        },
+        "tomHigh" : {
+          "expected" : 4,
+          "matches" : 4,
+          "observed" : 7,
+          "precision" : 0.57099999999999995,
+          "recall" : 1
+        },
+        "tomLow" : {
+          "expected" : 12,
+          "matches" : 6,
+          "observed" : 10,
+          "precision" : 0.59999999999999998,
+          "recall" : 0.5
+        }
+      },
+      "count" : 344,
+      "expected" : 417,
+      "extra" : 22,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 47,
+      "impossibleRecovery" : 7,
+      "lockedDownstrokes" : {
+        "count" : 164,
+        "maxAbsoluteMs" : 21.882999999999999,
+        "medianAbsoluteMs" : 5.4889999999999999,
+        "p95AbsoluteMs" : 12.720000000000001,
+        "signedMeanMs" : 4.0430000000000001,
+        "signedMedianMs" : 5.2169999999999996
+      },
+      "maxAbsoluteMs" : 21.882999999999999,
+      "maxReachMM" : 1518.3699999999999,
+      "medianAbsoluteMs" : 6.101,
+      "medianGapMM" : 0,
+      "missed" : 73,
+      "notForecast" : {
+        "count" : 344,
+        "maxAbsoluteMs" : 21.882999999999999,
+        "medianAbsoluteMs" : 6.101,
+        "p95AbsoluteMs" : 10.859999999999999,
+        "signedMeanMs" : 4.758,
+        "signedMedianMs" : 5.5570000000000004
+      },
+      "p95AbsoluteMs" : 10.859999999999999,
+      "p95GapMM" : 0,
+      "planned" : 366,
+      "signedMeanMs" : 4.758,
+      "signedMedianMs" : 5.5570000000000004,
+      "skipped" : 2,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "causal" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 13,
+          "matches" : 11,
+          "observed" : 11,
+          "precision" : 1,
+          "recall" : 0.84599999999999997
+        },
+        "hat" : {
+          "expected" : 162,
+          "matches" : 113,
+          "observed" : 132,
+          "precision" : 0.85599999999999998,
+          "recall" : 0.69799999999999995
+        },
+        "kick" : {
+          "expected" : 101,
+          "matches" : 94,
+          "observed" : 103,
+          "precision" : 0.91300000000000003,
+          "recall" : 0.93100000000000005
+        },
+        "openHat" : {
+          "expected" : 33,
+          "matches" : 27,
+          "observed" : 31,
+          "precision" : 0.871,
+          "recall" : 0.81799999999999995
+        },
+        "snare" : {
+          "expected" : 92,
+          "matches" : 71,
+          "observed" : 77,
+          "precision" : 0.92200000000000004,
+          "recall" : 0.77200000000000002
+        },
+        "tomHigh" : {
+          "expected" : 4,
+          "matches" : 2,
+          "observed" : 4,
+          "precision" : 0.5,
+          "recall" : 0.5
+        },
+        "tomLow" : {
+          "expected" : 12,
+          "matches" : 6,
+          "observed" : 10,
+          "precision" : 0.59999999999999998,
+          "recall" : 0.5
+        }
+      },
+      "count" : 324,
+      "expected" : 417,
+      "extra" : 44,
+      "forecast" : {
+        "count" : 123,
+        "maxAbsoluteMs" : 23.379999999999999,
+        "medianAbsoluteMs" : 5.7610000000000001,
+        "p95AbsoluteMs" : 9.0030000000000001,
+        "signedMeanMs" : 4.5330000000000004,
+        "signedMedianMs" : 5.4660000000000002
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 165,
+        "maxAbsoluteMs" : 91.747,
+        "medianAbsoluteMs" : 7.6429999999999998,
+        "p95AbsoluteMs" : 89.819999999999993,
+        "signedMeanMs" : 29.975000000000001,
+        "signedMedianMs" : 7.4619999999999997
+      },
+      "maxAbsoluteMs" : 94.331999999999994,
+      "maxReachMM" : 638.34400000000005,
+      "medianAbsoluteMs" : 69.207999999999998,
+      "medianGapMM" : 0,
+      "missed" : 93,
+      "notForecast" : {
+        "count" : 201,
+        "maxAbsoluteMs" : 94.331999999999994,
+        "medianAbsoluteMs" : 74.536000000000001,
+        "p95AbsoluteMs" : 92.313999999999993,
+        "signedMeanMs" : 77.819000000000003,
+        "signedMedianMs" : 74.536000000000001
+      },
+      "p95AbsoluteMs" : 91.793000000000006,
+      "p95GapMM" : 0,
+      "planned" : 368,
+      "signedMeanMs" : 49.997,
+      "signedMedianMs" : 69.207999999999998,
+      "skipped" : 28,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 33,
+      "unmatchedForecasts" : 26
+    },
+    "companion" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 13,
+          "matches" : 9,
+          "observed" : 10,
+          "precision" : 0.90000000000000002,
+          "recall" : 0.69199999999999995
+        },
+        "hat" : {
+          "expected" : 162,
+          "matches" : 119,
+          "observed" : 121,
+          "precision" : 0.98299999999999998,
+          "recall" : 0.73499999999999999
+        },
+        "kick" : {
+          "expected" : 101,
+          "matches" : 91,
+          "observed" : 94,
+          "precision" : 0.96799999999999997,
+          "recall" : 0.90100000000000002
+        },
+        "openHat" : {
+          "expected" : 33,
+          "matches" : 32,
+          "observed" : 37,
+          "precision" : 0.86499999999999999,
+          "recall" : 0.96999999999999997
+        },
+        "snare" : {
+          "expected" : 92,
+          "matches" : 78,
+          "observed" : 81,
+          "precision" : 0.96299999999999997,
+          "recall" : 0.84799999999999998
+        },
+        "tomHigh" : {
+          "expected" : 4,
+          "matches" : 4,
+          "observed" : 7,
+          "precision" : 0.57099999999999995,
+          "recall" : 1
+        },
+        "tomLow" : {
+          "expected" : 12,
+          "matches" : 6,
+          "observed" : 10,
+          "precision" : 0.59999999999999998,
+          "recall" : 0.5
+        }
+      },
+      "count" : 339,
+      "expected" : 417,
+      "extra" : 21,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 30,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 160,
+        "maxAbsoluteMs" : 24.170000000000002,
+        "medianAbsoluteMs" : 10.433,
+        "p95AbsoluteMs" : 13.789,
+        "signedMeanMs" : 9.1760000000000002,
+        "signedMedianMs" : 10.433
+      },
+      "maxAbsoluteMs" : 26.805,
+      "maxReachMM" : 685.50300000000004,
+      "medianAbsoluteMs" : 7.7300000000000004,
+      "medianGapMM" : 0,
+      "missed" : 78,
+      "notForecast" : {
+        "count" : 339,
+        "maxAbsoluteMs" : 26.805,
+        "medianAbsoluteMs" : 7.7300000000000004,
+        "p95AbsoluteMs" : 14.220000000000001,
+        "signedMeanMs" : 3.7029999999999998,
+        "signedMedianMs" : 5.399
+      },
+      "p95AbsoluteMs" : 14.220000000000001,
+      "p95GapMM" : 0,
+      "planned" : 360,
+      "signedMeanMs" : 3.7029999999999998,
+      "signedMedianMs" : 5.399,
+      "skipped" : 8,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "local" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 13,
+          "matches" : 9,
+          "observed" : 10,
+          "precision" : 0.90000000000000002,
+          "recall" : 0.69199999999999995
+        },
+        "hat" : {
+          "expected" : 162,
+          "matches" : 119,
+          "observed" : 121,
+          "precision" : 0.98299999999999998,
+          "recall" : 0.73499999999999999
+        },
+        "kick" : {
+          "expected" : 101,
+          "matches" : 91,
+          "observed" : 94,
+          "precision" : 0.96799999999999997,
+          "recall" : 0.90100000000000002
+        },
+        "openHat" : {
+          "expected" : 33,
+          "matches" : 32,
+          "observed" : 37,
+          "precision" : 0.86499999999999999,
+          "recall" : 0.96999999999999997
+        },
+        "snare" : {
+          "expected" : 92,
+          "matches" : 78,
+          "observed" : 81,
+          "precision" : 0.96299999999999997,
+          "recall" : 0.84799999999999998
+        },
+        "tomHigh" : {
+          "expected" : 4,
+          "matches" : 4,
+          "observed" : 7,
+          "precision" : 0.57099999999999995,
+          "recall" : 1
+        },
+        "tomLow" : {
+          "expected" : 12,
+          "matches" : 6,
+          "observed" : 10,
+          "precision" : 0.59999999999999998,
+          "recall" : 0.5
+        }
+      },
+      "count" : 339,
+      "expected" : 417,
+      "extra" : 21,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 160,
+        "maxAbsoluteMs" : 21.882999999999999,
+        "medianAbsoluteMs" : 5.5110000000000001,
+        "p95AbsoluteMs" : 12.720000000000001,
+        "signedMeanMs" : 4.0640000000000001,
+        "signedMedianMs" : 5.2169999999999996
+      },
+      "maxAbsoluteMs" : 21.882999999999999,
+      "maxReachMM" : 685.49000000000001,
+      "medianAbsoluteMs" : 6.1239999999999997,
+      "medianGapMM" : 0,
+      "missed" : 78,
+      "notForecast" : {
+        "count" : 339,
+        "maxAbsoluteMs" : 21.882999999999999,
+        "medianAbsoluteMs" : 6.1239999999999997,
+        "p95AbsoluteMs" : 10.859999999999999,
+        "signedMeanMs" : 4.7789999999999999,
+        "signedMedianMs" : 5.5570000000000004
+      },
+      "p95AbsoluteMs" : 10.859999999999999,
+      "p95GapMM" : 0,
+      "planned" : 360,
+      "signedMeanMs" : 4.7789999999999999,
+      "signedMedianMs" : 5.5570000000000004,
+      "skipped" : 8,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "reactive" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 13,
+          "matches" : 11,
+          "observed" : 12,
+          "precision" : 0.91700000000000004,
+          "recall" : 0.84599999999999997
+        },
+        "hat" : {
+          "expected" : 162,
+          "matches" : 120,
+          "observed" : 123,
+          "precision" : 0.97599999999999998,
+          "recall" : 0.74099999999999999
+        },
+        "kick" : {
+          "expected" : 101,
+          "matches" : 91,
+          "observed" : 94,
+          "precision" : 0.96799999999999997,
+          "recall" : 0.90100000000000002
+        },
+        "openHat" : {
+          "expected" : 33,
+          "matches" : 32,
+          "observed" : 37,
+          "precision" : 0.86499999999999999,
+          "recall" : 0.96999999999999997
+        },
+        "snare" : {
+          "expected" : 92,
+          "matches" : 80,
+          "observed" : 83,
+          "precision" : 0.96399999999999997,
+          "recall" : 0.87
+        },
+        "tomHigh" : {
+          "expected" : 4,
+          "matches" : 4,
+          "observed" : 7,
+          "precision" : 0.57099999999999995,
+          "recall" : 1
+        },
+        "tomLow" : {
+          "expected" : 12,
+          "matches" : 6,
+          "observed" : 10,
+          "precision" : 0.59999999999999998,
+          "recall" : 0.5
+        }
+      },
+      "count" : 344,
+      "expected" : 417,
+      "extra" : 22,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 52,
+      "impossibleRecovery" : 4,
+      "lockedDownstrokes" : {
+        "count" : 164,
+        "maxAbsoluteMs" : 92.337000000000003,
+        "medianAbsoluteMs" : 73.221000000000004,
+        "p95AbsoluteMs" : 91.566000000000003,
+        "signedMeanMs" : 75.385000000000005,
+        "signedMedianMs" : 73.221000000000004
+      },
+      "maxAbsoluteMs" : 94.331999999999994,
+      "maxReachMM" : 1523.7349999999999,
+      "medianAbsoluteMs" : 74.195999999999998,
+      "medianGapMM" : 0,
+      "missed" : 73,
+      "notForecast" : {
+        "count" : 344,
+        "maxAbsoluteMs" : 94.331999999999994,
+        "medianAbsoluteMs" : 74.195999999999998,
+        "p95AbsoluteMs" : 92.313999999999993,
+        "signedMeanMs" : 77.189999999999998,
+        "signedMedianMs" : 74.195999999999998
+      },
+      "p95AbsoluteMs" : 92.313999999999993,
+      "p95GapMM" : 0,
+      "planned" : 366,
+      "signedMeanMs" : 77.189999999999998,
+      "signedMedianMs" : 74.195999999999998,
+      "skipped" : 2,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    }
+  },
+  "masked" : {
+    "basic" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 10,
+          "matches" : 9,
+          "observed" : 9,
+          "precision" : 1,
+          "recall" : 0.90000000000000002
+        },
+        "hat" : {
+          "expected" : 20,
+          "matches" : 14,
+          "observed" : 14,
+          "precision" : 1,
+          "recall" : 0.69999999999999996
+        },
+        "kick" : {
+          "expected" : 20,
+          "matches" : 19,
+          "observed" : 28,
+          "precision" : 0.67900000000000005,
+          "recall" : 0.94999999999999996
+        },
+        "openHat" : {
+          "expected" : 0,
+          "matches" : 0,
+          "observed" : 18,
+          "precision" : 0,
+          "recall" : null
+        },
+        "snare" : {
+          "expected" : 29,
+          "matches" : 12,
+          "observed" : 12,
+          "precision" : 1,
+          "recall" : 0.41399999999999998
+        },
+        "tomHigh" : {
+          "expected" : 29,
+          "matches" : 2,
+          "observed" : 5,
+          "precision" : 0.40000000000000002,
+          "recall" : 0.069000000000000006
+        },
+        "tomLow" : {
+          "expected" : 28,
+          "matches" : 0,
+          "observed" : 0,
+          "precision" : null,
+          "recall" : 0
+        }
+      },
+      "count" : 56,
+      "expected" : 136,
+      "extra" : 30,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 23,
+      "impossibleRecovery" : 1,
+      "lockedDownstrokes" : {
+        "count" : 34,
+        "maxAbsoluteMs" : 13.946,
+        "medianAbsoluteMs" : 4.7999999999999998,
+        "p95AbsoluteMs" : 9.7170000000000005,
+        "signedMeanMs" : 1.8440000000000001,
+        "signedMedianMs" : 2.2170000000000001
+      },
+      "maxAbsoluteMs" : 13.946,
+      "maxReachMM" : 1494.614,
+      "medianAbsoluteMs" : 4.117,
+      "medianGapMM" : 0,
+      "missed" : 80,
+      "notForecast" : {
+        "count" : 56,
+        "maxAbsoluteMs" : 13.946,
+        "medianAbsoluteMs" : 4.117,
+        "p95AbsoluteMs" : 10.487,
+        "signedMeanMs" : 1.992,
+        "signedMedianMs" : 1.988
+      },
+      "p95AbsoluteMs" : 10.487,
+      "p95GapMM" : 0,
+      "planned" : 86,
+      "signedMeanMs" : 1.992,
+      "signedMedianMs" : 1.988,
+      "skipped" : 0,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "causal" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 10,
+          "matches" : 9,
+          "observed" : 9,
+          "precision" : 1,
+          "recall" : 0.90000000000000002
+        },
+        "hat" : {
+          "expected" : 20,
+          "matches" : 14,
+          "observed" : 14,
+          "precision" : 1,
+          "recall" : 0.69999999999999996
+        },
+        "kick" : {
+          "expected" : 20,
+          "matches" : 20,
+          "observed" : 33,
+          "precision" : 0.60599999999999998,
+          "recall" : 1
+        },
+        "openHat" : {
+          "expected" : 0,
+          "matches" : 0,
+          "observed" : 16,
+          "precision" : 0,
+          "recall" : null
+        },
+        "snare" : {
+          "expected" : 29,
+          "matches" : 13,
+          "observed" : 14,
+          "precision" : 0.92900000000000005,
+          "recall" : 0.44800000000000001
+        },
+        "tomHigh" : {
+          "expected" : 29,
+          "matches" : 2,
+          "observed" : 5,
+          "precision" : 0.40000000000000002,
+          "recall" : 0.069000000000000006
+        },
+        "tomLow" : {
+          "expected" : 28,
+          "matches" : 0,
+          "observed" : 0,
+          "precision" : null,
+          "recall" : 0
+        }
+      },
+      "count" : 58,
+      "expected" : 136,
+      "extra" : 33,
+      "forecast" : {
+        "count" : 16,
+        "maxAbsoluteMs" : 11.592000000000001,
+        "medianAbsoluteMs" : 5.7629999999999999,
+        "p95AbsoluteMs" : 9.8040000000000003,
+        "signedMeanMs" : 2.6629999999999998,
+        "signedMedianMs" : 4.0919999999999996
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 36,
+        "maxAbsoluteMs" : 91.174999999999997,
+        "medianAbsoluteMs" : 53.883000000000003,
+        "p95AbsoluteMs" : 87.424999999999997,
+        "signedMeanMs" : 39.683,
+        "signedMedianMs" : 53.883000000000003
+      },
+      "maxAbsoluteMs" : 99.632999999999996,
+      "maxReachMM" : 638.68100000000004,
+      "medianAbsoluteMs" : 70.111999999999995,
+      "medianGapMM" : 0,
+      "missed" : 78,
+      "notForecast" : {
+        "count" : 42,
+        "maxAbsoluteMs" : 99.632999999999996,
+        "medianAbsoluteMs" : 80.611999999999995,
+        "p95AbsoluteMs" : 97.278999999999996,
+        "signedMeanMs" : 78.209999999999994,
+        "signedMedianMs" : 80.611999999999995
+      },
+      "p95AbsoluteMs" : 96.820999999999998,
+      "p95GapMM" : 0,
+      "planned" : 91,
+      "signedMeanMs" : 57.369999999999997,
+      "signedMedianMs" : 70.111999999999995,
+      "skipped" : 2,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 7,
+      "unmatchedForecasts" : 8
+    },
+    "companion" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 10,
+          "matches" : 9,
+          "observed" : 9,
+          "precision" : 1,
+          "recall" : 0.90000000000000002
+        },
+        "hat" : {
+          "expected" : 20,
+          "matches" : 14,
+          "observed" : 14,
+          "precision" : 1,
+          "recall" : 0.69999999999999996
+        },
+        "kick" : {
+          "expected" : 20,
+          "matches" : 19,
+          "observed" : 28,
+          "precision" : 0.67900000000000005,
+          "recall" : 0.94999999999999996
+        },
+        "openHat" : {
+          "expected" : 0,
+          "matches" : 0,
+          "observed" : 18,
+          "precision" : 0,
+          "recall" : null
+        },
+        "snare" : {
+          "expected" : 29,
+          "matches" : 12,
+          "observed" : 12,
+          "precision" : 1,
+          "recall" : 0.41399999999999998
+        },
+        "tomHigh" : {
+          "expected" : 29,
+          "matches" : 2,
+          "observed" : 5,
+          "precision" : 0.40000000000000002,
+          "recall" : 0.069000000000000006
+        },
+        "tomLow" : {
+          "expected" : 28,
+          "matches" : 0,
+          "observed" : 0,
+          "precision" : null,
+          "recall" : 0
+        }
+      },
+      "count" : 56,
+      "expected" : 136,
+      "extra" : 30,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 30,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 34,
+        "maxAbsoluteMs" : 25.975000000000001,
+        "medianAbsoluteMs" : 7.2039999999999997,
+        "p95AbsoluteMs" : 17.995999999999999,
+        "signedMeanMs" : 2.649,
+        "signedMedianMs" : 2.496
+      },
+      "maxAbsoluteMs" : 25.975000000000001,
+      "maxReachMM" : 638.46000000000004,
+      "medianAbsoluteMs" : 7.5670000000000002,
+      "medianGapMM" : 0,
+      "missed" : 80,
+      "notForecast" : {
+        "count" : 56,
+        "maxAbsoluteMs" : 25.975000000000001,
+        "medianAbsoluteMs" : 7.5670000000000002,
+        "p95AbsoluteMs" : 19.058,
+        "signedMeanMs" : 3.3399999999999999,
+        "signedMedianMs" : 2.496
+      },
+      "p95AbsoluteMs" : 19.058,
+      "p95GapMM" : 0,
+      "planned" : 86,
+      "signedMeanMs" : 3.3399999999999999,
+      "signedMedianMs" : 2.496,
+      "skipped" : 0,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "local" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 10,
+          "matches" : 9,
+          "observed" : 9,
+          "precision" : 1,
+          "recall" : 0.90000000000000002
+        },
+        "hat" : {
+          "expected" : 20,
+          "matches" : 14,
+          "observed" : 14,
+          "precision" : 1,
+          "recall" : 0.69999999999999996
+        },
+        "kick" : {
+          "expected" : 20,
+          "matches" : 19,
+          "observed" : 28,
+          "precision" : 0.67900000000000005,
+          "recall" : 0.94999999999999996
+        },
+        "openHat" : {
+          "expected" : 0,
+          "matches" : 0,
+          "observed" : 18,
+          "precision" : 0,
+          "recall" : null
+        },
+        "snare" : {
+          "expected" : 29,
+          "matches" : 12,
+          "observed" : 12,
+          "precision" : 1,
+          "recall" : 0.41399999999999998
+        },
+        "tomHigh" : {
+          "expected" : 29,
+          "matches" : 2,
+          "observed" : 5,
+          "precision" : 0.40000000000000002,
+          "recall" : 0.069000000000000006
+        },
+        "tomLow" : {
+          "expected" : 28,
+          "matches" : 0,
+          "observed" : 0,
+          "precision" : null,
+          "recall" : 0
+        }
+      },
+      "count" : 56,
+      "expected" : 136,
+      "extra" : 30,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 34,
+        "maxAbsoluteMs" : 13.946,
+        "medianAbsoluteMs" : 4.7999999999999998,
+        "p95AbsoluteMs" : 9.7170000000000005,
+        "signedMeanMs" : 1.8440000000000001,
+        "signedMedianMs" : 2.2170000000000001
+      },
+      "maxAbsoluteMs" : 13.946,
+      "maxReachMM" : 638.73699999999997,
+      "medianAbsoluteMs" : 4.117,
+      "medianGapMM" : 0,
+      "missed" : 80,
+      "notForecast" : {
+        "count" : 56,
+        "maxAbsoluteMs" : 13.946,
+        "medianAbsoluteMs" : 4.117,
+        "p95AbsoluteMs" : 10.487,
+        "signedMeanMs" : 1.992,
+        "signedMedianMs" : 1.988
+      },
+      "p95AbsoluteMs" : 10.487,
+      "p95GapMM" : 0,
+      "planned" : 86,
+      "signedMeanMs" : 1.992,
+      "signedMedianMs" : 1.988,
+      "skipped" : 0,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "reactive" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 10,
+          "matches" : 9,
+          "observed" : 9,
+          "precision" : 1,
+          "recall" : 0.90000000000000002
+        },
+        "hat" : {
+          "expected" : 20,
+          "matches" : 14,
+          "observed" : 14,
+          "precision" : 1,
+          "recall" : 0.69999999999999996
+        },
+        "kick" : {
+          "expected" : 20,
+          "matches" : 19,
+          "observed" : 28,
+          "precision" : 0.67900000000000005,
+          "recall" : 0.94999999999999996
+        },
+        "openHat" : {
+          "expected" : 0,
+          "matches" : 0,
+          "observed" : 18,
+          "precision" : 0,
+          "recall" : null
+        },
+        "snare" : {
+          "expected" : 29,
+          "matches" : 12,
+          "observed" : 12,
+          "precision" : 1,
+          "recall" : 0.41399999999999998
+        },
+        "tomHigh" : {
+          "expected" : 29,
+          "matches" : 2,
+          "observed" : 5,
+          "precision" : 0.40000000000000002,
+          "recall" : 0.069000000000000006
+        },
+        "tomLow" : {
+          "expected" : 28,
+          "matches" : 0,
+          "observed" : 0,
+          "precision" : null,
+          "recall" : 0
+        }
+      },
+      "count" : 56,
+      "expected" : 136,
+      "extra" : 30,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 53,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 34,
+        "maxAbsoluteMs" : 91.174999999999997,
+        "medianAbsoluteMs" : 72.632999999999996,
+        "p95AbsoluteMs" : 87.424999999999997,
+        "signedMeanMs" : 70.962000000000003,
+        "signedMedianMs" : 72.632999999999996
+      },
+      "maxAbsoluteMs" : 99.632999999999996,
+      "maxReachMM" : 1512.0540000000001,
+      "medianAbsoluteMs" : 78.257999999999996,
+      "medianGapMM" : 0,
+      "missed" : 80,
+      "notForecast" : {
+        "count" : 56,
+        "maxAbsoluteMs" : 99.632999999999996,
+        "medianAbsoluteMs" : 78.257999999999996,
+        "p95AbsoluteMs" : 96.820999999999998,
+        "signedMeanMs" : 76.992000000000004,
+        "signedMedianMs" : 78.257999999999996
+      },
+      "p95AbsoluteMs" : 96.820999999999998,
+      "p95GapMM" : 0,
+      "planned" : 86,
+      "signedMeanMs" : 76.992000000000004,
+      "signedMedianMs" : 78.257999999999996,
+      "skipped" : 0,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    }
+  },
+  "maximumMatchMs" : 126,
+  "offbeats" : {
+    "basic" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 4,
+          "matches" : 4,
+          "observed" : 4,
+          "precision" : 1,
+          "recall" : 1
+        },
+        "hat" : {
+          "expected" : 60,
+          "matches" : 44,
+          "observed" : 44,
+          "precision" : 1,
+          "recall" : 0.73299999999999998
+        },
+        "kick" : {
+          "expected" : 38,
+          "matches" : 35,
+          "observed" : 37,
+          "precision" : 0.94599999999999995,
+          "recall" : 0.92100000000000004
+        },
+        "openHat" : {
+          "expected" : 6,
+          "matches" : 6,
+          "observed" : 8,
+          "precision" : 0.75,
+          "recall" : 1
+        },
+        "snare" : {
+          "expected" : 30,
+          "matches" : 27,
+          "observed" : 27,
+          "precision" : 1,
+          "recall" : 0.90000000000000002
+        }
+      },
+      "count" : 116,
+      "expected" : 138,
+      "extra" : 4,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 46,
+        "maxAbsoluteMs" : 14.443,
+        "medianAbsoluteMs" : 4.6950000000000003,
+        "p95AbsoluteMs" : 9.1170000000000009,
+        "signedMeanMs" : -0.76000000000000001,
+        "signedMedianMs" : -0.70199999999999996
+      },
+      "maxAbsoluteMs" : 14.443,
+      "maxReachMM" : 637.83699999999999,
+      "medianAbsoluteMs" : 4.2839999999999998,
+      "medianGapMM" : 0,
+      "missed" : 22,
+      "notForecast" : {
+        "count" : 116,
+        "maxAbsoluteMs" : 14.443,
+        "medianAbsoluteMs" : 4.2839999999999998,
+        "p95AbsoluteMs" : 10.183,
+        "signedMeanMs" : 0.53300000000000003,
+        "signedMedianMs" : 0.31900000000000001
+      },
+      "p95AbsoluteMs" : 10.183,
+      "p95GapMM" : 0,
+      "planned" : 120,
+      "signedMeanMs" : 0.53300000000000003,
+      "signedMedianMs" : 0.31900000000000001,
+      "skipped" : 0,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "causal" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 4,
+          "matches" : 4,
+          "observed" : 4,
+          "precision" : 1,
+          "recall" : 1
+        },
+        "hat" : {
+          "expected" : 60,
+          "matches" : 44,
+          "observed" : 53,
+          "precision" : 0.82999999999999996,
+          "recall" : 0.73299999999999998
+        },
+        "kick" : {
+          "expected" : 38,
+          "matches" : 31,
+          "observed" : 40,
+          "precision" : 0.77500000000000002,
+          "recall" : 0.81599999999999995
+        },
+        "openHat" : {
+          "expected" : 6,
+          "matches" : 0,
+          "observed" : 0,
+          "precision" : null,
+          "recall" : 0
+        },
+        "snare" : {
+          "expected" : 30,
+          "matches" : 27,
+          "observed" : 28,
+          "precision" : 0.96399999999999997,
+          "recall" : 0.90000000000000002
+        }
+      },
+      "count" : 106,
+      "expected" : 138,
+      "extra" : 19,
+      "forecast" : {
+        "count" : 49,
+        "maxAbsoluteMs" : 18.617999999999999,
+        "medianAbsoluteMs" : 4.4210000000000003,
+        "p95AbsoluteMs" : 12.516,
+        "signedMeanMs" : 2.718,
+        "signedMedianMs" : 3.2440000000000002
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 46,
+        "maxAbsoluteMs" : 89.049000000000007,
+        "medianAbsoluteMs" : 64.650000000000006,
+        "p95AbsoluteMs" : 80.545000000000002,
+        "signedMeanMs" : 41.631,
+        "signedMedianMs" : 64.650000000000006
+      },
+      "maxAbsoluteMs" : 89.774000000000001,
+      "maxReachMM" : 637.90999999999997,
+      "medianAbsoluteMs" : 60.954000000000001,
+      "medianGapMM" : 0,
+      "missed" : 32,
+      "notForecast" : {
+        "count" : 57,
+        "maxAbsoluteMs" : 89.774000000000001,
+        "medianAbsoluteMs" : 74.739999999999995,
+        "p95AbsoluteMs" : 89.049000000000007,
+        "signedMeanMs" : 73.981999999999999,
+        "signedMedianMs" : 74.739999999999995
+      },
+      "p95AbsoluteMs" : 85.216999999999999,
+      "p95GapMM" : 0,
+      "planned" : 125,
+      "signedMeanMs" : 41.039000000000001,
+      "signedMedianMs" : 60.954000000000001,
+      "skipped" : 8,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 19,
+      "unmatchedForecasts" : 17
+    },
+    "companion" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 4,
+          "matches" : 4,
+          "observed" : 4,
+          "precision" : 1,
+          "recall" : 1
+        },
+        "hat" : {
+          "expected" : 60,
+          "matches" : 43,
+          "observed" : 43,
+          "precision" : 1,
+          "recall" : 0.71699999999999997
+        },
+        "kick" : {
+          "expected" : 38,
+          "matches" : 35,
+          "observed" : 37,
+          "precision" : 0.94599999999999995,
+          "recall" : 0.92100000000000004
+        },
+        "openHat" : {
+          "expected" : 6,
+          "matches" : 6,
+          "observed" : 8,
+          "precision" : 0.75,
+          "recall" : 1
+        },
+        "snare" : {
+          "expected" : 30,
+          "matches" : 27,
+          "observed" : 27,
+          "precision" : 1,
+          "recall" : 0.90000000000000002
+        }
+      },
+      "count" : 115,
+      "expected" : 138,
+      "extra" : 4,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 30,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 46,
+        "maxAbsoluteMs" : 17.507999999999999,
+        "medianAbsoluteMs" : 10.138999999999999,
+        "p95AbsoluteMs" : 16.710000000000001,
+        "signedMeanMs" : -0.61599999999999999,
+        "signedMedianMs" : -0.45100000000000001
+      },
+      "maxAbsoluteMs" : 24.356000000000002,
+      "maxReachMM" : 637.53399999999999,
+      "medianAbsoluteMs" : 8.2059999999999995,
+      "medianGapMM" : 0,
+      "missed" : 23,
+      "notForecast" : {
+        "count" : 115,
+        "maxAbsoluteMs" : 24.356000000000002,
+        "medianAbsoluteMs" : 8.2059999999999995,
+        "p95AbsoluteMs" : 16.692,
+        "signedMeanMs" : 0.62,
+        "signedMedianMs" : 0.79600000000000004
+      },
+      "p95AbsoluteMs" : 16.692,
+      "p95GapMM" : 0,
+      "planned" : 119,
+      "signedMeanMs" : 0.62,
+      "signedMedianMs" : 0.79600000000000004,
+      "skipped" : 1,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "local" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 4,
+          "matches" : 4,
+          "observed" : 4,
+          "precision" : 1,
+          "recall" : 1
+        },
+        "hat" : {
+          "expected" : 60,
+          "matches" : 43,
+          "observed" : 43,
+          "precision" : 1,
+          "recall" : 0.71699999999999997
+        },
+        "kick" : {
+          "expected" : 38,
+          "matches" : 35,
+          "observed" : 37,
+          "precision" : 0.94599999999999995,
+          "recall" : 0.92100000000000004
+        },
+        "openHat" : {
+          "expected" : 6,
+          "matches" : 6,
+          "observed" : 8,
+          "precision" : 0.75,
+          "recall" : 1
+        },
+        "snare" : {
+          "expected" : 30,
+          "matches" : 27,
+          "observed" : 27,
+          "precision" : 1,
+          "recall" : 0.90000000000000002
+        }
+      },
+      "count" : 115,
+      "expected" : 138,
+      "extra" : 4,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 46,
+        "maxAbsoluteMs" : 14.443,
+        "medianAbsoluteMs" : 4.6950000000000003,
+        "p95AbsoluteMs" : 9.1170000000000009,
+        "signedMeanMs" : -0.76000000000000001,
+        "signedMedianMs" : -0.70199999999999996
+      },
+      "maxAbsoluteMs" : 14.443,
+      "maxReachMM" : 637.83699999999999,
+      "medianAbsoluteMs" : 4.1280000000000001,
+      "medianGapMM" : 0,
+      "missed" : 23,
+      "notForecast" : {
+        "count" : 115,
+        "maxAbsoluteMs" : 14.443,
+        "medianAbsoluteMs" : 4.1280000000000001,
+        "p95AbsoluteMs" : 10.183,
+        "signedMeanMs" : 0.47599999999999998,
+        "signedMedianMs" : 0.251
+      },
+      "p95AbsoluteMs" : 10.183,
+      "p95GapMM" : 0,
+      "planned" : 119,
+      "signedMeanMs" : 0.47599999999999998,
+      "signedMedianMs" : 0.251,
+      "skipped" : 1,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "reactive" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 4,
+          "matches" : 4,
+          "observed" : 4,
+          "precision" : 1,
+          "recall" : 1
+        },
+        "hat" : {
+          "expected" : 60,
+          "matches" : 44,
+          "observed" : 44,
+          "precision" : 1,
+          "recall" : 0.73299999999999998
+        },
+        "kick" : {
+          "expected" : 38,
+          "matches" : 35,
+          "observed" : 37,
+          "precision" : 0.94599999999999995,
+          "recall" : 0.92100000000000004
+        },
+        "openHat" : {
+          "expected" : 6,
+          "matches" : 6,
+          "observed" : 8,
+          "precision" : 0.75,
+          "recall" : 1
+        },
+        "snare" : {
+          "expected" : 30,
+          "matches" : 27,
+          "observed" : 27,
+          "precision" : 1,
+          "recall" : 0.90000000000000002
+        }
+      },
+      "count" : 116,
+      "expected" : 138,
+      "extra" : 4,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 46,
+        "maxAbsoluteMs" : 89.049000000000007,
+        "medianAbsoluteMs" : 65.965000000000003,
+        "p95AbsoluteMs" : 80.545000000000002,
+        "signedMeanMs" : 65.543999999999997,
+        "signedMedianMs" : 65.965000000000003
+      },
+      "maxAbsoluteMs" : 95.578999999999994,
+      "maxReachMM" : 637.90999999999997,
+      "medianAbsoluteMs" : 76.576999999999998,
+      "medianGapMM" : 0,
+      "missed" : 22,
+      "notForecast" : {
+        "count" : 116,
+        "maxAbsoluteMs" : 95.578999999999994,
+        "medianAbsoluteMs" : 76.576999999999998,
+        "p95AbsoluteMs" : 89.774000000000001,
+        "signedMeanMs" : 73.808999999999997,
+        "signedMedianMs" : 76.576999999999998
+      },
+      "p95AbsoluteMs" : 89.774000000000001,
+      "p95GapMM" : 0,
+      "planned" : 120,
+      "signedMeanMs" : 73.808999999999997,
+      "signedMedianMs" : 76.576999999999998,
+      "skipped" : 0,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    }
+  },
+  "packetFrames" : 512,
+  "roll" : {
+    "basic" : {
+      "byVoice" : {
+        "hat" : {
+          "expected" : 0,
+          "matches" : 0,
+          "observed" : 6,
+          "precision" : 0,
+          "recall" : null
+        },
+        "snare" : {
+          "expected" : 162,
+          "matches" : 143,
+          "observed" : 143,
+          "precision" : 1,
+          "recall" : 0.88300000000000001
+        },
+        "tomHigh" : {
+          "expected" : 0,
+          "matches" : 0,
+          "observed" : 5,
+          "precision" : 0,
+          "recall" : null
+        }
+      },
+      "count" : 143,
+      "expected" : 162,
+      "extra" : 11,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 11,
+      "impossibleRecovery" : 11,
+      "lockedDownstrokes" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "maxAbsoluteMs" : 20.454999999999998,
+      "maxReachMM" : 1531.2660000000001,
+      "medianAbsoluteMs" : 5.5339999999999998,
+      "medianGapMM" : 0,
+      "missed" : 19,
+      "notForecast" : {
+        "count" : 143,
+        "maxAbsoluteMs" : 20.454999999999998,
+        "medianAbsoluteMs" : 5.5339999999999998,
+        "p95AbsoluteMs" : 13.696999999999999,
+        "signedMeanMs" : 5.1849999999999996,
+        "signedMedianMs" : 5.3300000000000001
+      },
+      "p95AbsoluteMs" : 13.696999999999999,
+      "p95GapMM" : 0,
+      "planned" : 154,
+      "signedMeanMs" : 5.1849999999999996,
+      "signedMedianMs" : 5.3300000000000001,
+      "skipped" : 4,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "causal" : {
+      "byVoice" : {
+        "hat" : {
+          "expected" : 0,
+          "matches" : 0,
+          "observed" : 3,
+          "precision" : 0,
+          "recall" : null
+        },
+        "snare" : {
+          "expected" : 162,
+          "matches" : 139,
+          "observed" : 139,
+          "precision" : 1,
+          "recall" : 0.85799999999999998
+        },
+        "tomHigh" : {
+          "expected" : 0,
+          "matches" : 0,
+          "observed" : 6,
+          "precision" : 0,
+          "recall" : null
+        }
+      },
+      "count" : 139,
+      "expected" : 162,
+      "extra" : 9,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "maxAbsoluteMs" : 74.105999999999995,
+      "maxReachMM" : 520.495,
+      "medianAbsoluteMs" : 62.496000000000002,
+      "medianGapMM" : 0,
+      "missed" : 23,
+      "notForecast" : {
+        "count" : 139,
+        "maxAbsoluteMs" : 74.105999999999995,
+        "medianAbsoluteMs" : 62.496000000000002,
+        "p95AbsoluteMs" : 71.451999999999998,
+        "signedMeanMs" : 62.509,
+        "signedMedianMs" : 62.496000000000002
+      },
+      "p95AbsoluteMs" : 71.451999999999998,
+      "p95GapMM" : 0,
+      "planned" : 148,
+      "signedMeanMs" : 62.509,
+      "signedMedianMs" : 62.496000000000002,
+      "skipped" : 10,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "companion" : {
+      "byVoice" : {
+        "hat" : {
+          "expected" : 0,
+          "matches" : 0,
+          "observed" : 1,
+          "precision" : 0,
+          "recall" : null
+        },
+        "snare" : {
+          "expected" : 162,
+          "matches" : 143,
+          "observed" : 143,
+          "precision" : 1,
+          "recall" : 0.88300000000000001
+        },
+        "tomHigh" : {
+          "expected" : 0,
+          "matches" : 0,
+          "observed" : 5,
+          "precision" : 0,
+          "recall" : null
+        }
+      },
+      "count" : 143,
+      "expected" : 162,
+      "extra" : 6,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 30,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "maxAbsoluteMs" : 28.279,
+      "maxReachMM" : 563.447,
+      "medianAbsoluteMs" : 8.8230000000000004,
+      "medianGapMM" : 0,
+      "missed" : 19,
+      "notForecast" : {
+        "count" : 143,
+        "maxAbsoluteMs" : 28.279,
+        "medianAbsoluteMs" : 8.8230000000000004,
+        "p95AbsoluteMs" : 20.047999999999998,
+        "signedMeanMs" : 3.875,
+        "signedMedianMs" : 4.0389999999999997
+      },
+      "p95AbsoluteMs" : 20.047999999999998,
+      "p95GapMM" : 0,
+      "planned" : 149,
+      "signedMeanMs" : 3.875,
+      "signedMedianMs" : 4.0389999999999997,
+      "skipped" : 9,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "local" : {
+      "byVoice" : {
+        "hat" : {
+          "expected" : 0,
+          "matches" : 0,
+          "observed" : 1,
+          "precision" : 0,
+          "recall" : null
+        },
+        "snare" : {
+          "expected" : 162,
+          "matches" : 143,
+          "observed" : 143,
+          "precision" : 1,
+          "recall" : 0.88300000000000001
+        },
+        "tomHigh" : {
+          "expected" : 0,
+          "matches" : 0,
+          "observed" : 5,
+          "precision" : 0,
+          "recall" : null
+        }
+      },
+      "count" : 143,
+      "expected" : 162,
+      "extra" : 6,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "maxAbsoluteMs" : 20.454999999999998,
+      "maxReachMM" : 573.81899999999996,
+      "medianAbsoluteMs" : 5.5339999999999998,
+      "medianGapMM" : 0,
+      "missed" : 19,
+      "notForecast" : {
+        "count" : 143,
+        "maxAbsoluteMs" : 20.454999999999998,
+        "medianAbsoluteMs" : 5.5339999999999998,
+        "p95AbsoluteMs" : 13.696999999999999,
+        "signedMeanMs" : 5.1849999999999996,
+        "signedMedianMs" : 5.3300000000000001
+      },
+      "p95AbsoluteMs" : 13.696999999999999,
+      "p95GapMM" : 0,
+      "planned" : 149,
+      "signedMeanMs" : 5.1849999999999996,
+      "signedMedianMs" : 5.3300000000000001,
+      "skipped" : 9,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "reactive" : {
+      "byVoice" : {
+        "hat" : {
+          "expected" : 0,
+          "matches" : 0,
+          "observed" : 7,
+          "precision" : 0,
+          "recall" : null
+        },
+        "snare" : {
+          "expected" : 162,
+          "matches" : 140,
+          "observed" : 140,
+          "precision" : 1,
+          "recall" : 0.86399999999999999
+        },
+        "tomHigh" : {
+          "expected" : 0,
+          "matches" : 0,
+          "observed" : 6,
+          "precision" : 0,
+          "recall" : null
+        }
+      },
+      "count" : 140,
+      "expected" : 162,
+      "extra" : 13,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 15,
+      "impossibleRecovery" : 9,
+      "lockedDownstrokes" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "maxAbsoluteMs" : 74.105999999999995,
+      "maxReachMM" : 1531.2660000000001,
+      "medianAbsoluteMs" : 62.314,
+      "medianGapMM" : 0,
+      "missed" : 22,
+      "notForecast" : {
+        "count" : 140,
+        "maxAbsoluteMs" : 74.105999999999995,
+        "medianAbsoluteMs" : 62.314,
+        "p95AbsoluteMs" : 71.451999999999998,
+        "signedMeanMs" : 62.381999999999998,
+        "signedMedianMs" : 62.314
+      },
+      "p95AbsoluteMs" : 71.451999999999998,
+      "p95GapMM" : 0,
+      "planned" : 153,
+      "signedMeanMs" : 62.381999999999998,
+      "signedMedianMs" : 62.314,
+      "skipped" : 5,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    }
+  },
+  "seed" : 2213877,
+  "sourceToleranceMs" : 45,
+  "steady60" : {
+    "basic" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 2,
+          "matches" : 2,
+          "observed" : 2,
+          "precision" : 1,
+          "recall" : 1
+        },
+        "hat" : {
+          "expected" : 28,
+          "matches" : 21,
+          "observed" : 21,
+          "precision" : 1,
+          "recall" : 0.75
+        },
+        "kick" : {
+          "expected" : 14,
+          "matches" : 14,
+          "observed" : 14,
+          "precision" : 1,
+          "recall" : 1
+        },
+        "openHat" : {
+          "expected" : 2,
+          "matches" : 2,
+          "observed" : 2,
+          "precision" : 1,
+          "recall" : 1
+        },
+        "snare" : {
+          "expected" : 14,
+          "matches" : 14,
+          "observed" : 14,
+          "precision" : 1,
+          "recall" : 1
+        }
+      },
+      "count" : 53,
+      "expected" : 60,
+      "extra" : 0,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 19,
+        "maxAbsoluteMs" : 8.2210000000000001,
+        "medianAbsoluteMs" : 4.7370000000000001,
+        "p95AbsoluteMs" : 6.5960000000000001,
+        "signedMeanMs" : -0.55000000000000004,
+        "signedMedianMs" : -3.2829999999999999
+      },
+      "maxAbsoluteMs" : 9.6999999999999993,
+      "maxReachMM" : 637.76900000000001,
+      "medianAbsoluteMs" : 5.5709999999999997,
+      "medianGapMM" : 0,
+      "missed" : 7,
+      "notForecast" : {
+        "count" : 53,
+        "maxAbsoluteMs" : 9.6999999999999993,
+        "medianAbsoluteMs" : 5.5709999999999997,
+        "p95AbsoluteMs" : 8.4459999999999997,
+        "signedMeanMs" : -0.76100000000000001,
+        "signedMedianMs" : -3.3460000000000001
+      },
+      "p95AbsoluteMs" : 8.4459999999999997,
+      "p95GapMM" : 0,
+      "planned" : 53,
+      "signedMeanMs" : -0.76100000000000001,
+      "signedMedianMs" : -3.3460000000000001,
+      "skipped" : 0,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "causal" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 2,
+          "matches" : 2,
+          "observed" : 2,
+          "precision" : 1,
+          "recall" : 1
+        },
+        "hat" : {
+          "expected" : 28,
+          "matches" : 21,
+          "observed" : 24,
+          "precision" : 0.875,
+          "recall" : 0.75
+        },
+        "kick" : {
+          "expected" : 14,
+          "matches" : 14,
+          "observed" : 14,
+          "precision" : 1,
+          "recall" : 1
+        },
+        "openHat" : {
+          "expected" : 2,
+          "matches" : 0,
+          "observed" : 0,
+          "precision" : null,
+          "recall" : 0
+        },
+        "snare" : {
+          "expected" : 14,
+          "matches" : 14,
+          "observed" : 14,
+          "precision" : 1,
+          "recall" : 1
+        }
+      },
+      "count" : 51,
+      "expected" : 60,
+      "extra" : 3,
+      "forecast" : {
+        "count" : 28,
+        "maxAbsoluteMs" : 12.696,
+        "medianAbsoluteMs" : 5.5709999999999997,
+        "p95AbsoluteMs" : 11.949999999999999,
+        "signedMeanMs" : 1.786,
+        "signedMedianMs" : 4.508
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 19,
+        "maxAbsoluteMs" : 88.778999999999996,
+        "medianAbsoluteMs" : 10.675000000000001,
+        "p95AbsoluteMs" : 75.111999999999995,
+        "signedMeanMs" : 17.870999999999999,
+        "signedMedianMs" : 5.008
+      },
+      "maxAbsoluteMs" : 94.632999999999996,
+      "maxReachMM" : 637.98299999999995,
+      "medianAbsoluteMs" : 11.929,
+      "medianGapMM" : 0,
+      "missed" : 9,
+      "notForecast" : {
+        "count" : 23,
+        "maxAbsoluteMs" : 94.632999999999996,
+        "medianAbsoluteMs" : 75.111999999999995,
+        "p95AbsoluteMs" : 93.632999999999996,
+        "signedMeanMs" : 74.280000000000001,
+        "signedMedianMs" : 75.111999999999995
+      },
+      "p95AbsoluteMs" : 93.403999999999996,
+      "p95GapMM" : 0,
+      "planned" : 54,
+      "signedMeanMs" : 34.478999999999999,
+      "signedMedianMs" : 10.862,
+      "skipped" : 0,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 3,
+      "unmatchedForecasts" : 3
+    },
+    "companion" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 2,
+          "matches" : 2,
+          "observed" : 2,
+          "precision" : 1,
+          "recall" : 1
+        },
+        "hat" : {
+          "expected" : 28,
+          "matches" : 21,
+          "observed" : 21,
+          "precision" : 1,
+          "recall" : 0.75
+        },
+        "kick" : {
+          "expected" : 14,
+          "matches" : 14,
+          "observed" : 14,
+          "precision" : 1,
+          "recall" : 1
+        },
+        "openHat" : {
+          "expected" : 2,
+          "matches" : 2,
+          "observed" : 2,
+          "precision" : 1,
+          "recall" : 1
+        },
+        "snare" : {
+          "expected" : 14,
+          "matches" : 14,
+          "observed" : 14,
+          "precision" : 1,
+          "recall" : 1
+        }
+      },
+      "count" : 53,
+      "expected" : 60,
+      "extra" : 0,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 30,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 19,
+        "maxAbsoluteMs" : 19.670999999999999,
+        "medianAbsoluteMs" : 14.733000000000001,
+        "p95AbsoluteMs" : 16.079000000000001,
+        "signedMeanMs" : 4.6669999999999998,
+        "signedMedianMs" : 9.9329999999999998
+      },
+      "maxAbsoluteMs" : 19.670999999999999,
+      "maxReachMM" : 637.97400000000005,
+      "medianAbsoluteMs" : 12.183,
+      "medianGapMM" : 0,
+      "missed" : 7,
+      "notForecast" : {
+        "count" : 53,
+        "maxAbsoluteMs" : 19.670999999999999,
+        "medianAbsoluteMs" : 12.183,
+        "p95AbsoluteMs" : 16.516999999999999,
+        "signedMeanMs" : 6.657,
+        "signedMedianMs" : 10.225
+      },
+      "p95AbsoluteMs" : 16.516999999999999,
+      "p95GapMM" : 0,
+      "planned" : 53,
+      "signedMeanMs" : 6.657,
+      "signedMedianMs" : 10.225,
+      "skipped" : 0,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "local" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 2,
+          "matches" : 2,
+          "observed" : 2,
+          "precision" : 1,
+          "recall" : 1
+        },
+        "hat" : {
+          "expected" : 28,
+          "matches" : 21,
+          "observed" : 21,
+          "precision" : 1,
+          "recall" : 0.75
+        },
+        "kick" : {
+          "expected" : 14,
+          "matches" : 14,
+          "observed" : 14,
+          "precision" : 1,
+          "recall" : 1
+        },
+        "openHat" : {
+          "expected" : 2,
+          "matches" : 2,
+          "observed" : 2,
+          "precision" : 1,
+          "recall" : 1
+        },
+        "snare" : {
+          "expected" : 14,
+          "matches" : 14,
+          "observed" : 14,
+          "precision" : 1,
+          "recall" : 1
+        }
+      },
+      "count" : 53,
+      "expected" : 60,
+      "extra" : 0,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 19,
+        "maxAbsoluteMs" : 8.2210000000000001,
+        "medianAbsoluteMs" : 4.7370000000000001,
+        "p95AbsoluteMs" : 6.5960000000000001,
+        "signedMeanMs" : -0.55000000000000004,
+        "signedMedianMs" : -3.2829999999999999
+      },
+      "maxAbsoluteMs" : 9.6999999999999993,
+      "maxReachMM" : 637.76900000000001,
+      "medianAbsoluteMs" : 5.5709999999999997,
+      "medianGapMM" : 0,
+      "missed" : 7,
+      "notForecast" : {
+        "count" : 53,
+        "maxAbsoluteMs" : 9.6999999999999993,
+        "medianAbsoluteMs" : 5.5709999999999997,
+        "p95AbsoluteMs" : 8.4459999999999997,
+        "signedMeanMs" : -0.76100000000000001,
+        "signedMedianMs" : -3.3460000000000001
+      },
+      "p95AbsoluteMs" : 8.4459999999999997,
+      "p95GapMM" : 0,
+      "planned" : 53,
+      "signedMeanMs" : -0.76100000000000001,
+      "signedMedianMs" : -3.3460000000000001,
+      "skipped" : 0,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "reactive" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 2,
+          "matches" : 2,
+          "observed" : 2,
+          "precision" : 1,
+          "recall" : 1
+        },
+        "hat" : {
+          "expected" : 28,
+          "matches" : 21,
+          "observed" : 21,
+          "precision" : 1,
+          "recall" : 0.75
+        },
+        "kick" : {
+          "expected" : 14,
+          "matches" : 14,
+          "observed" : 14,
+          "precision" : 1,
+          "recall" : 1
+        },
+        "openHat" : {
+          "expected" : 2,
+          "matches" : 2,
+          "observed" : 2,
+          "precision" : 1,
+          "recall" : 1
+        },
+        "snare" : {
+          "expected" : 14,
+          "matches" : 14,
+          "observed" : 14,
+          "precision" : 1,
+          "recall" : 1
+        }
+      },
+      "count" : 53,
+      "expected" : 60,
+      "extra" : 0,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 19,
+        "maxAbsoluteMs" : 88.778999999999996,
+        "medianAbsoluteMs" : 62.695999999999998,
+        "p95AbsoluteMs" : 77.341999999999999,
+        "signedMeanMs" : 64.363,
+        "signedMedianMs" : 62.695999999999998
+      },
+      "maxAbsoluteMs" : 96.028999999999996,
+      "maxReachMM" : 637.98299999999995,
+      "medianAbsoluteMs" : 75.111999999999995,
+      "medianGapMM" : 0,
+      "missed" : 7,
+      "notForecast" : {
+        "count" : 53,
+        "maxAbsoluteMs" : 96.028999999999996,
+        "medianAbsoluteMs" : 75.111999999999995,
+        "p95AbsoluteMs" : 94.007999999999996,
+        "signedMeanMs" : 75.968999999999994,
+        "signedMedianMs" : 75.111999999999995
+      },
+      "p95AbsoluteMs" : 94.007999999999996,
+      "p95GapMM" : 0,
+      "planned" : 53,
+      "signedMeanMs" : 75.968999999999994,
+      "signedMedianMs" : 75.111999999999995,
+      "skipped" : 0,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    }
+  },
+  "steady90" : {
+    "basic" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 2,
+          "matches" : 2,
+          "observed" : 2,
+          "precision" : 1,
+          "recall" : 1
+        },
+        "hat" : {
+          "expected" : 39,
+          "matches" : 27,
+          "observed" : 27,
+          "precision" : 1,
+          "recall" : 0.69199999999999995
+        },
+        "kick" : {
+          "expected" : 20,
+          "matches" : 20,
+          "observed" : 20,
+          "precision" : 1,
+          "recall" : 1
+        },
+        "openHat" : {
+          "expected" : 4,
+          "matches" : 4,
+          "observed" : 6,
+          "precision" : 0.66700000000000004,
+          "recall" : 1
+        },
+        "snare" : {
+          "expected" : 20,
+          "matches" : 18,
+          "observed" : 18,
+          "precision" : 1,
+          "recall" : 0.90000000000000002
+        },
+        "tomHigh" : {
+          "expected" : 0,
+          "matches" : 0,
+          "observed" : 1,
+          "precision" : 0,
+          "recall" : null
+        }
+      },
+      "count" : 71,
+      "expected" : 85,
+      "extra" : 3,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 27,
+        "maxAbsoluteMs" : 9.7210000000000001,
+        "medianAbsoluteMs" : 3.9710000000000001,
+        "p95AbsoluteMs" : 8.8670000000000009,
+        "signedMeanMs" : -2.4849999999999999,
+        "signedMedianMs" : -2.5329999999999999
+      },
+      "maxAbsoluteMs" : 13.404,
+      "maxReachMM" : 638.01999999999998,
+      "medianAbsoluteMs" : 3.7629999999999999,
+      "medianGapMM" : 0,
+      "missed" : 14,
+      "notForecast" : {
+        "count" : 71,
+        "maxAbsoluteMs" : 13.404,
+        "medianAbsoluteMs" : 3.7629999999999999,
+        "p95AbsoluteMs" : 9.7210000000000001,
+        "signedMeanMs" : -1.53,
+        "signedMedianMs" : -2.5960000000000001
+      },
+      "p95AbsoluteMs" : 9.7210000000000001,
+      "p95GapMM" : 0,
+      "planned" : 74,
+      "signedMeanMs" : -1.53,
+      "signedMedianMs" : -2.5960000000000001,
+      "skipped" : 0,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "causal" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 2,
+          "matches" : 2,
+          "observed" : 2,
+          "precision" : 1,
+          "recall" : 1
+        },
+        "hat" : {
+          "expected" : 39,
+          "matches" : 28,
+          "observed" : 32,
+          "precision" : 0.875,
+          "recall" : 0.71799999999999997
+        },
+        "kick" : {
+          "expected" : 20,
+          "matches" : 20,
+          "observed" : 21,
+          "precision" : 0.95199999999999996,
+          "recall" : 1
+        },
+        "openHat" : {
+          "expected" : 4,
+          "matches" : 0,
+          "observed" : 1,
+          "precision" : 0,
+          "recall" : 0
+        },
+        "snare" : {
+          "expected" : 20,
+          "matches" : 20,
+          "observed" : 20,
+          "precision" : 1,
+          "recall" : 1
+        },
+        "tomHigh" : {
+          "expected" : 0,
+          "matches" : 0,
+          "observed" : 1,
+          "precision" : 0,
+          "recall" : null
+        }
+      },
+      "count" : 70,
+      "expected" : 85,
+      "extra" : 7,
+      "forecast" : {
+        "count" : 35,
+        "maxAbsoluteMs" : 17.361999999999998,
+        "medianAbsoluteMs" : 7.1580000000000004,
+        "p95AbsoluteMs" : 14.071,
+        "signedMeanMs" : -1.7729999999999999,
+        "signedMedianMs" : -2.5329999999999999
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 29,
+        "maxAbsoluteMs" : 79.570999999999998,
+        "medianAbsoluteMs" : 9.5960000000000001,
+        "p95AbsoluteMs" : 78.132999999999996,
+        "signedMeanMs" : 23.640000000000001,
+        "signedMedianMs" : 0.92500000000000004
+      },
+      "maxAbsoluteMs" : 96.738,
+      "maxReachMM" : 637.83399999999995,
+      "medianAbsoluteMs" : 48.591999999999999,
+      "medianGapMM" : 0,
+      "missed" : 15,
+      "notForecast" : {
+        "count" : 35,
+        "maxAbsoluteMs" : 96.738,
+        "medianAbsoluteMs" : 66.653999999999996,
+        "p95AbsoluteMs" : 94.738,
+        "signedMeanMs" : 71.594999999999999,
+        "signedMedianMs" : 66.653999999999996
+      },
+      "p95AbsoluteMs" : 92.820999999999998,
+      "p95GapMM" : 0,
+      "planned" : 77,
+      "signedMeanMs" : 34.911000000000001,
+      "signedMedianMs" : 48.591999999999999,
+      "skipped" : 1,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 8,
+      "unmatchedForecasts" : 5
+    },
+    "companion" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 2,
+          "matches" : 2,
+          "observed" : 2,
+          "precision" : 1,
+          "recall" : 1
+        },
+        "hat" : {
+          "expected" : 39,
+          "matches" : 27,
+          "observed" : 27,
+          "precision" : 1,
+          "recall" : 0.69199999999999995
+        },
+        "kick" : {
+          "expected" : 20,
+          "matches" : 20,
+          "observed" : 20,
+          "precision" : 1,
+          "recall" : 1
+        },
+        "openHat" : {
+          "expected" : 4,
+          "matches" : 4,
+          "observed" : 6,
+          "precision" : 0.66700000000000004,
+          "recall" : 1
+        },
+        "snare" : {
+          "expected" : 20,
+          "matches" : 18,
+          "observed" : 18,
+          "precision" : 1,
+          "recall" : 0.90000000000000002
+        },
+        "tomHigh" : {
+          "expected" : 0,
+          "matches" : 0,
+          "observed" : 1,
+          "precision" : 0,
+          "recall" : null
+        }
+      },
+      "count" : 71,
+      "expected" : 85,
+      "extra" : 3,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 30,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 27,
+        "maxAbsoluteMs" : 19.149999999999999,
+        "medianAbsoluteMs" : 13.629,
+        "p95AbsoluteMs" : 16.712,
+        "signedMeanMs" : -3.4420000000000002,
+        "signedMedianMs" : -10.754
+      },
+      "maxAbsoluteMs" : 19.149999999999999,
+      "maxReachMM" : 636.91099999999994,
+      "medianAbsoluteMs" : 13.808,
+      "medianGapMM" : 0,
+      "missed" : 14,
+      "notForecast" : {
+        "count" : 71,
+        "maxAbsoluteMs" : 19.149999999999999,
+        "medianAbsoluteMs" : 13.808,
+        "p95AbsoluteMs" : 18.120999999999999,
+        "signedMeanMs" : -0.30399999999999999,
+        "signedMedianMs" : -10.525
+      },
+      "p95AbsoluteMs" : 18.120999999999999,
+      "p95GapMM" : 0,
+      "planned" : 74,
+      "signedMeanMs" : -0.30399999999999999,
+      "signedMedianMs" : -10.525,
+      "skipped" : 0,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "local" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 2,
+          "matches" : 2,
+          "observed" : 2,
+          "precision" : 1,
+          "recall" : 1
+        },
+        "hat" : {
+          "expected" : 39,
+          "matches" : 27,
+          "observed" : 27,
+          "precision" : 1,
+          "recall" : 0.69199999999999995
+        },
+        "kick" : {
+          "expected" : 20,
+          "matches" : 20,
+          "observed" : 20,
+          "precision" : 1,
+          "recall" : 1
+        },
+        "openHat" : {
+          "expected" : 4,
+          "matches" : 4,
+          "observed" : 6,
+          "precision" : 0.66700000000000004,
+          "recall" : 1
+        },
+        "snare" : {
+          "expected" : 20,
+          "matches" : 18,
+          "observed" : 18,
+          "precision" : 1,
+          "recall" : 0.90000000000000002
+        },
+        "tomHigh" : {
+          "expected" : 0,
+          "matches" : 0,
+          "observed" : 1,
+          "precision" : 0,
+          "recall" : null
+        }
+      },
+      "count" : 71,
+      "expected" : 85,
+      "extra" : 3,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 27,
+        "maxAbsoluteMs" : 9.7210000000000001,
+        "medianAbsoluteMs" : 3.9710000000000001,
+        "p95AbsoluteMs" : 8.8670000000000009,
+        "signedMeanMs" : -2.4849999999999999,
+        "signedMedianMs" : -2.5329999999999999
+      },
+      "maxAbsoluteMs" : 13.404,
+      "maxReachMM" : 638.01999999999998,
+      "medianAbsoluteMs" : 3.7629999999999999,
+      "medianGapMM" : 0,
+      "missed" : 14,
+      "notForecast" : {
+        "count" : 71,
+        "maxAbsoluteMs" : 13.404,
+        "medianAbsoluteMs" : 3.7629999999999999,
+        "p95AbsoluteMs" : 9.7210000000000001,
+        "signedMeanMs" : -1.53,
+        "signedMedianMs" : -2.5960000000000001
+      },
+      "p95AbsoluteMs" : 9.7210000000000001,
+      "p95GapMM" : 0,
+      "planned" : 74,
+      "signedMeanMs" : -1.53,
+      "signedMedianMs" : -2.5960000000000001,
+      "skipped" : 0,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "reactive" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 2,
+          "matches" : 2,
+          "observed" : 2,
+          "precision" : 1,
+          "recall" : 1
+        },
+        "hat" : {
+          "expected" : 39,
+          "matches" : 27,
+          "observed" : 27,
+          "precision" : 1,
+          "recall" : 0.69199999999999995
+        },
+        "kick" : {
+          "expected" : 20,
+          "matches" : 20,
+          "observed" : 20,
+          "precision" : 1,
+          "recall" : 1
+        },
+        "openHat" : {
+          "expected" : 4,
+          "matches" : 4,
+          "observed" : 6,
+          "precision" : 0.66700000000000004,
+          "recall" : 1
+        },
+        "snare" : {
+          "expected" : 20,
+          "matches" : 18,
+          "observed" : 18,
+          "precision" : 1,
+          "recall" : 0.90000000000000002
+        },
+        "tomHigh" : {
+          "expected" : 0,
+          "matches" : 0,
+          "observed" : 1,
+          "precision" : 0,
+          "recall" : null
+        }
+      },
+      "count" : 71,
+      "expected" : 85,
+      "extra" : 3,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 17,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 27,
+        "maxAbsoluteMs" : 79.570999999999998,
+        "medianAbsoluteMs" : 64.903999999999996,
+        "p95AbsoluteMs" : 78.132999999999996,
+        "signedMeanMs" : 66.033000000000001,
+        "signedMedianMs" : 64.903999999999996
+      },
+      "maxAbsoluteMs" : 96.738,
+      "maxReachMM" : 1506.316,
+      "medianAbsoluteMs" : 78.132999999999996,
+      "medianGapMM" : 0,
+      "missed" : 14,
+      "notForecast" : {
+        "count" : 71,
+        "maxAbsoluteMs" : 96.738,
+        "medianAbsoluteMs" : 78.132999999999996,
+        "p95AbsoluteMs" : 94.738,
+        "signedMeanMs" : 75.700000000000003,
+        "signedMedianMs" : 78.132999999999996
+      },
+      "p95AbsoluteMs" : 94.738,
+      "p95GapMM" : 0,
+      "planned" : 74,
+      "signedMeanMs" : 75.700000000000003,
+      "signedMedianMs" : 78.132999999999996,
+      "skipped" : 0,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    }
+  },
+  "steady120" : {
+    "basic" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 3,
+          "matches" : 2,
+          "observed" : 2,
+          "precision" : 1,
+          "recall" : 0.66700000000000004
+        },
+        "hat" : {
+          "expected" : 53,
+          "matches" : 35,
+          "observed" : 35,
+          "precision" : 1,
+          "recall" : 0.66000000000000003
+        },
+        "kick" : {
+          "expected" : 28,
+          "matches" : 26,
+          "observed" : 26,
+          "precision" : 1,
+          "recall" : 0.92900000000000005
+        },
+        "openHat" : {
+          "expected" : 5,
+          "matches" : 5,
+          "observed" : 8,
+          "precision" : 0.625,
+          "recall" : 1
+        },
+        "snare" : {
+          "expected" : 26,
+          "matches" : 24,
+          "observed" : 24,
+          "precision" : 1,
+          "recall" : 0.92300000000000004
+        }
+      },
+      "count" : 92,
+      "expected" : 115,
+      "extra" : 3,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 41,
+        "maxAbsoluteMs" : 8.8460000000000001,
+        "medianAbsoluteMs" : 5.0750000000000002,
+        "p95AbsoluteMs" : 8.1170000000000009,
+        "signedMeanMs" : -1.6639999999999999,
+        "signedMedianMs" : -3.512
+      },
+      "maxAbsoluteMs" : 11.882999999999999,
+      "maxReachMM" : 636.66300000000001,
+      "medianAbsoluteMs" : 4.7830000000000004,
+      "medianGapMM" : 0,
+      "missed" : 23,
+      "notForecast" : {
+        "count" : 92,
+        "maxAbsoluteMs" : 11.882999999999999,
+        "medianAbsoluteMs" : 4.7830000000000004,
+        "p95AbsoluteMs" : 8.5500000000000007,
+        "signedMeanMs" : -0.20699999999999999,
+        "signedMedianMs" : 0.32100000000000001
+      },
+      "p95AbsoluteMs" : 8.5500000000000007,
+      "p95GapMM" : 0,
+      "planned" : 95,
+      "signedMeanMs" : -0.20699999999999999,
+      "signedMedianMs" : 0.32100000000000001,
+      "skipped" : 0,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "causal" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 3,
+          "matches" : 2,
+          "observed" : 2,
+          "precision" : 1,
+          "recall" : 0.66700000000000004
+        },
+        "hat" : {
+          "expected" : 53,
+          "matches" : 37,
+          "observed" : 43,
+          "precision" : 0.85999999999999999,
+          "recall" : 0.69799999999999995
+        },
+        "kick" : {
+          "expected" : 28,
+          "matches" : 24,
+          "observed" : 24,
+          "precision" : 1,
+          "recall" : 0.85699999999999998
+        },
+        "openHat" : {
+          "expected" : 5,
+          "matches" : 0,
+          "observed" : 2,
+          "precision" : 0,
+          "recall" : 0
+        },
+        "snare" : {
+          "expected" : 26,
+          "matches" : 25,
+          "observed" : 26,
+          "precision" : 0.96199999999999997,
+          "recall" : 0.96199999999999997
+        }
+      },
+      "count" : 88,
+      "expected" : 115,
+      "extra" : 9,
+      "forecast" : {
+        "count" : 51,
+        "maxAbsoluteMs" : 14.425000000000001,
+        "medianAbsoluteMs" : 6.9459999999999997,
+        "p95AbsoluteMs" : 13.824999999999999,
+        "signedMeanMs" : -0.93100000000000005,
+        "signedMedianMs" : -4.4290000000000003
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 42,
+        "maxAbsoluteMs" : 91.986999999999995,
+        "medianAbsoluteMs" : 10.882999999999999,
+        "p95AbsoluteMs" : 71.007999999999996,
+        "signedMeanMs" : 14.096,
+        "signedMedianMs" : -2.4710000000000001
+      },
+      "maxAbsoluteMs" : 95.486999999999995,
+      "maxReachMM" : 637.98299999999995,
+      "medianAbsoluteMs" : 13.050000000000001,
+      "medianGapMM" : 0,
+      "missed" : 27,
+      "notForecast" : {
+        "count" : 37,
+        "maxAbsoluteMs" : 95.486999999999995,
+        "medianAbsoluteMs" : 81.091999999999999,
+        "p95AbsoluteMs" : 93.570999999999998,
+        "signedMeanMs" : 77.710999999999999,
+        "signedMedianMs" : 81.091999999999999
+      },
+      "p95AbsoluteMs" : 92.507999999999996,
+      "p95GapMM" : 0,
+      "planned" : 97,
+      "signedMeanMs" : 32.134999999999998,
+      "signedMedianMs" : 10.882999999999999,
+      "skipped" : 3,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 10,
+      "unmatchedForecasts" : 7
+    },
+    "companion" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 3,
+          "matches" : 2,
+          "observed" : 2,
+          "precision" : 1,
+          "recall" : 0.66700000000000004
+        },
+        "hat" : {
+          "expected" : 53,
+          "matches" : 33,
+          "observed" : 33,
+          "precision" : 1,
+          "recall" : 0.623
+        },
+        "kick" : {
+          "expected" : 28,
+          "matches" : 26,
+          "observed" : 26,
+          "precision" : 1,
+          "recall" : 0.92900000000000005
+        },
+        "openHat" : {
+          "expected" : 5,
+          "matches" : 5,
+          "observed" : 8,
+          "precision" : 0.625,
+          "recall" : 1
+        },
+        "snare" : {
+          "expected" : 26,
+          "matches" : 24,
+          "observed" : 24,
+          "precision" : 1,
+          "recall" : 0.92300000000000004
+        }
+      },
+      "count" : 90,
+      "expected" : 115,
+      "extra" : 3,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 30,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 41,
+        "maxAbsoluteMs" : 8.7330000000000005,
+        "medianAbsoluteMs" : 2.746,
+        "p95AbsoluteMs" : 8.6080000000000005,
+        "signedMeanMs" : -2.5449999999999999,
+        "signedMedianMs" : -2.1499999999999999
+      },
+      "maxAbsoluteMs" : 19.411999999999999,
+      "maxReachMM" : 634.68600000000004,
+      "medianAbsoluteMs" : 7.6289999999999996,
+      "medianGapMM" : 0,
+      "missed" : 25,
+      "notForecast" : {
+        "count" : 90,
+        "maxAbsoluteMs" : 19.411999999999999,
+        "medianAbsoluteMs" : 7.6289999999999996,
+        "p95AbsoluteMs" : 17.454000000000001,
+        "signedMeanMs" : 2.9910000000000001,
+        "signedMedianMs" : 1.6000000000000001
+      },
+      "p95AbsoluteMs" : 17.454000000000001,
+      "p95GapMM" : 0,
+      "planned" : 93,
+      "signedMeanMs" : 2.9910000000000001,
+      "signedMedianMs" : 1.6000000000000001,
+      "skipped" : 2,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "local" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 3,
+          "matches" : 2,
+          "observed" : 2,
+          "precision" : 1,
+          "recall" : 0.66700000000000004
+        },
+        "hat" : {
+          "expected" : 53,
+          "matches" : 33,
+          "observed" : 33,
+          "precision" : 1,
+          "recall" : 0.623
+        },
+        "kick" : {
+          "expected" : 28,
+          "matches" : 26,
+          "observed" : 26,
+          "precision" : 1,
+          "recall" : 0.92900000000000005
+        },
+        "openHat" : {
+          "expected" : 5,
+          "matches" : 5,
+          "observed" : 8,
+          "precision" : 0.625,
+          "recall" : 1
+        },
+        "snare" : {
+          "expected" : 26,
+          "matches" : 24,
+          "observed" : 24,
+          "precision" : 1,
+          "recall" : 0.92300000000000004
+        }
+      },
+      "count" : 90,
+      "expected" : 115,
+      "extra" : 3,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 41,
+        "maxAbsoluteMs" : 8.8460000000000001,
+        "medianAbsoluteMs" : 5.0750000000000002,
+        "p95AbsoluteMs" : 8.1170000000000009,
+        "signedMeanMs" : -1.6639999999999999,
+        "signedMedianMs" : -3.512
+      },
+      "maxAbsoluteMs" : 11.882999999999999,
+      "maxReachMM" : 635.30600000000004,
+      "medianAbsoluteMs" : 4.7169999999999996,
+      "medianGapMM" : 0,
+      "missed" : 25,
+      "notForecast" : {
+        "count" : 90,
+        "maxAbsoluteMs" : 11.882999999999999,
+        "medianAbsoluteMs" : 4.7169999999999996,
+        "p95AbsoluteMs" : 8.5500000000000007,
+        "signedMeanMs" : -0.374,
+        "signedMedianMs" : 0.32100000000000001
+      },
+      "p95AbsoluteMs" : 8.5500000000000007,
+      "p95GapMM" : 0,
+      "planned" : 93,
+      "signedMeanMs" : -0.374,
+      "signedMedianMs" : 0.32100000000000001,
+      "skipped" : 2,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "reactive" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 3,
+          "matches" : 2,
+          "observed" : 2,
+          "precision" : 1,
+          "recall" : 0.66700000000000004
+        },
+        "hat" : {
+          "expected" : 53,
+          "matches" : 35,
+          "observed" : 35,
+          "precision" : 1,
+          "recall" : 0.66000000000000003
+        },
+        "kick" : {
+          "expected" : 28,
+          "matches" : 26,
+          "observed" : 26,
+          "precision" : 1,
+          "recall" : 0.92900000000000005
+        },
+        "openHat" : {
+          "expected" : 5,
+          "matches" : 5,
+          "observed" : 8,
+          "precision" : 0.625,
+          "recall" : 1
+        },
+        "snare" : {
+          "expected" : 26,
+          "matches" : 24,
+          "observed" : 24,
+          "precision" : 1,
+          "recall" : 0.92300000000000004
+        }
+      },
+      "count" : 92,
+      "expected" : 115,
+      "extra" : 3,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 41,
+        "maxAbsoluteMs" : 91.986999999999995,
+        "medianAbsoluteMs" : 63.195999999999998,
+        "p95AbsoluteMs" : 78.549999999999997,
+        "signedMeanMs" : 65.409000000000006,
+        "signedMedianMs" : 63.195999999999998
+      },
+      "maxAbsoluteMs" : 97.528999999999996,
+      "maxReachMM" : 637.98299999999995,
+      "medianAbsoluteMs" : 76.924999999999997,
+      "medianGapMM" : 0,
+      "missed" : 23,
+      "notForecast" : {
+        "count" : 92,
+        "maxAbsoluteMs" : 97.528999999999996,
+        "medianAbsoluteMs" : 76.924999999999997,
+        "p95AbsoluteMs" : 95.486999999999995,
+        "signedMeanMs" : 76.605000000000004,
+        "signedMedianMs" : 76.924999999999997
+      },
+      "p95AbsoluteMs" : 95.486999999999995,
+      "p95GapMM" : 0,
+      "planned" : 95,
+      "signedMeanMs" : 76.605000000000004,
+      "signedMedianMs" : 76.924999999999997,
+      "skipped" : 0,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    }
+  },
+  "steady150" : {
+    "basic" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 4,
+          "matches" : 3,
+          "observed" : 3,
+          "precision" : 1,
+          "recall" : 0.75
+        },
+        "hat" : {
+          "expected" : 65,
+          "matches" : 42,
+          "observed" : 47,
+          "precision" : 0.89400000000000002,
+          "recall" : 0.64600000000000002
+        },
+        "kick" : {
+          "expected" : 34,
+          "matches" : 32,
+          "observed" : 32,
+          "precision" : 1,
+          "recall" : 0.94099999999999995
+        },
+        "openHat" : {
+          "expected" : 6,
+          "matches" : 1,
+          "observed" : 3,
+          "precision" : 0.33300000000000002,
+          "recall" : 0.16700000000000001
+        },
+        "snare" : {
+          "expected" : 32,
+          "matches" : 30,
+          "observed" : 30,
+          "precision" : 1,
+          "recall" : 0.93799999999999994
+        }
+      },
+      "count" : 108,
+      "expected" : 141,
+      "extra" : 7,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 51,
+        "maxAbsoluteMs" : 9.7629999999999999,
+        "medianAbsoluteMs" : 4.3209999999999997,
+        "p95AbsoluteMs" : 8.0329999999999995,
+        "signedMeanMs" : 1.2190000000000001,
+        "signedMedianMs" : 2.633
+      },
+      "maxAbsoluteMs" : 15.363,
+      "maxReachMM" : 637.76900000000001,
+      "medianAbsoluteMs" : 4.4249999999999998,
+      "medianGapMM" : 0,
+      "missed" : 33,
+      "notForecast" : {
+        "count" : 108,
+        "maxAbsoluteMs" : 15.363,
+        "medianAbsoluteMs" : 4.4249999999999998,
+        "p95AbsoluteMs" : 9.7629999999999999,
+        "signedMeanMs" : 2.778,
+        "signedMedianMs" : 4.3209999999999997
+      },
+      "p95AbsoluteMs" : 9.7629999999999999,
+      "p95GapMM" : 0,
+      "planned" : 115,
+      "signedMeanMs" : 2.778,
+      "signedMedianMs" : 4.3209999999999997,
+      "skipped" : 0,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "causal" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 4,
+          "matches" : 3,
+          "observed" : 3,
+          "precision" : 1,
+          "recall" : 0.75
+        },
+        "hat" : {
+          "expected" : 65,
+          "matches" : 46,
+          "observed" : 54,
+          "precision" : 0.85199999999999998,
+          "recall" : 0.70799999999999996
+        },
+        "kick" : {
+          "expected" : 34,
+          "matches" : 31,
+          "observed" : 32,
+          "precision" : 0.96899999999999997,
+          "recall" : 0.91200000000000003
+        },
+        "openHat" : {
+          "expected" : 6,
+          "matches" : 0,
+          "observed" : 1,
+          "precision" : 0,
+          "recall" : 0
+        },
+        "snare" : {
+          "expected" : 32,
+          "matches" : 30,
+          "observed" : 31,
+          "precision" : 0.96799999999999997,
+          "recall" : 0.93799999999999994
+        }
+      },
+      "count" : 110,
+      "expected" : 141,
+      "extra" : 11,
+      "forecast" : {
+        "count" : 76,
+        "maxAbsoluteMs" : 10.279,
+        "medianAbsoluteMs" : 4.4249999999999998,
+        "p95AbsoluteMs" : 8.9459999999999997,
+        "signedMeanMs" : 4.1479999999999997,
+        "signedMedianMs" : 4.4249999999999998
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 52,
+        "maxAbsoluteMs" : 87.653999999999996,
+        "medianAbsoluteMs" : 5.2370000000000001,
+        "p95AbsoluteMs" : 73.174999999999997,
+        "signedMeanMs" : 17.221,
+        "signedMedianMs" : 5.2370000000000001
+      },
+      "maxAbsoluteMs" : 93.445999999999998,
+      "maxReachMM" : 637.98299999999995,
+      "medianAbsoluteMs" : 5.9249999999999998,
+      "medianGapMM" : 0,
+      "missed" : 31,
+      "notForecast" : {
+        "count" : 34,
+        "maxAbsoluteMs" : 93.445999999999998,
+        "medianAbsoluteMs" : 73.403999999999996,
+        "p95AbsoluteMs" : 90.882999999999996,
+        "signedMeanMs" : 75.091999999999999,
+        "signedMedianMs" : 73.403999999999996
+      },
+      "p95AbsoluteMs" : 88.716999999999999,
+      "p95GapMM" : 0,
+      "planned" : 121,
+      "signedMeanMs" : 26.076000000000001,
+      "signedMedianMs" : 5.9249999999999998,
+      "skipped" : 3,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 10,
+      "unmatchedForecasts" : 9
+    },
+    "companion" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 4,
+          "matches" : 3,
+          "observed" : 3,
+          "precision" : 1,
+          "recall" : 0.75
+        },
+        "hat" : {
+          "expected" : 65,
+          "matches" : 41,
+          "observed" : 46,
+          "precision" : 0.89100000000000001,
+          "recall" : 0.63100000000000001
+        },
+        "kick" : {
+          "expected" : 34,
+          "matches" : 32,
+          "observed" : 32,
+          "precision" : 1,
+          "recall" : 0.94099999999999995
+        },
+        "openHat" : {
+          "expected" : 6,
+          "matches" : 1,
+          "observed" : 3,
+          "precision" : 0.33300000000000002,
+          "recall" : 0.16700000000000001
+        },
+        "snare" : {
+          "expected" : 32,
+          "matches" : 30,
+          "observed" : 30,
+          "precision" : 1,
+          "recall" : 0.93799999999999994
+        }
+      },
+      "count" : 107,
+      "expected" : 141,
+      "extra" : 7,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 30,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 51,
+        "maxAbsoluteMs" : 13.045999999999999,
+        "medianAbsoluteMs" : 7.1289999999999996,
+        "p95AbsoluteMs" : 12.754,
+        "signedMeanMs" : -7.29,
+        "signedMedianMs" : -7.1289999999999996
+      },
+      "maxAbsoluteMs" : 13.045999999999999,
+      "maxReachMM" : 637.05499999999995,
+      "medianAbsoluteMs" : 7.1289999999999996,
+      "medianGapMM" : 0,
+      "missed" : 34,
+      "notForecast" : {
+        "count" : 107,
+        "maxAbsoluteMs" : 13.045999999999999,
+        "medianAbsoluteMs" : 7.1289999999999996,
+        "p95AbsoluteMs" : 12.65,
+        "signedMeanMs" : -7.0759999999999996,
+        "signedMedianMs" : -7.1289999999999996
+      },
+      "p95AbsoluteMs" : 12.65,
+      "p95GapMM" : 0,
+      "planned" : 114,
+      "signedMeanMs" : -7.0759999999999996,
+      "signedMedianMs" : -7.1289999999999996,
+      "skipped" : 1,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "local" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 4,
+          "matches" : 3,
+          "observed" : 3,
+          "precision" : 1,
+          "recall" : 0.75
+        },
+        "hat" : {
+          "expected" : 65,
+          "matches" : 41,
+          "observed" : 46,
+          "precision" : 0.89100000000000001,
+          "recall" : 0.63100000000000001
+        },
+        "kick" : {
+          "expected" : 34,
+          "matches" : 32,
+          "observed" : 32,
+          "precision" : 1,
+          "recall" : 0.94099999999999995
+        },
+        "openHat" : {
+          "expected" : 6,
+          "matches" : 1,
+          "observed" : 3,
+          "precision" : 0.33300000000000002,
+          "recall" : 0.16700000000000001
+        },
+        "snare" : {
+          "expected" : 32,
+          "matches" : 30,
+          "observed" : 30,
+          "precision" : 1,
+          "recall" : 0.93799999999999994
+        }
+      },
+      "count" : 107,
+      "expected" : 141,
+      "extra" : 7,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 51,
+        "maxAbsoluteMs" : 9.7629999999999999,
+        "medianAbsoluteMs" : 4.3209999999999997,
+        "p95AbsoluteMs" : 8.0329999999999995,
+        "signedMeanMs" : 1.2190000000000001,
+        "signedMedianMs" : 2.633
+      },
+      "maxAbsoluteMs" : 12.346,
+      "maxReachMM" : 637.76900000000001,
+      "medianAbsoluteMs" : 4.3209999999999997,
+      "medianGapMM" : 0,
+      "missed" : 34,
+      "notForecast" : {
+        "count" : 107,
+        "maxAbsoluteMs" : 12.346,
+        "medianAbsoluteMs" : 4.3209999999999997,
+        "p95AbsoluteMs" : 9.4039999999999999,
+        "signedMeanMs" : 2.661,
+        "signedMedianMs" : 4.3209999999999997
+      },
+      "p95AbsoluteMs" : 9.4039999999999999,
+      "p95GapMM" : 0,
+      "planned" : 114,
+      "signedMeanMs" : 2.661,
+      "signedMedianMs" : 4.3209999999999997,
+      "skipped" : 1,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "reactive" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 4,
+          "matches" : 3,
+          "observed" : 3,
+          "precision" : 1,
+          "recall" : 0.75
+        },
+        "hat" : {
+          "expected" : 65,
+          "matches" : 42,
+          "observed" : 47,
+          "precision" : 0.89400000000000002,
+          "recall" : 0.64600000000000002
+        },
+        "kick" : {
+          "expected" : 34,
+          "matches" : 32,
+          "observed" : 32,
+          "precision" : 1,
+          "recall" : 0.94099999999999995
+        },
+        "openHat" : {
+          "expected" : 6,
+          "matches" : 1,
+          "observed" : 3,
+          "precision" : 0.33300000000000002,
+          "recall" : 0.16700000000000001
+        },
+        "snare" : {
+          "expected" : 32,
+          "matches" : 30,
+          "observed" : 30,
+          "precision" : 1,
+          "recall" : 0.93799999999999994
+        }
+      },
+      "count" : 108,
+      "expected" : 141,
+      "extra" : 7,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 51,
+        "maxAbsoluteMs" : 87.653999999999996,
+        "medianAbsoluteMs" : 65.903999999999996,
+        "p95AbsoluteMs" : 84.653999999999996,
+        "signedMeanMs" : 63.963999999999999,
+        "signedMedianMs" : 65.903999999999996
+      },
+      "maxAbsoluteMs" : 98.695999999999998,
+      "maxReachMM" : 637.98299999999995,
+      "medianAbsoluteMs" : 72.488,
+      "medianGapMM" : 0,
+      "missed" : 33,
+      "notForecast" : {
+        "count" : 108,
+        "maxAbsoluteMs" : 98.695999999999998,
+        "medianAbsoluteMs" : 72.488,
+        "p95AbsoluteMs" : 92.132999999999996,
+        "signedMeanMs" : 73.766000000000005,
+        "signedMedianMs" : 72.488
+      },
+      "p95AbsoluteMs" : 92.132999999999996,
+      "p95GapMM" : 0,
+      "planned" : 115,
+      "signedMeanMs" : 73.766000000000005,
+      "signedMedianMs" : 72.488,
+      "skipped" : 0,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    }
+  },
+  "steady180" : {
+    "basic" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 4,
+          "matches" : 4,
+          "observed" : 4,
+          "precision" : 1,
+          "recall" : 1
+        },
+        "hat" : {
+          "expected" : 78,
+          "matches" : 42,
+          "observed" : 50,
+          "precision" : 0.83999999999999997,
+          "recall" : 0.53800000000000003
+        },
+        "kick" : {
+          "expected" : 41,
+          "matches" : 35,
+          "observed" : 35,
+          "precision" : 1,
+          "recall" : 0.85399999999999998
+        },
+        "openHat" : {
+          "expected" : 8,
+          "matches" : 0,
+          "observed" : 5,
+          "precision" : 0,
+          "recall" : 0
+        },
+        "snare" : {
+          "expected" : 39,
+          "matches" : 32,
+          "observed" : 32,
+          "precision" : 1,
+          "recall" : 0.82099999999999995
+        },
+        "tomHigh" : {
+          "expected" : 0,
+          "matches" : 0,
+          "observed" : 1,
+          "precision" : 0,
+          "recall" : null
+        },
+        "tomLow" : {
+          "expected" : 0,
+          "matches" : 0,
+          "observed" : 1,
+          "precision" : 0,
+          "recall" : null
+        }
+      },
+      "count" : 113,
+      "expected" : 170,
+      "extra" : 15,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 20,
+      "impossibleRecovery" : 1,
+      "lockedDownstrokes" : {
+        "count" : 61,
+        "maxAbsoluteMs" : 9.3620000000000001,
+        "medianAbsoluteMs" : 5.5289999999999999,
+        "p95AbsoluteMs" : 8.5540000000000003,
+        "signedMeanMs" : -1.496,
+        "signedMedianMs" : -2.992
+      },
+      "maxAbsoluteMs" : 12.571,
+      "maxReachMM" : 1530.366,
+      "medianAbsoluteMs" : 5.5119999999999996,
+      "medianGapMM" : 0,
+      "missed" : 57,
+      "notForecast" : {
+        "count" : 113,
+        "maxAbsoluteMs" : 12.571,
+        "medianAbsoluteMs" : 5.5119999999999996,
+        "p95AbsoluteMs" : 9.9250000000000007,
+        "signedMeanMs" : -0.78100000000000003,
+        "signedMedianMs" : -2.4289999999999998
+      },
+      "p95AbsoluteMs" : 9.9250000000000007,
+      "p95GapMM" : 0,
+      "planned" : 128,
+      "signedMeanMs" : -0.78100000000000003,
+      "signedMedianMs" : -2.4289999999999998,
+      "skipped" : 0,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "causal" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 4,
+          "matches" : 4,
+          "observed" : 4,
+          "precision" : 1,
+          "recall" : 1
+        },
+        "hat" : {
+          "expected" : 78,
+          "matches" : 49,
+          "observed" : 58,
+          "precision" : 0.84499999999999997,
+          "recall" : 0.628
+        },
+        "kick" : {
+          "expected" : 41,
+          "matches" : 35,
+          "observed" : 35,
+          "precision" : 1,
+          "recall" : 0.85399999999999998
+        },
+        "openHat" : {
+          "expected" : 8,
+          "matches" : 0,
+          "observed" : 0,
+          "precision" : null,
+          "recall" : 0
+        },
+        "snare" : {
+          "expected" : 39,
+          "matches" : 34,
+          "observed" : 34,
+          "precision" : 1,
+          "recall" : 0.872
+        },
+        "tomHigh" : {
+          "expected" : 0,
+          "matches" : 0,
+          "observed" : 1,
+          "precision" : 0,
+          "recall" : null
+        },
+        "tomLow" : {
+          "expected" : 0,
+          "matches" : 0,
+          "observed" : 1,
+          "precision" : 0,
+          "recall" : null
+        }
+      },
+      "count" : 122,
+      "expected" : 170,
+      "extra" : 11,
+      "forecast" : {
+        "count" : 75,
+        "maxAbsoluteMs" : 16.300000000000001,
+        "medianAbsoluteMs" : 6.742,
+        "p95AbsoluteMs" : 15.154,
+        "signedMeanMs" : 0.22700000000000001,
+        "signedMedianMs" : -2.367
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 65,
+        "maxAbsoluteMs" : 94.799999999999997,
+        "medianAbsoluteMs" : 9.0920000000000005,
+        "p95AbsoluteMs" : 78.841999999999999,
+        "signedMeanMs" : 22.544,
+        "signedMedianMs" : 6.2999999999999998
+      },
+      "maxAbsoluteMs" : 98.445999999999998,
+      "maxReachMM" : 637.76400000000001,
+      "medianAbsoluteMs" : 10.300000000000001,
+      "medianGapMM" : 0,
+      "missed" : 48,
+      "notForecast" : {
+        "count" : 47,
+        "maxAbsoluteMs" : 98.445999999999998,
+        "medianAbsoluteMs" : 78.132999999999996,
+        "p95AbsoluteMs" : 96.257999999999996,
+        "signedMeanMs" : 77.209000000000003,
+        "signedMedianMs" : 78.132999999999996
+      },
+      "p95AbsoluteMs" : 94.361999999999995,
+      "p95GapMM" : 0,
+      "planned" : 133,
+      "signedMeanMs" : 29.884,
+      "signedMedianMs" : 9.0920000000000005,
+      "skipped" : 7,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 12,
+      "unmatchedForecasts" : 6
+    },
+    "companion" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 4,
+          "matches" : 4,
+          "observed" : 4,
+          "precision" : 1,
+          "recall" : 1
+        },
+        "hat" : {
+          "expected" : 78,
+          "matches" : 42,
+          "observed" : 50,
+          "precision" : 0.83999999999999997,
+          "recall" : 0.53800000000000003
+        },
+        "kick" : {
+          "expected" : 41,
+          "matches" : 35,
+          "observed" : 35,
+          "precision" : 1,
+          "recall" : 0.85399999999999998
+        },
+        "openHat" : {
+          "expected" : 8,
+          "matches" : 0,
+          "observed" : 5,
+          "precision" : 0,
+          "recall" : 0
+        },
+        "snare" : {
+          "expected" : 39,
+          "matches" : 32,
+          "observed" : 32,
+          "precision" : 1,
+          "recall" : 0.82099999999999995
+        },
+        "tomHigh" : {
+          "expected" : 0,
+          "matches" : 0,
+          "observed" : 1,
+          "precision" : 0,
+          "recall" : null
+        },
+        "tomLow" : {
+          "expected" : 0,
+          "matches" : 0,
+          "observed" : 1,
+          "precision" : 0,
+          "recall" : null
+        }
+      },
+      "count" : 113,
+      "expected" : 170,
+      "extra" : 15,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 30,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 61,
+        "maxAbsoluteMs" : 5.9210000000000003,
+        "medianAbsoluteMs" : 2.8999999999999999,
+        "p95AbsoluteMs" : 5.4000000000000004,
+        "signedMeanMs" : -0.65100000000000002,
+        "signedMedianMs" : -0.42099999999999999
+      },
+      "maxAbsoluteMs" : 16.683,
+      "maxReachMM" : 637.52300000000002,
+      "medianAbsoluteMs" : 3.1709999999999998,
+      "medianGapMM" : 0,
+      "missed" : 57,
+      "notForecast" : {
+        "count" : 113,
+        "maxAbsoluteMs" : 16.683,
+        "medianAbsoluteMs" : 3.1709999999999998,
+        "p95AbsoluteMs" : 16.649999999999999,
+        "signedMeanMs" : -0.28399999999999997,
+        "signedMedianMs" : -0.29599999999999999
+      },
+      "p95AbsoluteMs" : 16.649999999999999,
+      "p95GapMM" : 0,
+      "planned" : 128,
+      "signedMeanMs" : -0.28399999999999997,
+      "signedMedianMs" : -0.29599999999999999,
+      "skipped" : 0,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "local" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 4,
+          "matches" : 4,
+          "observed" : 4,
+          "precision" : 1,
+          "recall" : 1
+        },
+        "hat" : {
+          "expected" : 78,
+          "matches" : 42,
+          "observed" : 50,
+          "precision" : 0.83999999999999997,
+          "recall" : 0.53800000000000003
+        },
+        "kick" : {
+          "expected" : 41,
+          "matches" : 35,
+          "observed" : 35,
+          "precision" : 1,
+          "recall" : 0.85399999999999998
+        },
+        "openHat" : {
+          "expected" : 8,
+          "matches" : 0,
+          "observed" : 5,
+          "precision" : 0,
+          "recall" : 0
+        },
+        "snare" : {
+          "expected" : 39,
+          "matches" : 32,
+          "observed" : 32,
+          "precision" : 1,
+          "recall" : 0.82099999999999995
+        },
+        "tomHigh" : {
+          "expected" : 0,
+          "matches" : 0,
+          "observed" : 1,
+          "precision" : 0,
+          "recall" : null
+        },
+        "tomLow" : {
+          "expected" : 0,
+          "matches" : 0,
+          "observed" : 1,
+          "precision" : 0,
+          "recall" : null
+        }
+      },
+      "count" : 113,
+      "expected" : 170,
+      "extra" : 15,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 61,
+        "maxAbsoluteMs" : 9.3620000000000001,
+        "medianAbsoluteMs" : 5.5289999999999999,
+        "p95AbsoluteMs" : 8.5540000000000003,
+        "signedMeanMs" : -1.496,
+        "signedMedianMs" : -2.992
+      },
+      "maxAbsoluteMs" : 12.571,
+      "maxReachMM" : 637.82899999999995,
+      "medianAbsoluteMs" : 5.5119999999999996,
+      "medianGapMM" : 0,
+      "missed" : 57,
+      "notForecast" : {
+        "count" : 113,
+        "maxAbsoluteMs" : 12.571,
+        "medianAbsoluteMs" : 5.5119999999999996,
+        "p95AbsoluteMs" : 9.9250000000000007,
+        "signedMeanMs" : -0.78100000000000003,
+        "signedMedianMs" : -2.4289999999999998
+      },
+      "p95AbsoluteMs" : 9.9250000000000007,
+      "p95GapMM" : 0,
+      "planned" : 128,
+      "signedMeanMs" : -0.78100000000000003,
+      "signedMedianMs" : -2.4289999999999998,
+      "skipped" : 0,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "reactive" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 4,
+          "matches" : 4,
+          "observed" : 4,
+          "precision" : 1,
+          "recall" : 1
+        },
+        "hat" : {
+          "expected" : 78,
+          "matches" : 42,
+          "observed" : 50,
+          "precision" : 0.83999999999999997,
+          "recall" : 0.53800000000000003
+        },
+        "kick" : {
+          "expected" : 41,
+          "matches" : 35,
+          "observed" : 35,
+          "precision" : 1,
+          "recall" : 0.85399999999999998
+        },
+        "openHat" : {
+          "expected" : 8,
+          "matches" : 0,
+          "observed" : 5,
+          "precision" : 0,
+          "recall" : 0
+        },
+        "snare" : {
+          "expected" : 39,
+          "matches" : 32,
+          "observed" : 32,
+          "precision" : 1,
+          "recall" : 0.82099999999999995
+        },
+        "tomHigh" : {
+          "expected" : 0,
+          "matches" : 0,
+          "observed" : 1,
+          "precision" : 0,
+          "recall" : null
+        },
+        "tomLow" : {
+          "expected" : 0,
+          "matches" : 0,
+          "observed" : 1,
+          "precision" : 0,
+          "recall" : null
+        }
+      },
+      "count" : 113,
+      "expected" : 170,
+      "extra" : 15,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 33,
+      "impossibleRecovery" : 2,
+      "lockedDownstrokes" : {
+        "count" : 61,
+        "maxAbsoluteMs" : 94.799999999999997,
+        "medianAbsoluteMs" : 64.299999999999997,
+        "p95AbsoluteMs" : 79.028999999999996,
+        "signedMeanMs" : 66.537000000000006,
+        "signedMedianMs" : 64.299999999999997
+      },
+      "maxAbsoluteMs" : 99.632999999999996,
+      "maxReachMM" : 1530.366,
+      "medianAbsoluteMs" : 76.966999999999999,
+      "medianGapMM" : 0,
+      "missed" : 57,
+      "notForecast" : {
+        "count" : 113,
+        "maxAbsoluteMs" : 99.632999999999996,
+        "medianAbsoluteMs" : 76.966999999999999,
+        "p95AbsoluteMs" : 96.257999999999996,
+        "signedMeanMs" : 75.620999999999995,
+        "signedMedianMs" : 76.966999999999999
+      },
+      "p95AbsoluteMs" : 96.257999999999996,
+      "p95GapMM" : 0,
+      "planned" : 128,
+      "signedMeanMs" : 75.620999999999995,
+      "signedMedianMs" : 76.966999999999999,
+      "skipped" : 0,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    }
+  },
+  "stops" : {
+    "basic" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 3,
+          "matches" : 3,
+          "observed" : 3,
+          "precision" : 1,
+          "recall" : 1
+        },
+        "hat" : {
+          "expected" : 16,
+          "matches" : 12,
+          "observed" : 12,
+          "precision" : 1,
+          "recall" : 0.75
+        },
+        "kick" : {
+          "expected" : 15,
+          "matches" : 15,
+          "observed" : 15,
+          "precision" : 1,
+          "recall" : 1
+        },
+        "snare" : {
+          "expected" : 4,
+          "matches" : 4,
+          "observed" : 4,
+          "precision" : 1,
+          "recall" : 1
+        }
+      },
+      "count" : 34,
+      "expected" : 38,
+      "extra" : 0,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "maxAbsoluteMs" : 14.695,
+      "maxReachMM" : 638.17600000000004,
+      "medianAbsoluteMs" : 5.3959999999999999,
+      "medianGapMM" : 0,
+      "missed" : 4,
+      "notForecast" : {
+        "count" : 34,
+        "maxAbsoluteMs" : 14.695,
+        "medianAbsoluteMs" : 5.3959999999999999,
+        "p95AbsoluteMs" : 10.069000000000001,
+        "signedMeanMs" : -2.9870000000000001,
+        "signedMedianMs" : -4.375
+      },
+      "p95AbsoluteMs" : 10.069000000000001,
+      "p95GapMM" : 0,
+      "planned" : 34,
+      "signedMeanMs" : -2.9870000000000001,
+      "signedMedianMs" : -4.375,
+      "skipped" : 0,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "causal" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 3,
+          "matches" : 3,
+          "observed" : 3,
+          "precision" : 1,
+          "recall" : 1
+        },
+        "hat" : {
+          "expected" : 16,
+          "matches" : 13,
+          "observed" : 13,
+          "precision" : 1,
+          "recall" : 0.81299999999999994
+        },
+        "kick" : {
+          "expected" : 15,
+          "matches" : 15,
+          "observed" : 17,
+          "precision" : 0.88200000000000001,
+          "recall" : 1
+        },
+        "snare" : {
+          "expected" : 4,
+          "matches" : 4,
+          "observed" : 4,
+          "precision" : 1,
+          "recall" : 1
+        }
+      },
+      "count" : 35,
+      "expected" : 38,
+      "extra" : 2,
+      "forecast" : {
+        "count" : 2,
+        "maxAbsoluteMs" : 4.9649999999999999,
+        "medianAbsoluteMs" : 4.9649999999999999,
+        "p95AbsoluteMs" : 4.9649999999999999,
+        "signedMeanMs" : -4.2389999999999999,
+        "signedMedianMs" : -3.5129999999999999
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "maxAbsoluteMs" : 98.028000000000006,
+      "maxReachMM" : 640.46699999999998,
+      "medianAbsoluteMs" : 76.736000000000004,
+      "medianGapMM" : 0,
+      "missed" : 3,
+      "notForecast" : {
+        "count" : 33,
+        "maxAbsoluteMs" : 98.028000000000006,
+        "medianAbsoluteMs" : 76.736000000000004,
+        "p95AbsoluteMs" : 82.313999999999993,
+        "signedMeanMs" : 74.805999999999997,
+        "signedMedianMs" : 76.736000000000004
+      },
+      "p95AbsoluteMs" : 82.313999999999993,
+      "p95GapMM" : 0,
+      "planned" : 37,
+      "signedMeanMs" : 70.290000000000006,
+      "signedMedianMs" : 76.736000000000004,
+      "skipped" : 0,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 3,
+      "unmatchedForecasts" : 2
+    },
+    "companion" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 3,
+          "matches" : 3,
+          "observed" : 3,
+          "precision" : 1,
+          "recall" : 1
+        },
+        "hat" : {
+          "expected" : 16,
+          "matches" : 12,
+          "observed" : 12,
+          "precision" : 1,
+          "recall" : 0.75
+        },
+        "kick" : {
+          "expected" : 15,
+          "matches" : 15,
+          "observed" : 15,
+          "precision" : 1,
+          "recall" : 1
+        },
+        "snare" : {
+          "expected" : 4,
+          "matches" : 4,
+          "observed" : 4,
+          "precision" : 1,
+          "recall" : 1
+        }
+      },
+      "count" : 34,
+      "expected" : 38,
+      "extra" : 0,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 30,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "maxAbsoluteMs" : 19.911999999999999,
+      "maxReachMM" : 637.64999999999998,
+      "medianAbsoluteMs" : 15.241,
+      "medianGapMM" : 0,
+      "missed" : 4,
+      "notForecast" : {
+        "count" : 34,
+        "maxAbsoluteMs" : 19.911999999999999,
+        "medianAbsoluteMs" : 15.241,
+        "p95AbsoluteMs" : 18.456,
+        "signedMeanMs" : -5.1239999999999997,
+        "signedMedianMs" : -12.877000000000001
+      },
+      "p95AbsoluteMs" : 18.456,
+      "p95GapMM" : 0,
+      "planned" : 34,
+      "signedMeanMs" : -5.1239999999999997,
+      "signedMedianMs" : -12.877000000000001,
+      "skipped" : 0,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "local" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 3,
+          "matches" : 3,
+          "observed" : 3,
+          "precision" : 1,
+          "recall" : 1
+        },
+        "hat" : {
+          "expected" : 16,
+          "matches" : 12,
+          "observed" : 12,
+          "precision" : 1,
+          "recall" : 0.75
+        },
+        "kick" : {
+          "expected" : 15,
+          "matches" : 15,
+          "observed" : 15,
+          "precision" : 1,
+          "recall" : 1
+        },
+        "snare" : {
+          "expected" : 4,
+          "matches" : 4,
+          "observed" : 4,
+          "precision" : 1,
+          "recall" : 1
+        }
+      },
+      "count" : 34,
+      "expected" : 38,
+      "extra" : 0,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "maxAbsoluteMs" : 14.695,
+      "maxReachMM" : 638.17600000000004,
+      "medianAbsoluteMs" : 5.3959999999999999,
+      "medianGapMM" : 0,
+      "missed" : 4,
+      "notForecast" : {
+        "count" : 34,
+        "maxAbsoluteMs" : 14.695,
+        "medianAbsoluteMs" : 5.3959999999999999,
+        "p95AbsoluteMs" : 10.069000000000001,
+        "signedMeanMs" : -2.9870000000000001,
+        "signedMedianMs" : -4.375
+      },
+      "p95AbsoluteMs" : 10.069000000000001,
+      "p95GapMM" : 0,
+      "planned" : 34,
+      "signedMeanMs" : -2.9870000000000001,
+      "signedMedianMs" : -4.375,
+      "skipped" : 0,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "reactive" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 3,
+          "matches" : 3,
+          "observed" : 3,
+          "precision" : 1,
+          "recall" : 1
+        },
+        "hat" : {
+          "expected" : 16,
+          "matches" : 12,
+          "observed" : 12,
+          "precision" : 1,
+          "recall" : 0.75
+        },
+        "kick" : {
+          "expected" : 15,
+          "matches" : 15,
+          "observed" : 15,
+          "precision" : 1,
+          "recall" : 1
+        },
+        "snare" : {
+          "expected" : 4,
+          "matches" : 4,
+          "observed" : 4,
+          "precision" : 1,
+          "recall" : 1
+        }
+      },
+      "count" : 34,
+      "expected" : 38,
+      "extra" : 0,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "maxAbsoluteMs" : 98.028000000000006,
+      "maxReachMM" : 638.17499999999995,
+      "medianAbsoluteMs" : 77.052999999999997,
+      "medianGapMM" : 0,
+      "missed" : 4,
+      "notForecast" : {
+        "count" : 34,
+        "maxAbsoluteMs" : 98.028000000000006,
+        "medianAbsoluteMs" : 77.052999999999997,
+        "p95AbsoluteMs" : 82.313999999999993,
+        "signedMeanMs" : 74.953999999999994,
+        "signedMedianMs" : 77.052999999999997
+      },
+      "p95AbsoluteMs" : 82.313999999999993,
+      "p95GapMM" : 0,
+      "planned" : 34,
+      "signedMeanMs" : 74.953999999999994,
+      "signedMedianMs" : 77.052999999999997,
+      "skipped" : 0,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    }
+  },
+  "toleranceMM" : 6,
+  "toms" : {
+    "basic" : {
+      "byVoice" : {
+        "tomHigh" : {
+          "expected" : 42,
+          "matches" : 41,
+          "observed" : 41,
+          "precision" : 1,
+          "recall" : 0.97599999999999998
+        },
+        "tomLow" : {
+          "expected" : 42,
+          "matches" : 34,
+          "observed" : 34,
+          "precision" : 1,
+          "recall" : 0.81000000000000005
+        }
+      },
+      "count" : 75,
+      "expected" : 84,
+      "extra" : 0,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 8,
+      "lockedDownstrokes" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "maxAbsoluteMs" : 15.557,
+      "maxReachMM" : 567.40300000000002,
+      "medianAbsoluteMs" : 4.6020000000000003,
+      "medianGapMM" : 0,
+      "missed" : 9,
+      "notForecast" : {
+        "count" : 75,
+        "maxAbsoluteMs" : 15.557,
+        "medianAbsoluteMs" : 4.6020000000000003,
+        "p95AbsoluteMs" : 13.266999999999999,
+        "signedMeanMs" : 4.8680000000000003,
+        "signedMedianMs" : 4.242
+      },
+      "p95AbsoluteMs" : 13.266999999999999,
+      "p95GapMM" : 0,
+      "planned" : 75,
+      "signedMeanMs" : 4.8680000000000003,
+      "signedMedianMs" : 4.242,
+      "skipped" : 0,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "causal" : {
+      "byVoice" : {
+        "tomHigh" : {
+          "expected" : 42,
+          "matches" : 41,
+          "observed" : 41,
+          "precision" : 1,
+          "recall" : 0.97599999999999998
+        },
+        "tomLow" : {
+          "expected" : 42,
+          "matches" : 34,
+          "observed" : 34,
+          "precision" : 1,
+          "recall" : 0.81000000000000005
+        }
+      },
+      "count" : 75,
+      "expected" : 84,
+      "extra" : 0,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "maxAbsoluteMs" : 89.162000000000006,
+      "maxReachMM" : 548.82899999999995,
+      "medianAbsoluteMs" : 75.965000000000003,
+      "medianGapMM" : 0,
+      "missed" : 9,
+      "notForecast" : {
+        "count" : 75,
+        "maxAbsoluteMs" : 89.162000000000006,
+        "medianAbsoluteMs" : 75.965000000000003,
+        "p95AbsoluteMs" : 84.195999999999998,
+        "signedMeanMs" : 76.424000000000007,
+        "signedMedianMs" : 75.965000000000003
+      },
+      "p95AbsoluteMs" : 84.195999999999998,
+      "p95GapMM" : 0,
+      "planned" : 75,
+      "signedMeanMs" : 76.424000000000007,
+      "signedMedianMs" : 75.965000000000003,
+      "skipped" : 0,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "companion" : {
+      "byVoice" : {
+        "tomHigh" : {
+          "expected" : 42,
+          "matches" : 41,
+          "observed" : 41,
+          "precision" : 1,
+          "recall" : 0.97599999999999998
+        },
+        "tomLow" : {
+          "expected" : 42,
+          "matches" : 34,
+          "observed" : 34,
+          "precision" : 1,
+          "recall" : 0.81000000000000005
+        }
+      },
+      "count" : 75,
+      "expected" : 84,
+      "extra" : 0,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 30,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "maxAbsoluteMs" : 23.289999999999999,
+      "maxReachMM" : 571.67600000000004,
+      "medianAbsoluteMs" : 9.0449999999999999,
+      "medianGapMM" : 0,
+      "missed" : 9,
+      "notForecast" : {
+        "count" : 75,
+        "maxAbsoluteMs" : 23.289999999999999,
+        "medianAbsoluteMs" : 9.0449999999999999,
+        "p95AbsoluteMs" : 18.574000000000002,
+        "signedMeanMs" : 4.9740000000000002,
+        "signedMedianMs" : 5.3310000000000004
+      },
+      "p95AbsoluteMs" : 18.574000000000002,
+      "p95GapMM" : 0,
+      "planned" : 75,
+      "signedMeanMs" : 4.9740000000000002,
+      "signedMedianMs" : 5.3310000000000004,
+      "skipped" : 0,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "local" : {
+      "byVoice" : {
+        "tomHigh" : {
+          "expected" : 42,
+          "matches" : 41,
+          "observed" : 41,
+          "precision" : 1,
+          "recall" : 0.97599999999999998
+        },
+        "tomLow" : {
+          "expected" : 42,
+          "matches" : 34,
+          "observed" : 34,
+          "precision" : 1,
+          "recall" : 0.81000000000000005
+        }
+      },
+      "count" : 75,
+      "expected" : 84,
+      "extra" : 0,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "maxAbsoluteMs" : 15.557,
+      "maxReachMM" : 573.154,
+      "medianAbsoluteMs" : 4.6020000000000003,
+      "medianGapMM" : 0,
+      "missed" : 9,
+      "notForecast" : {
+        "count" : 75,
+        "maxAbsoluteMs" : 15.557,
+        "medianAbsoluteMs" : 4.6020000000000003,
+        "p95AbsoluteMs" : 13.266999999999999,
+        "signedMeanMs" : 4.8680000000000003,
+        "signedMedianMs" : 4.242
+      },
+      "p95AbsoluteMs" : 13.266999999999999,
+      "p95GapMM" : 0,
+      "planned" : 75,
+      "signedMeanMs" : 4.8680000000000003,
+      "signedMedianMs" : 4.242,
+      "skipped" : 0,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "reactive" : {
+      "byVoice" : {
+        "tomHigh" : {
+          "expected" : 42,
+          "matches" : 41,
+          "observed" : 41,
+          "precision" : 1,
+          "recall" : 0.97599999999999998
+        },
+        "tomLow" : {
+          "expected" : 42,
+          "matches" : 34,
+          "observed" : 34,
+          "precision" : 1,
+          "recall" : 0.81000000000000005
+        }
+      },
+      "count" : 75,
+      "expected" : 84,
+      "extra" : 0,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 0,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 8,
+      "lockedDownstrokes" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "maxAbsoluteMs" : 89.162000000000006,
+      "maxReachMM" : 465.56,
+      "medianAbsoluteMs" : 75.965000000000003,
+      "medianGapMM" : 0,
+      "missed" : 9,
+      "notForecast" : {
+        "count" : 75,
+        "maxAbsoluteMs" : 89.162000000000006,
+        "medianAbsoluteMs" : 75.965000000000003,
+        "p95AbsoluteMs" : 84.195999999999998,
+        "signedMeanMs" : 76.424000000000007,
+        "signedMedianMs" : 75.965000000000003
+      },
+      "p95AbsoluteMs" : 84.195999999999998,
+      "p95GapMM" : 0,
+      "planned" : 75,
+      "signedMeanMs" : 76.424000000000007,
+      "signedMedianMs" : 75.965000000000003,
+      "skipped" : 0,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    }
+  }
+}

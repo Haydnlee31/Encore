@@ -1,0 +1,197 @@
+{
+  "failedChecks" : [
+
+  ],
+  "guitarBend" : {
+    "standard" : {
+      "firstVoiceSeconds" : null,
+      "forwardFraction" : 0.64300000000000002,
+      "frames" : 560,
+      "maxVoice" : 0,
+      "voiceAbove008" : 0
+    },
+    "withoutParts" : {
+      "firstVoiceSeconds" : null,
+      "forwardFraction" : 0.627,
+      "frames" : 560,
+      "maxVoice" : 0,
+      "voiceAbove008" : 0
+    }
+  },
+  "isolated_bass" : {
+    "standard" : {
+      "firstVoiceSeconds" : null,
+      "forwardFraction" : 0,
+      "frames" : 12172,
+      "maxVoice" : 0,
+      "voiceAbove008" : 0
+    },
+    "withoutParts" : {
+      "firstVoiceSeconds" : null,
+      "forwardFraction" : 0.48299999999999998,
+      "frames" : 12172,
+      "maxVoice" : 0,
+      "voiceAbove008" : 0
+    }
+  },
+  "isolated_drums" : {
+    "standard" : {
+      "firstVoiceSeconds" : null,
+      "forwardFraction" : 0,
+      "frames" : 12172,
+      "maxVoice" : 0,
+      "voiceAbove008" : 0
+    },
+    "withoutParts" : {
+      "firstVoiceSeconds" : null,
+      "forwardFraction" : 0.025999999999999999,
+      "frames" : 12172,
+      "maxVoice" : 0,
+      "voiceAbove008" : 0
+    }
+  },
+  "isolated_guitar" : {
+    "standard" : {
+      "firstVoiceSeconds" : null,
+      "forwardFraction" : 0.059999999999999998,
+      "frames" : 12172,
+      "maxVoice" : 0,
+      "voiceAbove008" : 0
+    },
+    "withoutParts" : {
+      "firstVoiceSeconds" : null,
+      "forwardFraction" : 0.59799999999999998,
+      "frames" : 12172,
+      "maxVoice" : 0,
+      "voiceAbove008" : 0
+    }
+  },
+  "isolated_keys" : {
+    "standard" : {
+      "firstVoiceSeconds" : null,
+      "forwardFraction" : 0,
+      "frames" : 12172,
+      "maxVoice" : 0,
+      "voiceAbove008" : 0
+    },
+    "withoutParts" : {
+      "firstVoiceSeconds" : null,
+      "forwardFraction" : 0.76200000000000001,
+      "frames" : 12172,
+      "maxVoice" : 0,
+      "voiceAbove008" : 0
+    }
+  },
+  "melody_bass" : {
+    "standard" : {
+      "firstVoiceSeconds" : null,
+      "forwardFraction" : 0,
+      "frames" : 1277,
+      "maxVoice" : 0,
+      "voiceAbove008" : 0
+    },
+    "withoutParts" : {
+      "firstVoiceSeconds" : null,
+      "forwardFraction" : 0.14299999999999999,
+      "frames" : 1277,
+      "maxVoice" : 0,
+      "voiceAbove008" : 0
+    }
+  },
+  "melody_guitar" : {
+    "standard" : {
+      "firstVoiceSeconds" : null,
+      "forwardFraction" : 0.82599999999999996,
+      "frames" : 1277,
+      "maxVoice" : 0,
+      "voiceAbove008" : 0
+    },
+    "withoutParts" : {
+      "firstVoiceSeconds" : null,
+      "forwardFraction" : 0.86499999999999999,
+      "frames" : 1277,
+      "maxVoice" : 0,
+      "voiceAbove008" : 0
+    }
+  },
+  "melody_keys" : {
+    "standard" : {
+      "firstVoiceSeconds" : null,
+      "forwardFraction" : 0,
+      "frames" : 1277,
+      "maxVoice" : 0,
+      "voiceAbove008" : 0
+    },
+    "withoutParts" : {
+      "firstVoiceSeconds" : null,
+      "forwardFraction" : 0.86499999999999999,
+      "frames" : 1277,
+      "maxVoice" : 0,
+      "voiceAbove008" : 0
+    }
+  },
+  "melody_vocal" : {
+    "standard" : {
+      "firstVoiceSeconds" : 0.57599999999999996,
+      "forwardFraction" : 0,
+      "frames" : 1277,
+      "maxVoice" : 0.90200000000000002,
+      "voiceAbove008" : 1010
+    },
+    "withoutParts" : {
+      "firstVoiceSeconds" : null,
+      "forwardFraction" : 0.50700000000000001,
+      "frames" : 1277,
+      "maxVoice" : 0,
+      "voiceAbove008" : 0
+    }
+  },
+  "muted_guitar" : {
+    "standard" : {
+      "firstVoiceSeconds" : null,
+      "forwardFraction" : 0,
+      "frames" : 12172,
+      "maxVoice" : 0,
+      "voiceAbove008" : 0
+    },
+    "withoutParts" : {
+      "firstVoiceSeconds" : null,
+      "forwardFraction" : 0.66300000000000003,
+      "frames" : 12172,
+      "maxVoice" : 0,
+      "voiceAbove008" : 0
+    }
+  },
+  "soundcheck" : {
+    "standard" : {
+      "firstVoiceSeconds" : null,
+      "forwardFraction" : 0.029999999999999999,
+      "frames" : 12172,
+      "maxVoice" : 0,
+      "voiceAbove008" : 0
+    },
+    "withoutParts" : {
+      "firstVoiceSeconds" : null,
+      "forwardFraction" : 0.75800000000000001,
+      "frames" : 12172,
+      "maxVoice" : 0,
+      "voiceAbove008" : 0
+    }
+  },
+  "speechLike" : {
+    "standard" : {
+      "firstVoiceSeconds" : null,
+      "forwardFraction" : 0,
+      "frames" : 1795,
+      "maxVoice" : 0,
+      "voiceAbove008" : 0
+    },
+    "withoutParts" : {
+      "firstVoiceSeconds" : null,
+      "forwardFraction" : 0.75800000000000001,
+      "frames" : 1795,
+      "maxVoice" : 0,
+      "voiceAbove008" : 0
+    }
+  }
+}

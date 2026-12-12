@@ -1,0 +1,26 @@
+#!/bin/zsh
+set -euo pipefail
+cd "${0:A:h:h}"
+work=.work/capture
+mkdir -p "$work"
+target=arm64-apple-macos14.4
+flags=(-target "$target" -std=c11 -Wall -Wextra -Werror -ISources/Capture)
+xcrun clang "${flags[@]}" -O2 -c Sources/Capture/CaptureRing.c -o "$work/CaptureRing.o"
+xcrun clang "${flags[@]}" -O2 Tests/Capture/RingChecks.c "$work/CaptureRing.o" -o "$work/ring"
+"$work/ring"
+swiftFlags=(-target "$target" -swift-version 5 -O -warnings-as-errors
+    -import-objc-header Sources/Capture/CaptureBridge.h Sources/Capture/*.swift Tests/Capture/CaptureChecks.swift)
+xcrun swiftc "${swiftFlags[@]}" "$work/CaptureRing.o" -o "$work/capture-checks"
+"$work/capture-checks"
+if [[ ${CAPTURE_SANITIZERS:-0} == 1 ]]; then
+    for sanitizer in thread address,undefined; do
+        print "Checking C ring: $sanitizer"
+        xcrun clang "${flags[@]}" -O1 -g -fsanitize="$sanitizer" -fno-sanitize-recover=all \
+            Tests/Capture/RingChecks.c Sources/Capture/CaptureRing.c -o "$work/ring-$sanitizer"
+        "$work/ring-$sanitizer"
+    done
+    print 'Checking Swift worker and C bridge: thread'
+    xcrun clang "${flags[@]}" -O1 -g -fsanitize=thread -c Sources/Capture/CaptureRing.c -o "$work/bridge-tsan.o"
+    xcrun swiftc "${swiftFlags[@]}" -g -sanitize=thread "$work/bridge-tsan.o" -o "$work/checks-tsan"
+    TSAN_OPTIONS=halt_on_error=1 "$work/checks-tsan"
+fi

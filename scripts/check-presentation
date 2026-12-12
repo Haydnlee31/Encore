@@ -1,0 +1,16 @@
+#!/bin/zsh
+set -euo pipefail
+cd "${0:A:h:h}"
+mkdir -p .work/presentation Evidence
+echo 'Measuring presentation in a visible, muted window. Keep it unobstructed for each run.'
+function measure() {
+  local label=$1
+  shift
+  dist/ENCORE.app/Contents/MacOS/Encore --demo --smoke 62 --present \
+    --timeline ".work/presentation/$label.csv" "$@" | tee "Evidence/$label.log"
+}
+scripts/build
+measure concert
+measure companion --companion
+measure advance --offset 0.080
+scripts/check-stage --presentation

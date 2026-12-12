@@ -1,0 +1,378 @@
+0.000 · idle
+1.400 · intimate
+4.427 · groove
+0.000 · idle
+1.399 · intimate
+4.425 · groove
+0.000 · idle
+1.114 · intimate
+Start #1 · (1136.0, 682.0) · offset 0.0
+0.000 · idle
+1.391 · intimate
+4.427 · groove
+30s RSS 73.4 MiB · ahead 3.64 · history 12.44 · 1570 frames
+10.280 · rising
+20.983 · breakdown
+22.254 · groove
+29.427 · rising
+33.425 · peak
+60s RSS 80.0 MiB · ahead 3.63 · history 42.53 · 3370 frames
+50.834 · breakdown
+51.620 · intimate
+54.095 · breakdown
+55.433 · recovery
+58.174 · idle
+Start #2 · (442.0, 278.0) · offset 0.08
+90s RSS 87.6 MiB · ahead 2.57 · history 3.52 · 4929 frames
+1.027 · intimate
+120s RSS 84.6 MiB · ahead 2.56 · history 33.62 · 5829 frames
+36.380 · breakdown
+37.718 · recovery
+40.458 · idle
+Start #3 · (1136.0, 682.0) · offset -0.05
+0.040 · intimate
+1.173 · groove
+8.506 · rising
+150s RSS 87.9 MiB · ahead 3.08 · history 11.68 · 6987 frames
+9.971 · peak
+24.333 · breakdown
+25.669 · recovery
+Start #4 · (1136.0, 682.0) · offset 0.0
+0.000 · idle
+1.111 · intimate
+180s RSS 88.8 MiB · ahead 3.70 · history 15.22 · 8695 frames
+36.464 · breakdown
+37.784 · recovery
+40.528 · idle
+210s RSS 88.0 MiB · ahead 3.69 · history 45.32 · 10495 frames
+47.401 · intimate
+50.445 · groove
+56.096 · rising
+66.984 · breakdown
+68.238 · groove
+240s RSS 88.7 MiB · ahead 3.68 · history 75.41 · 12295 frames
+75.430 · rising
+79.441 · peak
+96.834 · breakdown
+97.621 · intimate
+100.095 · breakdown
+101.434 · recovery
+270s RSS 87.7 MiB · ahead 3.67 · history 78.50 · 14095 frames
+104.177 · idle
+108.123 · intimate
+103.773 · recovery
+104.184 · idle
+108.115 · intimate
+300s RSS 84.8 MiB · ahead 2.66 · history 78.51 · 15895 frames
+143.468 · breakdown
+144.789 · recovery
+147.532 · idle
+330s RSS 82.5 MiB · ahead 2.65 · history 78.60 · 17695 frames
+154.389 · intimate
+157.449 · groove
+163.185 · rising
+Start #5 · (442.0, 278.0) · offset 0.0
+0.000 · idle
+1.131 · intimate
+360s RSS 86.4 MiB · ahead 4.03 · history 18.57 · 19055 frames
+36.450 · breakdown
+37.787 · recovery
+40.529 · idle
+390s RSS 89.6 MiB · ahead 2.38 · history 47.02 · 19955 frames
+Start #6 · (1136.0, 682.0) · offset 0.08
+1.311 · intimate
+4.355 · groove
+10.190 · rising
+20.895 · breakdown
+22.164 · groove
+420s RSS 89.3 MiB · ahead 2.65 · history 25.26 · 21531 frames
+29.340 · rising
+33.353 · peak
+50.762 · breakdown
+51.547 · intimate
+450s RSS 87.5 MiB · ahead 2.64 · history 55.35 · 23331 frames
+54.007 · breakdown
+55.345 · recovery
+58.087 · idle
+Start #7 · (1136.0, 682.0) · offset -0.05
+0.044 · intimate
+1.178 · groove
+8.518 · rising
+9.966 · peak
+480s RSS 89.9 MiB · ahead 3.78 · history 18.60 · 24924 frames
+24.333 · breakdown
+25.666 · recovery
+Start #8 · (442.0, 278.0) · offset 0.0
+0.000 · idle
+1.131 · intimate
+510s RSS 90.8 MiB · ahead 3.25 · history 20.80 · 26098 frames
+36.449 · breakdown
+37.787 · recovery
+40.530 · idle
+47.387 · intimate
+540s RSS 90.4 MiB · ahead 3.24 · history 50.89 · 26998 frames
+50.464 · groove
+56.117 · rising
+66.987 · breakdown
+68.257 · groove
+75.449 · rising
+570s RSS 91.6 MiB · ahead 3.23 · history 77.95 · 27898 frames
+79.429 · peak
+96.855 · breakdown
+97.624 · intimate
+100.099 · breakdown
+101.435 · recovery
+104.180 · idle
+600s RSS 89.8 MiB · ahead 3.22 · history 78.04 · 28798 frames
+108.127 · intimate
+104.259 · idle
+108.111 · intimate
+630s RSS 90.1 MiB · ahead 3.90 · history 76.74 · 29698 frames
+143.465 · breakdown
+144.803 · recovery
+147.544 · idle
+660s RSS 90.1 MiB · ahead 3.89 · history 76.83 · 30598 frames
+154.401 · intimate
+157.444 · groove
+163.197 · rising
+Start #9 · (1136.0, 682.0) · offset 0.0
+0.000 · idle
+1.394 · intimate
+4.420 · groove
+10.273 · rising
+690s RSS 90.3 MiB · ahead 3.60 · history 24.14 · 32112 frames
+20.977 · breakdown
+22.248 · groove
+29.421 · rising
+33.434 · peak
+720s RSS 85.9 MiB · ahead 3.60 · history 54.23 · 33912 frames
+50.845 · breakdown
+51.631 · intimate
+54.089 · breakdown
+55.426 · recovery
+58.170 · idle
+Start #10 · (1136.0, 682.0) · offset 0.08
+1.042 · intimate
+750s RSS 89.9 MiB · ahead 2.99 · history 15.78 · 35505 frames
+36.378 · breakdown
+37.699 · recovery
+40.442 · idle
+780s RSS 90.0 MiB · ahead 2.98 · history 45.87 · 37305 frames
+Start #11 · (442.0, 278.0) · offset -0.05
+0.055 · intimate
+1.187 · groove
+8.522 · rising
+9.986 · peak
+810s RSS 90.2 MiB · ahead 3.11 · history 23.63 · 38297 frames
+24.332 · breakdown
+25.667 · recovery
+Start #12 · (1136.0, 682.0) · offset 0.0
+0.000 · idle
+1.116 · intimate
+840s RSS 90.5 MiB · ahead 3.11 · history 26.93 · 39910 frames
+36.452 · breakdown
+37.791 · recovery
+40.533 · idle
+47.389 · intimate
+50.434 · groove
+870s RSS 90.7 MiB · ahead 3.10 · history 57.02 · 41710 frames
+56.101 · rising
+66.973 · breakdown
+68.244 · groove
+75.435 · rising
+79.432 · peak
+900s RSS 88.7 MiB · ahead 3.09 · history 78.04 · 43510 frames
+96.841 · breakdown
+97.625 · intimate
+100.102 · breakdown
+101.438 · recovery
+104.181 · idle
+108.111 · intimate
+930s RSS 87.4 MiB · ahead 3.08 · history 78.13 · 45310 frames
+104.029 · recovery
+104.179 · idle
+108.126 · intimate
+960s RSS 88.8 MiB · ahead 3.73 · history 76.92 · 47110 frames
+143.462 · breakdown
+144.798 · recovery
+147.542 · idle
+154.399 · intimate
+157.443 · groove
+990s RSS 89.0 MiB · ahead 3.74 · history 77.01 · 48909 frames
+163.195 · rising
+Start #13 · (1136.0, 682.0) · offset 0.0
+0.000 · idle
+1.115 · intimate
+1020s RSS 92.0 MiB · ahead 2.54 · history 29.16 · 50708 frames
+36.451 · breakdown
+37.790 · recovery
+40.533 · idle
+Start #14 · (442.0, 278.0) · offset 0.08
+1.326 · intimate
+4.370 · groove
+1050s RSS 90.7 MiB · ahead 4.01 · history 8.54 · 52186 frames
+10.189 · rising
+20.892 · breakdown
+22.163 · groove
+29.353 · rising
+33.367 · peak
+1080s RSS 84.8 MiB · ahead 4.00 · history 38.63 · 53086 frames
+50.760 · breakdown
+51.563 · intimate
+54.038 · breakdown
+55.343 · recovery
+58.085 · idle
+1110s RSS 79.5 MiB · ahead 1.30 · history 65.99 · 53986 frames
+Start #15 · (1136.0, 682.0) · offset -0.05
+0.042 · intimate
+1.175 · groove
+8.508 · rising
+9.975 · peak
+24.333 · breakdown
+25.667 · recovery
+1140s RSS 76.7 MiB · ahead 2.17 · history 29.00 · 55608 frames
+Start #16 · (1136.0, 682.0) · offset 0.0
+0.000 · idle
+1.113 · intimate
+1170s RSS 78.3 MiB · ahead 3.76 · history 33.62 · 57401 frames
+36.450 · breakdown
+37.787 · recovery
+40.530 · idle
+47.403 · intimate
+50.446 · groove
+56.100 · rising
+1200s RSS 81.8 MiB · ahead 3.75 · history 63.71 · 59201 frames
+66.985 · breakdown
+68.241 · groove
+75.430 · rising
+79.429 · peak
+1230s RSS 57.9 MiB · ahead 3.74 · history 78.78 · 61001 frames
+96.837 · breakdown
+97.623 · intimate
+100.099 · breakdown
+101.436 · recovery
+104.179 · idle
+108.109 · intimate
+104.533 · idle
+1260s RSS 51.0 MiB · ahead 16.11 · history 77.20 · 62798 frames
+108.121 · intimate
+1290s RSS 50.6 MiB · ahead 2.73 · history 78.87 · 64598 frames
+143.458 · breakdown
+144.796 · recovery
+147.539 · idle
+154.396 · intimate
+157.440 · groove
+163.192 · rising
+Start #17 · (442.0, 278.0) · offset 0.0
+0.000 · idle
+1.392 · intimate
+1320s RSS 55.1 MiB · ahead 4.01 · history 6.87 · 66305 frames
+4.436 · groove
+10.289 · rising
+20.991 · breakdown
+22.263 · groove
+29.420 · rising
+1350s RSS 50.5 MiB · ahead 4.00 · history 36.96 · 67205 frames
+33.433 · peak
+50.860 · breakdown
+51.629 · intimate
+54.104 · breakdown
+55.442 · recovery
+58.185 · idle
+1380s RSS 53.9 MiB · ahead 2.97 · history 65.99 · 68105 frames
+Start #18 · (1136.0, 682.0) · offset 0.08
+1.027 · intimate
+1410s RSS 51.6 MiB · ahead 3.90 · history 28.60 · 69744 frames
+36.380 · breakdown
+37.701 · recovery
+40.443 · idle
+Start #19 · (1136.0, 682.0) · offset -0.05
+0.054 · intimate
+1.170 · groove
+1440s RSS 55.1 MiB · ahead 2.57 · history 5.20 · 71361 frames
+8.504 · rising
+9.970 · peak
+24.333 · breakdown
+25.667 · recovery
+Start #20 · (442.0, 278.0) · offset 0.0
+0.000 · idle
+1.133 · intimate
+1470s RSS 55.0 MiB · ahead 3.00 · history 8.54 · 72901 frames
+1500s RSS 52.5 MiB · ahead 2.99 · history 38.63 · 73801 frames
+36.451 · breakdown
+37.791 · recovery
+40.532 · idle
+47.390 · intimate
+50.434 · groove
+56.119 · rising
+1530s RSS 57.5 MiB · ahead 2.98 · history 68.73 · 74701 frames
+66.990 · breakdown
+68.261 · groove
+75.450 · rising
+79.430 · peak
+1560s RSS 51.2 MiB · ahead 2.97 · history 77.77 · 75601 frames
+96.857 · breakdown
+97.627 · intimate
+100.101 · breakdown
+101.440 · recovery
+104.182 · idle
+108.129 · intimate
+104.299 · idle
+108.113 · intimate
+1590s RSS 47.6 MiB · ahead 10.30 · history 77.20 · 76501 frames
+1620s RSS 46.5 MiB · ahead 3.61 · history 76.55 · 77401 frames
+143.467 · breakdown
+144.804 · recovery
+147.546 · idle
+154.404 · intimate
+157.447 · groove
+163.200 · rising
+Start #21 · (1136.0, 682.0) · offset 0.0
+0.000 · idle
+1.111 · intimate
+1650s RSS 53.4 MiB · ahead 3.17 · history 11.88 · 78562 frames
+36.447 · breakdown
+37.784 · recovery
+1680s RSS 51.9 MiB · ahead 3.16 · history 41.97 · 80362 frames
+40.526 · idle
+Start #22 · (1136.0, 682.0) · offset 0.08
+1.310 · intimate
+4.354 · groove
+10.189 · rising
+1710s RSS 50.1 MiB · ahead 3.67 · history 20.24 · 81973 frames
+20.893 · breakdown
+22.163 · groove
+29.338 · rising
+33.352 · peak
+1740s RSS 57.7 MiB · ahead 3.66 · history 50.33 · 83773 frames
+50.761 · breakdown
+51.545 · intimate
+54.022 · breakdown
+55.343 · recovery
+58.086 · idle
+Start #23 · (442.0, 278.0) · offset -0.05
+0.053 · intimate
+1.187 · groove
+8.520 · rising
+1770s RSS 58.6 MiB · ahead 3.07 · history 11.85 · 85100 frames
+9.987 · peak
+24.332 · breakdown
+25.667 · recovery
+Start #24 · (1136.0, 682.0) · offset 0.0
+0.000 · idle
+1.115 · intimate
+1800s RSS 57.9 MiB · ahead 3.18 · history 15.22 · 86362 frames
+Smoke (1136.0, 682.0) · Playing at 23.35725378806517 · 87039 frames · 0 missed · 0 unavailable
+Draw interval ms n=87038 mean=20.800 p50=16.750 p95=33.835 p99=35.142 max=178.871
+Schedule ms n=87039 mean=0.072 p50=0.061 p95=0.084 p99=0.123 max=73.166
+CPU encode ms n=87039 mean=0.786 p50=0.846 p95=1.318 p99=1.552 max=7.921
+GPU ms n=87039 mean=7.470 p50=8.407 p95=13.182 p99=14.067 max=33.853
+Presented 0 · zero or stale timestamp 87039
+Present interval ms no samples
+Frame start to present ms no samples
+Absolute local display prediction error ms no samples
+Window visible to compositor: false · scale 1.0
+1811.30 s elapsed · 10.87% of one CPU · peak 92.6 MiB · final 60.9 MiB
+Buffered history max 78.969 s · ahead min 2.366 max 17.928 s · 0 frames <200 ms ahead
+Last decode + direction per observed advance ms n=1008 mean=0.329 p50=0.325 p95=0.618 p99=0.770 max=1.890
+Inspection · 24 playlist loads · 5 reprises · 67 checks · 0 failures

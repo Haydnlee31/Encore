@@ -1,0 +1,21 @@
+#!/bin/zsh
+set -euo pipefail
+cd "${0:A:h:h}"
+blender=${BLENDER:-/Applications/Blender.app/Contents/MacOS/Blender}
+if [[ ! -x "$blender" && -x .work/tools/blender/Blender.app/Contents/MacOS/Blender ]]; then
+  blender=.work/tools/blender/Blender.app/Contents/MacOS/Blender
+fi
+if [[ ! -x "$blender" ]]; then
+  echo 'Set BLENDER to the executable inside Blender 4.5 LTS.' >&2
+  exit 1
+fi
+if [[ ${1:-} == --tableau ]]; then
+  shift
+  mkdir -p .work Evidence
+  swiftc -swift-version 5 -O -whole-module-optimization Sources/{Analysis,Performance,Stage}/*.swift \
+      Sources/Audio/Session.swift Sources/Capture/{TapTypes,TapHardware}.swift \
+      Tools/Models/Freeze.swift -o .work/freeze
+  .work/freeze "$@"
+  exec "$blender" -b --factory-startup -t 4 --python-exit-code 1 -P Tools/Models/tableau.py -- "$@"
+fi
+exec "$blender" -b --factory-startup -t 4 --python-exit-code 1 -P Tools/Models/workshop.py

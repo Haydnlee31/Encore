@@ -1,0 +1,48 @@
+# Listening to other apps
+
+**Status: partial.** ENCORE's native Core Audio path builds for Apple Silicon, macOS 14.4 or later. Synthetic buffer, timing and lifecycle checks passed. No live tap, authorization prompt, external playback, service, microphone or physical route change was exercised in this implementation pass. A successful demo or file test is not evidence of live capture.
+
+## Use and privacy
+
+1. Open the bundled `ENCORE.app`. Start audio you have permission to analyze in another app, then open the source picker. Only processes currently running output I/O are offered. Refresh the choices after starting a player. A command-line player can appear as `afplay (PID)` rather than a GUI app.
+2. Select the narrowest suitable source. A browser is **not a tab**: its output can include other tabs, windows, profiles and notifications. ENCORE groups active clients inside a running app's bundle and recognizes matching helper bundle IDs when paths are missing. It does not guess which browser owns an ambiguous shared service. Unidentified clients stay separate, labeled by PID. The selection is a snapshot, not a subscription to newly launched helpers. Reselect after a browser or helper restarts.
+3. **System audio (except ENCORE)** includes other apps and alerts. ENCORE refuses this selection if it cannot verify its own Core Audio process ID. An empty, stale or failed process choice never falls back to the system mix.
+4. Only explicitly starting listening opens the tap. Stop listening to close it. The tap is private and unmuted; the original player remains responsible for playback. Its private aggregate has only a tap, no physical input or output device. ENCORE never routes captured samples to a speaker, file or network. There is no microphone, screen-video, account or service fallback. Use the demo or a permitted local file instead when capture is unavailable.
+
+## A separate-player soundcheck
+
+Press **⌘L → Test With a Separate Player…**. Check your volume first. **Start Soundcheck** stops the current source, launches `/usr/bin/afplay` at 25% gain with the original 61-second *Last Light*, and waits up to five seconds for that process to open an output. Only the PID of the new child is eligible. There is no system-mix fallback. A system prompt can consume part of the track; try again after granting permission if needed. **⌘.** stops the test and child. On normal completion look for signal status, best tempo lock (the score is 120 BPM), packet count and drops. Use **D** during playback to inspect the stream. This path is implemented but **not run** here.
+
+## Services and scope
+
+There are no service logins, private APIs, extraction tools, DRM workarounds or bundled service clients. macOS permission is not permission from a service or rightsholder. The [Spotify Developer Policy](https://developer.spotify.com/policy) restricts analysis and synchronization of Spotify content in integrations. [YouTube's terms](https://www.youtube.com/static?template=terms) restrict uses outside authorized access; the [YouTube API developer policies](https://developers.google.com/youtube/terms/developer-policies) also restrict separating audio and video. Developer policies address integrations, not blanket permission for a desktop tap. Neither service was used or certified. Test with the original music or another explicitly authorized source.
+
+## Permission and recovery
+
+Apple documents the process tap and `NSAudioCaptureUsageDescription` from macOS 14.2. This app's deployment minimum is stricter: **14.4**. Include a nonempty `NSAudioCaptureUsageDescription` string in the final app's `Info.plist` explaining that permitted audio is analyzed locally to animate the band. ENCORE checks it before creating any tap. The system can prompt for **system audio recording** when recording first starts from the aggregate device. No private permission query or reset is used.
+
+- **Access denied or unexpected silence:** Check ENCORE under System Settings → Privacy & Security → Screen & System Audio Recording. Look for the audio-only section if present; wording varies by macOS release. Reopen the same app build and retry. Microphone access isn't needed. Changes in signing identity can affect how macOS recognizes an app.
+- **Quiet:** Valid zero-valued buffers are delivered as silence, not classified as a denial. Protected content, missing permission and genuinely silent output can be indistinguishable. ENCORE does not bypass restrictions. Try an authorized unprotected source.
+- **Disconnected:** If a selected process vanishes, a PID no longer matches its audio object, the default output changes, a device disappears or its rate changes, the main-queue monitor stops the session and reports a reason. Start the player again, reopen the picker and reselect. The app does not silently broaden the capture scope or restart after sleep.
+- **No buffers:** Four seconds without newly accepted packets triggers a retry message. Continuous invalid input or a blocked consumer produces a separate buffer warning. Some players suspend I/O when paused; resume playback before retrying. A legitimate authorization prompt may also delay data.
+
+Apple references: [Capturing system audio with Core Audio taps](https://developer.apple.com/documentation/coreaudio/capturing-system-audio-with-core-audio-taps) and [NSAudioCaptureUsageDescription](https://developer.apple.com/documentation/bundleresources/information-property-list/nsaudiocaptureusagedescription). The open and close calls, stream layout and timestamp semantics were also checked against the SDK's public Core Audio headers.
+
+## Integration and timing
+
+- Compile `Sources/Capture/CaptureRing.c` with Clang, then link the object with all Swift sources in one module using `-swift-version 5 -O -target arm64-apple-macos14.4 -import-objc-header Sources/Capture/CaptureBridge.h`. The check script demonstrates the standalone build. No third-party dependency is needed.
+- `AudioTap.sources()` returns process choices only. Prepend `TapSource.system` in the UI. Call `start(source:receive:failure:)` and `stop()` on the main queue. Starting replaces the current session. Startup errors throw; connection failures arrive on the main queue **after** teardown. `stop()` is idempotent and waits for the in-progress receiver to finish. Never synchronously wait for the main queue from `receive`.
+- The HAL IOProc is C only. It validates one or two native Float32 channels and copies or averages channels into a preallocated single-producer/single-consumer ring. The stream's virtual sample rate must be 4,000–384,000 Hz. There are **8 slots × 8,192 mono frames** (256 KiB of sample storage), with lock-free atomic indices. Full ring, malformed layout, missing host timestamp and oversize callbacks drop the incoming buffer without overwriting unread samples. The callback never allocates, waits, logs, schedules tasks or writes output.
+- A serial worker drains up to eight packets per timer event (4 ms requested interval, 1 ms leeway). `TapPacket.hostTime` is the **first input frame's** `mHostTime` in seconds on the `mach_absolute_time`/`CACurrentMediaTime()` clock, not the worker's wake time. `drops` counts rejected buffers so far in this session; `queueDepth` counts remaining packets at dequeue. Neither is a latency measurement. Bluetooth and actual speaker-to-display offsets remain uncalibrated.
+- Consumed slots are cleared; do not retain the Swift packet after analysis. The monitor polls every 500 ms while listening, so a transition may briefly precede its notification. Stop cancels both timers, closes the ring, stops and unregisters the IOProc, then destroys the aggregate and tap. If HAL refuses **all three** ways to disarm the callback (stop, unregister, destroy device), ENCORE keeps its closed memory allocated rather than risk a dangling callback and rejects reuse of that driver. Quit to release it.
+
+## Evidence and remaining check
+
+Run `scripts/check-capture` or `CAPTURE_SANITIZERS=1 scripts/check-capture`. Both operate on synthetic buffers and an injected driver only. Build outputs stay in `.work/capture/`. Neither command enumerates user audio processes, creates a tap, plays audio, requests permission or changes settings.
+
+Verified on macOS 27.2.1 arm64, SDK 27.2, Swift 6.4.2 in Swift 5 mode and Apple Clang 21.0.0:
+
+- Mono, planar and interleaved stereo; unchanged output sentinels; 13 rejected invalid buffers; 3,072 forced overflow drops; 100,000 ordered concurrent packets with exact accounting. C checks also passed ThreadSanitizer and AddressSanitizer/UndefinedBehaviorSanitizer.
+- Synthetic process grouping and self-exclusion, the test executable's own command name, usage-string and format validation, injected permission failure with rollback, host-clock comparison, zero samples, stop during delivery, 256 switches, simulated process loss and route change. The Swift worker and C bridge also passed ThreadSanitizer.
+
+**Manual acceptance test, not run here:** With the user's explicit consent, play the original fixture in a separate permitted player (for example, `afplay Resources/Soundcheck.wav` from the project root). Select its PID while it is active. Check the listening indicator, nonzero packet count, motion against the audible fixture, silence, queue depth, drops and absence of duplicate sound. Stop and verify no more packets arrive. Repeat separately for the system mix, denial/relaunch, player exit, output change, sleep/wake and Bluetooth where available. Record the actual source, permission result, hardware and observed timing before claiming end-to-end support. Do not infer compatibility with any streaming service from this test.

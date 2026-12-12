@@ -1,0 +1,15 @@
+Crowd preset: 0
+60.998s of 44100 Hz PCM analyzed in 0.128s · 360 scheduled · 8 skipped
+Apple M3, 1664×1000 4×MSAA
+Offscreen ms: n=240 mean=3.972 p50=3.559 p95=4.781 p99=5.708 max=35.664
+GPU ms: n=240 mean=3.228 p50=2.975 p95=4.005 p99=4.970 max=23.669
+Crowd preset: 1
+60.998s of 44100 Hz PCM analyzed in 0.129s · 360 scheduled · 8 skipped
+Apple M3, 1664×1000 4×MSAA
+Offscreen ms: n=240 mean=4.102 p50=3.992 p95=4.894 p99=5.420 max=10.638
+GPU ms: n=240 mean=3.441 p50=3.430 p95=4.120 p99=4.290 max=5.245
+Crowd preset: 2
+60.998s of 44100 Hz PCM analyzed in 0.122s · 360 scheduled · 8 skipped
+Apple M3, 1664×1000 4×MSAA
+Offscreen ms: n=240 mean=4.376 p50=4.211 p95=5.288 p99=5.850 max=10.846
+GPU ms: n=240 mean=3.531 p50=3.490 p95=4.252 p99=4.573 max=5.193

@@ -1,0 +1,10 @@
+.DS_Store
+.build/
+.work/
+build/
+dist/
+*.dSYM/
+*.xcuserstate
+__pycache__/
+*.pyc
+.venv/

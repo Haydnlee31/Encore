@@ -1,0 +1,72 @@
+{
+  "blender": "4.5.17 LTS",
+  "sample_seconds": 8.404,
+  "method": "Minimum signed vertex clearance to nearest triangle at scheduled contact, not a timing test",
+  "voices": {
+    "crash": {
+      "samples": 9,
+      "min_mm": 0.0017,
+      "median_mm": 0.036,
+      "max_mm": 0.0399,
+      "outside_6mm": 0
+    },
+    "hat": {
+      "samples": 121,
+      "min_mm": 0.0002,
+      "median_mm": 0.0288,
+      "max_mm": 0.0381,
+      "outside_6mm": 0
+    },
+    "kick": {
+      "samples": 94,
+      "min_mm": 0.7216,
+      "median_mm": 0.7216,
+      "max_mm": 0.7216,
+      "outside_6mm": 0
+    },
+    "openHat": {
+      "samples": 37,
+      "min_mm": 0.0018,
+      "median_mm": 0.027,
+      "max_mm": 0.0373,
+      "outside_6mm": 0
+    },
+    "snare": {
+      "samples": 81,
+      "min_mm": -0.0001,
+      "median_mm": 0.0,
+      "max_mm": 0.0001,
+      "outside_6mm": 0
+    },
+    "tomHigh": {
+      "samples": 7,
+      "min_mm": -0.0001,
+      "median_mm": -0.0001,
+      "max_mm": 0.0001,
+      "outside_6mm": 0
+    },
+    "tomLow": {
+      "samples": 10,
+      "min_mm": -0.0001,
+      "median_mm": 0.0,
+      "max_mm": 0.0001,
+      "outside_6mm": 0
+    }
+  },
+  "sticks": {
+    "hand_samples": 7320,
+    "positions_per_stick": 33,
+    "fps": 60,
+    "face_intersections": 183,
+    "min_face_mm": -248.209,
+    "headphone_ellipsoid_overlaps": 722
+  },
+  "right_boot": {
+    "test_poses": 81,
+    "min_wedge_mm": -0.0001,
+    "worst_lift": 1,
+    "final_wedge_mm": -0.0001,
+    "start_floor_mm": -0.0,
+    "min_floor_mm": -0.0
+  }
+}

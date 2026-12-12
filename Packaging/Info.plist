@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+  <key>CFBundleExecutable</key><string>Encore</string>
+  <key>CFBundleName</key><string>ENCORE</string>
+  <key>CFBundleDisplayName</key><string>ENCORE</string>
+  <key>CFBundleIdentifier</key><string>studio.encore.Garage</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleVersion</key><string>1</string>
+  <key>CFBundleShortVersionString</key><string>1.0</string>
+  <key>CFBundleIconFile</key><string>Encore</string>
+  <key>LSMinimumSystemVersion</key><string>14.4</string>
+  <key>NSPrincipalClass</key><string>NSApplication</string>
+  <key>NSHighResolutionCapable</key><true/>
+  <key>NSAudioCaptureUsageDescription</key><string>ENCORE listens to the Mac audio source you select to animate the band. Audio is analyzed on this Mac, never saved or played back. No microphone is used.</string>
+</dict></plist>

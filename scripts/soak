@@ -1,0 +1,12 @@
+#!/bin/zsh
+set -euo pipefail
+cd "${0:A:h:h}"
+mkdir -p .work
+if [[ ! -x dist/ENCORE.app/Contents/MacOS/Encore ]]; then scripts/build; fi
+folder=$(mktemp -d "$PWD/.work/Stage With Spaces.XXXXXX")
+python3 Tools/Inspect/playlist.py "$folder/Set List"
+ditto dist/ENCORE.app "$folder/ENCORE.app"
+codesign --verify --deep --strict "$folder/ENCORE.app"
+cd "$folder"
+./ENCORE.app/Contents/MacOS/Encore --smoke "${1:-1810}" --soak --playlist "$folder/Set List" | tee inspection.log
+grep -q ' · 0 failures$' inspection.log

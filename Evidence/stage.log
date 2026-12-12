@@ -1,0 +1,53 @@
+Injected live 6832 packets [33.45] peaks 7 voices 5.9885487528344665 retained 14 isolation checks
+ABAB plain 2 0
+ABABC plain 2 0
+ABC plain 0 0
+ABX plain 0 0
+ABAB gain 2 0
+ABABAB percussion 4 0
+Clean bass 8 of 8 fret travel 8
+Dolly [12.909, 29.908] 985 frames. Closest box pillow 0.087882966 31.633333333333333 clips 0 angular 4.0670757 speed 7.734845 step 0.42374673 tips out 0
+Seats 0 0 on deck 0
+Seats 1 6478 on deck 0
+Seats 2 9318 on deck 0
+Choice lastLight peak [33.441] city [] end idle voice 0 step 368
+Choice afterRain peak [] city [7.933] end idle voice 0 step 0
+Choice withoutRoof peak [] city [] end idle voice 0 step 0
+Choice delicate peak [] city [7.933] end idle voice 0 step 0
+Choice loudSparse peak [] city [7.933] end idle voice 0 step 0
+Choice quietDense peak [] city [] end idle voice 0 step 202
+Choice gainStep peak [] city [] end idle voice 0 step 0
+Choice eightSecondCrossfade peak [44.045] city [7.933] end idle voice 0 step 215
+Choice abruptSilence peak [33.441] city [] end idle voice 0 step 0
+Choice twice peak [33.441, 94.444] city [] end idle voice 0 step 768
+Choice skip1 peak [11.411] city [] end idle voice 0 step 232
+Choice skip2 peak [] city [] end idle voice 0 step 440
+Choice skip3 peak [] city [] end idle voice 0 step 409
+lastLight local 417 360 339 21 6.124 10.86 0.0 0
+lastLight causal 417 368 324 44 69.208 91.793 0.0 0
+steady60 local 60 53 53 0 5.571 8.446 0.0 0
+steady60 causal 60 54 51 3 11.929 93.404 0.0 0
+steady90 local 85 74 71 3 3.763 9.721 0.0 0
+steady90 causal 85 77 70 7 48.592 92.821 0.0 0
+steady120 local 115 93 90 3 4.717 8.55 0.0 0
+steady120 causal 115 97 88 9 13.05 92.508 0.0 0
+steady150 local 141 114 107 7 4.321 9.404 0.0 0
+steady150 causal 141 121 110 11 5.925 88.717 0.0 0
+steady180 local 170 128 113 15 5.512 9.925 0.0 0
+steady180 causal 170 133 122 11 10.3 94.362 0.0 0
+roll local 162 149 143 6 5.534 13.697 0.0 0
+roll causal 162 148 139 9 62.496 71.452 0.0 0
+flams local 60 58 57 1 5.058 12.473 0.0 0
+flams causal 60 59 56 3 57.031 69.004 0.0 0
+doubleKick local 54 42 42 0 4.715 8.049 0.0 0
+doubleKick causal 54 53 52 1 67.62 79.14 0.0 0
+toms local 84 75 75 0 4.602 13.267 0.0 0
+toms causal 84 75 75 0 75.965 84.196 0.0 0
+stops local 38 34 34 0 5.396 10.069 0.0 0
+stops causal 38 37 35 2 76.736 82.314 0.0 0
+kickOnly local 23 23 23 0 4.035 8.525 0.0 0
+kickOnly causal 23 24 23 1 5.191 77.734 0.0 0
+offbeats local 138 119 115 4 4.128 10.183 0.0 0
+offbeats causal 138 125 106 19 60.954 85.217 0.0 0
+masked local 136 86 56 30 4.117 10.487 0.0 0
+masked causal 136 91 58 33 70.112 96.821 0.0 0

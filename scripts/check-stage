@@ -1,0 +1,9 @@
+#!/bin/zsh
+set -euo pipefail
+cd "${0:A:h:h}"
+mkdir -p .work/performance Evidence
+if [[ ! -f .work/music/events.json ]]; then python3 Tools/Music/render.py; fi
+swiftc -swift-version 5 -O -whole-module-optimization Sources/{Analysis,Performance,Stage}/*.swift \
+    Sources/Audio/Session.swift Sources/Capture/{TapTypes,TapHardware}.swift \
+    Tests/Analysis/{Fixtures,Metrics,Soundcheck}.swift Tests/Stage/Checks/*.swift -o .work/performance/check
+exec .work/performance/check "$@"

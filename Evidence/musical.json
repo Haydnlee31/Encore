@@ -1,0 +1,635 @@
+{
+  "ABAB" : {
+    "expectedReturns" : 2,
+    "memory" : {
+      "events" : [
+        {
+          "elapsed" : 6.718,
+          "index" : -1,
+          "motif" : 0.626,
+          "part" : "intro",
+          "returns" : 0,
+          "seconds" : 5.2469999999999999
+        },
+        {
+          "elapsed" : 3.137,
+          "index" : 0,
+          "motif" : 0.27100000000000002,
+          "part" : "A",
+          "returns" : 0,
+          "seconds" : 8.8300000000000001
+        },
+        {
+          "elapsed" : 6.7199999999999998,
+          "index" : 0,
+          "motif" : 0.92000000000000004,
+          "part" : "A",
+          "returns" : 0,
+          "seconds" : 12.413
+        },
+        {
+          "elapsed" : 3.1389999999999998,
+          "index" : 1,
+          "motif" : 0.624,
+          "part" : "B",
+          "returns" : 0,
+          "seconds" : 15.996
+        },
+        {
+          "elapsed" : 6.7169999999999996,
+          "index" : 1,
+          "motif" : 0.84399999999999997,
+          "part" : "B",
+          "returns" : 0,
+          "seconds" : 19.574000000000002
+        },
+        {
+          "elapsed" : 3.1360000000000001,
+          "index" : 2,
+          "motif" : 0.27100000000000002,
+          "part" : "A",
+          "returns" : 1,
+          "seconds" : 23.157
+        },
+        {
+          "elapsed" : 6.7190000000000003,
+          "index" : 2,
+          "motif" : 0.92000000000000004,
+          "part" : "A",
+          "returns" : 1,
+          "seconds" : 26.739999999999998
+        },
+        {
+          "elapsed" : 3.1379999999999999,
+          "index" : 3,
+          "motif" : 0.624,
+          "part" : "B",
+          "returns" : 1,
+          "seconds" : 30.324000000000002
+        },
+        {
+          "elapsed" : 6.7210000000000001,
+          "index" : 3,
+          "motif" : 0.84399999999999997,
+          "part" : "B",
+          "returns" : 1,
+          "seconds" : 33.906999999999996
+        }
+      ],
+      "falseCalls" : 0,
+      "matchedReturns" : 2,
+      "peakCue" : 1
+    },
+    "secondsPerSection" : 7.1639999999999997,
+    "without" : {
+      "events" : [
+
+      ],
+      "falseCalls" : 0,
+      "matchedReturns" : 0,
+      "peakCue" : 0
+    }
+  },
+  "ABABC" : {
+    "expectedReturns" : 2,
+    "memory" : {
+      "events" : [
+        {
+          "elapsed" : 6.718,
+          "index" : -1,
+          "motif" : 0.626,
+          "part" : "intro",
+          "returns" : 0,
+          "seconds" : 5.2469999999999999
+        },
+        {
+          "elapsed" : 3.137,
+          "index" : 0,
+          "motif" : 0.27100000000000002,
+          "part" : "A",
+          "returns" : 0,
+          "seconds" : 8.8300000000000001
+        },
+        {
+          "elapsed" : 6.7199999999999998,
+          "index" : 0,
+          "motif" : 0.92000000000000004,
+          "part" : "A",
+          "returns" : 0,
+          "seconds" : 12.413
+        },
+        {
+          "elapsed" : 3.1389999999999998,
+          "index" : 1,
+          "motif" : 0.624,
+          "part" : "B",
+          "returns" : 0,
+          "seconds" : 15.996
+        },
+        {
+          "elapsed" : 6.7169999999999996,
+          "index" : 1,
+          "motif" : 0.84399999999999997,
+          "part" : "B",
+          "returns" : 0,
+          "seconds" : 19.574000000000002
+        },
+        {
+          "elapsed" : 3.1360000000000001,
+          "index" : 2,
+          "motif" : 0.27100000000000002,
+          "part" : "A",
+          "returns" : 1,
+          "seconds" : 23.157
+        },
+        {
+          "elapsed" : 6.7190000000000003,
+          "index" : 2,
+          "motif" : 0.92000000000000004,
+          "part" : "A",
+          "returns" : 1,
+          "seconds" : 26.739999999999998
+        },
+        {
+          "elapsed" : 3.1379999999999999,
+          "index" : 3,
+          "motif" : 0.624,
+          "part" : "B",
+          "returns" : 1,
+          "seconds" : 30.324000000000002
+        },
+        {
+          "elapsed" : 6.7210000000000001,
+          "index" : 3,
+          "motif" : 0.84399999999999997,
+          "part" : "B",
+          "returns" : 1,
+          "seconds" : 33.906999999999996
+        },
+        {
+          "elapsed" : 3.1400000000000001,
+          "index" : 4,
+          "motif" : 0.68500000000000005,
+          "part" : "C",
+          "returns" : 0,
+          "seconds" : 37.490000000000002
+        },
+        {
+          "elapsed" : 6.718,
+          "index" : 4,
+          "motif" : 0.71599999999999997,
+          "part" : "C",
+          "returns" : 0,
+          "seconds" : 41.067999999999998
+        }
+      ],
+      "falseCalls" : 0,
+      "matchedReturns" : 2,
+      "peakCue" : 1
+    },
+    "secondsPerSection" : 7.1639999999999997,
+    "without" : {
+      "events" : [
+
+      ],
+      "falseCalls" : 0,
+      "matchedReturns" : 0,
+      "peakCue" : 0
+    }
+  },
+  "ABC" : {
+    "expectedReturns" : 0,
+    "memory" : {
+      "events" : [
+        {
+          "elapsed" : 6.718,
+          "index" : -1,
+          "motif" : 0.626,
+          "part" : "intro",
+          "returns" : 0,
+          "seconds" : 5.2469999999999999
+        },
+        {
+          "elapsed" : 3.137,
+          "index" : 0,
+          "motif" : 0.27100000000000002,
+          "part" : "A",
+          "returns" : 0,
+          "seconds" : 8.8300000000000001
+        },
+        {
+          "elapsed" : 6.7199999999999998,
+          "index" : 0,
+          "motif" : 0.92000000000000004,
+          "part" : "A",
+          "returns" : 0,
+          "seconds" : 12.413
+        },
+        {
+          "elapsed" : 3.1389999999999998,
+          "index" : 1,
+          "motif" : 0.624,
+          "part" : "B",
+          "returns" : 0,
+          "seconds" : 15.996
+        },
+        {
+          "elapsed" : 6.7169999999999996,
+          "index" : 1,
+          "motif" : 0.84399999999999997,
+          "part" : "B",
+          "returns" : 0,
+          "seconds" : 19.574000000000002
+        },
+        {
+          "elapsed" : 3.1360000000000001,
+          "index" : 2,
+          "motif" : 0.441,
+          "part" : "C",
+          "returns" : 0,
+          "seconds" : 23.157
+        },
+        {
+          "elapsed" : 6.7190000000000003,
+          "index" : 2,
+          "motif" : 0.47799999999999998,
+          "part" : "C",
+          "returns" : 0,
+          "seconds" : 26.739999999999998
+        }
+      ],
+      "falseCalls" : 0,
+      "matchedReturns" : 0,
+      "peakCue" : 0
+    },
+    "secondsPerSection" : 7.1639999999999997,
+    "without" : {
+      "events" : [
+
+      ],
+      "falseCalls" : 0,
+      "matchedReturns" : 0,
+      "peakCue" : 0
+    }
+  },
+  "ABX" : {
+    "expectedReturns" : 0,
+    "memory" : {
+      "events" : [
+        {
+          "elapsed" : 6.718,
+          "index" : -1,
+          "motif" : 0.626,
+          "part" : "intro",
+          "returns" : 0,
+          "seconds" : 5.2469999999999999
+        },
+        {
+          "elapsed" : 3.137,
+          "index" : 0,
+          "motif" : 0.27100000000000002,
+          "part" : "A",
+          "returns" : 0,
+          "seconds" : 8.8300000000000001
+        },
+        {
+          "elapsed" : 6.7199999999999998,
+          "index" : 0,
+          "motif" : 0.92000000000000004,
+          "part" : "A",
+          "returns" : 0,
+          "seconds" : 12.413
+        },
+        {
+          "elapsed" : 3.1389999999999998,
+          "index" : 1,
+          "motif" : 0.624,
+          "part" : "B",
+          "returns" : 0,
+          "seconds" : 15.996
+        },
+        {
+          "elapsed" : 6.7169999999999996,
+          "index" : 1,
+          "motif" : 0.84399999999999997,
+          "part" : "B",
+          "returns" : 0,
+          "seconds" : 19.574000000000002
+        },
+        {
+          "elapsed" : 3.1360000000000001,
+          "index" : 2,
+          "motif" : 0.441,
+          "part" : "X",
+          "returns" : 0,
+          "seconds" : 23.157
+        },
+        {
+          "elapsed" : 6.7190000000000003,
+          "index" : 2,
+          "motif" : 0.47799999999999998,
+          "part" : "X",
+          "returns" : 0,
+          "seconds" : 26.739999999999998
+        }
+      ],
+      "falseCalls" : 0,
+      "matchedReturns" : 0,
+      "peakCue" : 0
+    },
+    "secondsPerSection" : 7.1639999999999997,
+    "without" : {
+      "events" : [
+
+      ],
+      "falseCalls" : 0,
+      "matchedReturns" : 0,
+      "peakCue" : 0
+    }
+  },
+  "bass" : {
+    "firstCorrectMs" : {
+      "count" : 8,
+      "maxAbsoluteMs" : 202.608,
+      "medianAbsoluteMs" : 159.06999999999999,
+      "p95AbsoluteMs" : 202.608,
+      "signedMeanMs" : 161.655,
+      "signedMedianMs" : 159.06999999999999
+    },
+    "fretTravel" : 8,
+    "matches" : 8,
+    "positions" : [
+      {
+        "expected" : 42,
+        "fret" : 4,
+        "played" : 42,
+        "stableFraction" : 1,
+        "string" : 2
+      },
+      {
+        "expected" : 34,
+        "fret" : 6,
+        "played" : 34,
+        "stableFraction" : 1,
+        "string" : 0
+      },
+      {
+        "expected" : 43,
+        "fret" : 5,
+        "played" : 43,
+        "stableFraction" : 1,
+        "string" : 2
+      },
+      {
+        "expected" : 38,
+        "fret" : 5,
+        "played" : 38,
+        "stableFraction" : 1,
+        "string" : 1
+      },
+      {
+        "expected" : 31,
+        "fret" : 3,
+        "played" : 31,
+        "stableFraction" : 1,
+        "string" : 0
+      },
+      {
+        "expected" : 40,
+        "fret" : 2,
+        "played" : 40,
+        "stableFraction" : 1,
+        "string" : 2
+      },
+      {
+        "expected" : 36,
+        "fret" : 3,
+        "played" : 36,
+        "stableFraction" : 1,
+        "string" : 1
+      },
+      {
+        "expected" : 41,
+        "fret" : 3,
+        "played" : 41,
+        "stableFraction" : 1,
+        "string" : 2
+      }
+    ]
+  },
+  "gain" : {
+    "expectedReturns" : 2,
+    "memory" : {
+      "events" : [
+        {
+          "elapsed" : 6.718,
+          "index" : -1,
+          "motif" : 0.626,
+          "part" : "intro",
+          "returns" : 0,
+          "seconds" : 5.2469999999999999
+        },
+        {
+          "elapsed" : 3.137,
+          "index" : 0,
+          "motif" : 0.27100000000000002,
+          "part" : "A",
+          "returns" : 0,
+          "seconds" : 8.8300000000000001
+        },
+        {
+          "elapsed" : 6.7199999999999998,
+          "index" : 0,
+          "motif" : 0.92000000000000004,
+          "part" : "A",
+          "returns" : 0,
+          "seconds" : 12.413
+        },
+        {
+          "elapsed" : 3.1389999999999998,
+          "index" : 1,
+          "motif" : 0.624,
+          "part" : "B",
+          "returns" : 0,
+          "seconds" : 15.996
+        },
+        {
+          "elapsed" : 6.7169999999999996,
+          "index" : 1,
+          "motif" : 0.84399999999999997,
+          "part" : "B",
+          "returns" : 0,
+          "seconds" : 19.574000000000002
+        },
+        {
+          "elapsed" : 3.1360000000000001,
+          "index" : 2,
+          "motif" : 0.92000000000000004,
+          "part" : "A",
+          "returns" : 1,
+          "seconds" : 23.157
+        },
+        {
+          "elapsed" : 6.7190000000000003,
+          "index" : 2,
+          "motif" : 0.27100000000000002,
+          "part" : "A",
+          "returns" : 1,
+          "seconds" : 26.739999999999998
+        },
+        {
+          "elapsed" : 3.1379999999999999,
+          "index" : 3,
+          "motif" : 0.624,
+          "part" : "B",
+          "returns" : 1,
+          "seconds" : 30.324000000000002
+        },
+        {
+          "elapsed" : 6.7210000000000001,
+          "index" : 3,
+          "motif" : 0.84399999999999997,
+          "part" : "B",
+          "returns" : 1,
+          "seconds" : 33.906999999999996
+        }
+      ],
+      "falseCalls" : 0,
+      "matchedReturns" : 2,
+      "peakCue" : 1
+    },
+    "secondsPerSection" : 7.1639999999999997,
+    "without" : {
+      "events" : [
+
+      ],
+      "falseCalls" : 0,
+      "matchedReturns" : 0,
+      "peakCue" : 0
+    }
+  },
+  "percussion" : {
+    "expectedReturns" : 4,
+    "memory" : {
+      "events" : [
+        {
+          "elapsed" : 6.718,
+          "index" : -1,
+          "motif" : 0.626,
+          "part" : "intro",
+          "returns" : 0,
+          "seconds" : 5.2469999999999999
+        },
+        {
+          "elapsed" : 3.137,
+          "index" : 0,
+          "motif" : 0.27100000000000002,
+          "part" : "A",
+          "returns" : 0,
+          "seconds" : 8.8300000000000001
+        },
+        {
+          "elapsed" : 6.7199999999999998,
+          "index" : 0,
+          "motif" : 0.92000000000000004,
+          "part" : "A",
+          "returns" : 0,
+          "seconds" : 12.413
+        },
+        {
+          "elapsed" : 3.1389999999999998,
+          "index" : 1,
+          "motif" : 0.624,
+          "part" : "B",
+          "returns" : 0,
+          "seconds" : 15.996
+        },
+        {
+          "elapsed" : 6.7169999999999996,
+          "index" : 1,
+          "motif" : 0.84399999999999997,
+          "part" : "B",
+          "returns" : 0,
+          "seconds" : 19.574000000000002
+        },
+        {
+          "elapsed" : 3.1360000000000001,
+          "index" : 2,
+          "motif" : 0.27100000000000002,
+          "part" : "A",
+          "returns" : 1,
+          "seconds" : 23.157
+        },
+        {
+          "elapsed" : 6.7190000000000003,
+          "index" : 2,
+          "motif" : 0.92000000000000004,
+          "part" : "A",
+          "returns" : 1,
+          "seconds" : 26.739999999999998
+        },
+        {
+          "elapsed" : 3.1379999999999999,
+          "index" : 3,
+          "motif" : 0.624,
+          "part" : "B",
+          "returns" : 1,
+          "seconds" : 30.324000000000002
+        },
+        {
+          "elapsed" : 6.7210000000000001,
+          "index" : 3,
+          "motif" : 0.84399999999999997,
+          "part" : "B",
+          "returns" : 1,
+          "seconds" : 33.906999999999996
+        },
+        {
+          "elapsed" : 3.1349999999999998,
+          "index" : 4,
+          "motif" : 0.27100000000000002,
+          "part" : "A",
+          "returns" : 2,
+          "seconds" : 37.484999999999999
+        },
+        {
+          "elapsed" : 6.718,
+          "index" : 4,
+          "motif" : 0.92000000000000004,
+          "part" : "A",
+          "returns" : 2,
+          "seconds" : 41.067999999999998
+        },
+        {
+          "elapsed" : 3.137,
+          "index" : 5,
+          "motif" : 0.624,
+          "part" : "B",
+          "returns" : 2,
+          "seconds" : 44.651000000000003
+        },
+        {
+          "elapsed" : 6.7199999999999998,
+          "index" : 5,
+          "motif" : 0.84399999999999997,
+          "part" : "B",
+          "returns" : 2,
+          "seconds" : 48.234000000000002
+        }
+      ],
+      "falseCalls" : 0,
+      "matchedReturns" : 4,
+      "peakCue" : 1
+    },
+    "secondsPerSection" : 7.1639999999999997,
+    "without" : {
+      "events" : [
+
+      ],
+      "falseCalls" : 0,
+      "matchedReturns" : 0,
+      "peakCue" : 0
+    }
+  },
+  "seed" : 2213877
+}

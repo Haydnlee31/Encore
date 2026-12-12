@@ -1,0 +1,3427 @@
+{
+  "settings": {
+    "activityThreshold": 0.34999999999999998,
+    "beatConfidenceThreshold": 0.5,
+    "chunkSamples": 512,
+    "drumToleranceMs": 45,
+    "hopMsApprox": 5,
+    "platform": "Version 27.2.1 (Build 26B131)"
+  },
+  "failedChecks": [
+    "Detected drums or pulse in abruptSub, seed 11473880"
+  ],
+  "withheld": {
+    "challenge": {
+      "doubleKick": {
+        "emittedAfterOnset": {
+          "count": 52,
+          "maxAbsoluteMs": 46.915999999999997,
+          "medianAbsoluteMs": 43.243000000000002,
+          "p95AbsoluteMs": 45.805,
+          "signedMeanMs": 43.003,
+          "signedMedianMs": 43.243000000000002
+        },
+        "expected": 54,
+        "extra": 0,
+        "matched": 52,
+        "missed": 2,
+        "onset": {
+          "count": 52,
+          "maxAbsoluteMs": 4.6390000000000002,
+          "medianAbsoluteMs": 1.6879999999999999,
+          "p95AbsoluteMs": 3.5270000000000001,
+          "signedMeanMs": 0.72499999999999998,
+          "signedMedianMs": 0.96499999999999997
+        },
+        "packetEndAfterOnset": {
+          "count": 52,
+          "maxAbsoluteMs": 56.054000000000002,
+          "medianAbsoluteMs": 50.067999999999998,
+          "p95AbsoluteMs": 54.558,
+          "signedMeanMs": 49.457000000000001,
+          "signedMedianMs": 50.067999999999998
+        },
+        "precision": 1,
+        "recall": 0.96299999999999997
+      },
+      "flams": {
+        "emittedAfterOnset": {
+          "count": 59,
+          "maxAbsoluteMs": 38.548999999999999,
+          "medianAbsoluteMs": 29.478000000000002,
+          "p95AbsoluteMs": 35.033999999999999,
+          "signedMeanMs": 29.791,
+          "signedMedianMs": 29.478000000000002
+        },
+        "expected": 60,
+        "extra": 2,
+        "matched": 59,
+        "missed": 1,
+        "onset": {
+          "count": 59,
+          "maxAbsoluteMs": 11.305,
+          "medianAbsoluteMs": 2.258,
+          "p95AbsoluteMs": 7.79,
+          "signedMeanMs": 2.5470000000000002,
+          "signedMedianMs": 2.2349999999999999
+        },
+        "packetEndAfterOnset": {
+          "count": 59,
+          "maxAbsoluteMs": 49.252000000000002,
+          "medianAbsoluteMs": 34.399000000000001,
+          "p95AbsoluteMs": 43.084000000000003,
+          "signedMeanMs": 35.009999999999998,
+          "signedMedianMs": 34.399000000000001
+        },
+        "precision": 0.96699999999999997,
+        "recall": 0.98299999999999998
+      },
+      "kickOnly": {
+        "emittedAfterOnset": {
+          "count": 23,
+          "maxAbsoluteMs": 44.444000000000003,
+          "medianAbsoluteMs": 42.018000000000001,
+          "p95AbsoluteMs": 44.195,
+          "signedMeanMs": 42.119999999999997,
+          "signedMedianMs": 42.018000000000001
+        },
+        "expected": 23,
+        "extra": 0,
+        "matched": 23,
+        "missed": 0,
+        "onset": {
+          "count": 23,
+          "maxAbsoluteMs": 2.504,
+          "medianAbsoluteMs": 1.373,
+          "p95AbsoluteMs": 2.4140000000000001,
+          "signedMeanMs": -0.158,
+          "signedMedianMs": -0.25900000000000001
+        },
+        "packetEndAfterOnset": {
+          "count": 23,
+          "maxAbsoluteMs": 55.509999999999998,
+          "medianAbsoluteMs": 46.076999999999998,
+          "p95AbsoluteMs": 55.057000000000002,
+          "signedMeanMs": 46.808,
+          "signedMedianMs": 46.076999999999998
+        },
+        "precision": 1,
+        "recall": 1
+      },
+      "kit": {
+        "emittedAfterOnset": {
+          "count": 48,
+          "maxAbsoluteMs": 60.045000000000002,
+          "medianAbsoluteMs": 45.963999999999999,
+          "p95AbsoluteMs": 57.234000000000002,
+          "signedMeanMs": 45.087000000000003,
+          "signedMedianMs": 45.963999999999999
+        },
+        "expected": 49,
+        "extra": 0,
+        "matched": 48,
+        "missed": 1,
+        "onset": {
+          "count": 48,
+          "maxAbsoluteMs": 7.7450000000000001,
+          "medianAbsoluteMs": 1.8919999999999999,
+          "p95AbsoluteMs": 5.4550000000000001,
+          "signedMeanMs": 0.61699999999999999,
+          "signedMedianMs": 0.78400000000000003
+        },
+        "packetEndAfterOnset": {
+          "count": 48,
+          "maxAbsoluteMs": 68.344999999999999,
+          "medianAbsoluteMs": 53.378999999999998,
+          "p95AbsoluteMs": 64.558000000000007,
+          "signedMeanMs": 51.240000000000002,
+          "signedMedianMs": 53.378999999999998
+        },
+        "precision": 1,
+        "recall": 0.97999999999999998
+      },
+      "roll": {
+        "emittedAfterOnset": {
+          "count": 150,
+          "maxAbsoluteMs": 40,
+          "medianAbsoluteMs": 32.765999999999998,
+          "p95AbsoluteMs": 36.508000000000003,
+          "signedMeanMs": 32.600000000000001,
+          "signedMedianMs": 32.765999999999998
+        },
+        "expected": 162,
+        "extra": 13,
+        "matched": 150,
+        "missed": 12,
+        "onset": {
+          "count": 150,
+          "maxAbsoluteMs": 12.756,
+          "medianAbsoluteMs": 5.5229999999999997,
+          "p95AbsoluteMs": 9.2639999999999993,
+          "signedMeanMs": 5.3559999999999999,
+          "signedMedianMs": 5.5229999999999997
+        },
+        "packetEndAfterOnset": {
+          "count": 150,
+          "maxAbsoluteMs": 47.914000000000001,
+          "medianAbsoluteMs": 38.548999999999999,
+          "p95AbsoluteMs": 45.011000000000003,
+          "signedMeanMs": 38.433,
+          "signedMedianMs": 38.548999999999999
+        },
+        "precision": 0.92000000000000004,
+        "recall": 0.92600000000000005
+      },
+      "sineBursts": {
+        "emittedAfterOnset": {
+          "count": 22,
+          "maxAbsoluteMs": 46.122,
+          "medianAbsoluteMs": 44.014000000000003,
+          "p95AbsoluteMs": 45.896000000000001,
+          "signedMeanMs": 43.728999999999999,
+          "signedMedianMs": 44.014000000000003
+        },
+        "expected": 23,
+        "extra": 0,
+        "matched": 22,
+        "missed": 1,
+        "onset": {
+          "count": 22,
+          "maxAbsoluteMs": 3.8450000000000002,
+          "medianAbsoluteMs": 1.736,
+          "p95AbsoluteMs": 3.6179999999999999,
+          "signedMeanMs": 1.452,
+          "signedMedianMs": 1.736
+        },
+        "packetEndAfterOnset": {
+          "count": 22,
+          "maxAbsoluteMs": 56.372,
+          "medianAbsoluteMs": 49.524000000000001,
+          "p95AbsoluteMs": 55.646000000000001,
+          "signedMeanMs": 49.810000000000002,
+          "signedMedianMs": 49.524000000000001
+        },
+        "precision": 1,
+        "recall": 0.95699999999999996
+      },
+      "stops": {
+        "emittedAfterOnset": {
+          "count": 31,
+          "maxAbsoluteMs": 59.161000000000001,
+          "medianAbsoluteMs": 42.856999999999999,
+          "p95AbsoluteMs": 56.984000000000002,
+          "signedMeanMs": 44.152999999999999,
+          "signedMedianMs": 42.856999999999999
+        },
+        "expected": 36,
+        "extra": 0,
+        "matched": 31,
+        "missed": 5,
+        "onset": {
+          "count": 31,
+          "maxAbsoluteMs": 6.8609999999999998,
+          "medianAbsoluteMs": 1.1919999999999999,
+          "p95AbsoluteMs": 4.6840000000000002,
+          "signedMeanMs": -0.38700000000000001,
+          "signedMedianMs": -0.10100000000000001
+        },
+        "packetEndAfterOnset": {
+          "count": 31,
+          "maxAbsoluteMs": 64.376000000000005,
+          "medianAbsoluteMs": 50.747999999999998,
+          "p95AbsoluteMs": 63.356000000000002,
+          "signedMeanMs": 49.878999999999998,
+          "signedMedianMs": 50.747999999999998
+        },
+        "precision": 1,
+        "recall": 0.86099999999999999
+      },
+      "toms": {
+        "emittedAfterOnset": {
+          "count": 77,
+          "maxAbsoluteMs": 50.951999999999998,
+          "medianAbsoluteMs": 46.304000000000002,
+          "p95AbsoluteMs": 49.976999999999997,
+          "signedMeanMs": 46.475000000000001,
+          "signedMedianMs": 46.304000000000002
+        },
+        "expected": 81,
+        "extra": 0,
+        "matched": 77,
+        "missed": 4,
+        "onset": {
+          "count": 77,
+          "maxAbsoluteMs": 8.6750000000000007,
+          "medianAbsoluteMs": 4.0259999999999998,
+          "p95AbsoluteMs": 7.7000000000000002,
+          "signedMeanMs": 4.1970000000000001,
+          "signedMedianMs": 4.0259999999999998
+        },
+        "packetEndAfterOnset": {
+          "count": 77,
+          "maxAbsoluteMs": 60.658000000000001,
+          "medianAbsoluteMs": 52.244999999999997,
+          "p95AbsoluteMs": 59.591999999999999,
+          "signedMeanMs": 52.356000000000002,
+          "signedMedianMs": 52.244999999999997
+        },
+        "precision": 1,
+        "recall": 0.95099999999999996
+      }
+    },
+    "challengeBaseline": {
+      "all": {
+        "emittedAfterOnset": {
+          "count": 86,
+          "maxAbsoluteMs": 52.607999999999997,
+          "medianAbsoluteMs": 14.762,
+          "p95AbsoluteMs": 48.685000000000002,
+          "signedMeanMs": 12.685,
+          "signedMedianMs": 8.3219999999999992
+        },
+        "expected": 465,
+        "extra": 358,
+        "matched": 86,
+        "missed": 379,
+        "onset": {
+          "count": 86,
+          "maxAbsoluteMs": 44.607999999999997,
+          "medianAbsoluteMs": 16.844000000000001,
+          "p95AbsoluteMs": 40.685000000000002,
+          "signedMeanMs": 4.6849999999999996,
+          "signedMedianMs": 0.32200000000000001
+        },
+        "packetEndAfterOnset": {
+          "count": 86,
+          "maxAbsoluteMs": 56.915999999999997,
+          "medianAbsoluteMs": 14.648999999999999,
+          "p95AbsoluteMs": 54.534999999999997,
+          "signedMeanMs": 18.123999999999999,
+          "signedMedianMs": 14.331
+        },
+        "precision": 0.19400000000000001,
+        "recall": 0.185
+      },
+      "crash": {
+        "emittedAfterOnset": {
+          "count": 0,
+          "maxAbsoluteMs": null,
+          "medianAbsoluteMs": null,
+          "p95AbsoluteMs": null,
+          "signedMeanMs": null,
+          "signedMedianMs": null
+        },
+        "expected": 10,
+        "extra": 0,
+        "matched": 0,
+        "missed": 10,
+        "onset": {
+          "count": 0,
+          "maxAbsoluteMs": null,
+          "medianAbsoluteMs": null,
+          "p95AbsoluteMs": null,
+          "signedMeanMs": null,
+          "signedMedianMs": null
+        },
+        "packetEndAfterOnset": {
+          "count": 0,
+          "maxAbsoluteMs": null,
+          "medianAbsoluteMs": null,
+          "p95AbsoluteMs": null,
+          "signedMeanMs": null,
+          "signedMedianMs": null
+        },
+        "precision": null,
+        "recall": 0
+      },
+      "hat": {
+        "emittedAfterOnset": {
+          "count": 5,
+          "maxAbsoluteMs": 12.177,
+          "medianAbsoluteMs": 8.4350000000000005,
+          "p95AbsoluteMs": 12.177,
+          "signedMeanMs": 8.0909999999999993,
+          "signedMedianMs": 8.4350000000000005
+        },
+        "expected": 22,
+        "extra": 184,
+        "matched": 5,
+        "missed": 17,
+        "onset": {
+          "count": 5,
+          "maxAbsoluteMs": 4.1769999999999996,
+          "medianAbsoluteMs": 3.6459999999999999,
+          "p95AbsoluteMs": 4.1769999999999996,
+          "signedMeanMs": 0.090999999999999998,
+          "signedMedianMs": 0.435
+        },
+        "packetEndAfterOnset": {
+          "count": 5,
+          "maxAbsoluteMs": 14.15,
+          "medianAbsoluteMs": 11.542,
+          "p95AbsoluteMs": 14.15,
+          "signedMeanMs": 9.5830000000000002,
+          "signedMedianMs": 11.542
+        },
+        "precision": 0.025999999999999999,
+        "recall": 0.22700000000000001
+      },
+      "kick": {
+        "emittedAfterOnset": {
+          "count": 12,
+          "maxAbsoluteMs": 40.226999999999997,
+          "medianAbsoluteMs": 24.263000000000002,
+          "p95AbsoluteMs": 31.247,
+          "signedMeanMs": 18.844999999999999,
+          "signedMedianMs": 24.263000000000002
+        },
+        "expected": 98,
+        "extra": 103,
+        "matched": 12,
+        "missed": 86,
+        "onset": {
+          "count": 12,
+          "maxAbsoluteMs": 32.226999999999997,
+          "medianAbsoluteMs": 16.263000000000002,
+          "p95AbsoluteMs": 23.247,
+          "signedMeanMs": 10.845000000000001,
+          "signedMedianMs": 16.263000000000002
+        },
+        "packetEndAfterOnset": {
+          "count": 12,
+          "maxAbsoluteMs": 45.917999999999999,
+          "medianAbsoluteMs": 25.010999999999999,
+          "p95AbsoluteMs": 40.658000000000001,
+          "signedMeanMs": 23.699999999999999,
+          "signedMedianMs": 25.010999999999999
+        },
+        "precision": 0.104,
+        "recall": 0.122
+      },
+      "openHat": {
+        "emittedAfterOnset": {
+          "count": 0,
+          "maxAbsoluteMs": null,
+          "medianAbsoluteMs": null,
+          "p95AbsoluteMs": null,
+          "signedMeanMs": null,
+          "signedMedianMs": null
+        },
+        "expected": 7,
+        "extra": 0,
+        "matched": 0,
+        "missed": 7,
+        "onset": {
+          "count": 0,
+          "maxAbsoluteMs": null,
+          "medianAbsoluteMs": null,
+          "p95AbsoluteMs": null,
+          "signedMeanMs": null,
+          "signedMedianMs": null
+        },
+        "packetEndAfterOnset": {
+          "count": 0,
+          "maxAbsoluteMs": null,
+          "medianAbsoluteMs": null,
+          "p95AbsoluteMs": null,
+          "signedMeanMs": null,
+          "signedMedianMs": null
+        },
+        "precision": null,
+        "recall": 0
+      },
+      "snare": {
+        "emittedAfterOnset": {
+          "count": 69,
+          "maxAbsoluteMs": 52.607999999999997,
+          "medianAbsoluteMs": 15.147,
+          "p95AbsoluteMs": 49.409999999999997,
+          "signedMeanMs": 11.946999999999999,
+          "signedMedianMs": 7.5279999999999996
+        },
+        "expected": 233,
+        "extra": 71,
+        "matched": 69,
+        "missed": 164,
+        "onset": {
+          "count": 69,
+          "maxAbsoluteMs": 44.607999999999997,
+          "medianAbsoluteMs": 19.506,
+          "p95AbsoluteMs": 41.409999999999997,
+          "signedMeanMs": 3.9470000000000001,
+          "signedMedianMs": -0.47199999999999998
+        },
+        "packetEndAfterOnset": {
+          "count": 69,
+          "maxAbsoluteMs": 56.915999999999997,
+          "medianAbsoluteMs": 15.646000000000001,
+          "p95AbsoluteMs": 54.829999999999998,
+          "signedMeanMs": 17.773,
+          "signedMedianMs": 14.444000000000001
+        },
+        "precision": 0.49299999999999999,
+        "recall": 0.29599999999999999
+      },
+      "tomHigh": {
+        "emittedAfterOnset": {
+          "count": 0,
+          "maxAbsoluteMs": null,
+          "medianAbsoluteMs": null,
+          "p95AbsoluteMs": null,
+          "signedMeanMs": null,
+          "signedMedianMs": null
+        },
+        "expected": 47,
+        "extra": 0,
+        "matched": 0,
+        "missed": 47,
+        "onset": {
+          "count": 0,
+          "maxAbsoluteMs": null,
+          "medianAbsoluteMs": null,
+          "p95AbsoluteMs": null,
+          "signedMeanMs": null,
+          "signedMedianMs": null
+        },
+        "packetEndAfterOnset": {
+          "count": 0,
+          "maxAbsoluteMs": null,
+          "medianAbsoluteMs": null,
+          "p95AbsoluteMs": null,
+          "signedMeanMs": null,
+          "signedMedianMs": null
+        },
+        "precision": null,
+        "recall": 0
+      },
+      "tomLow": {
+        "emittedAfterOnset": {
+          "count": 0,
+          "maxAbsoluteMs": null,
+          "medianAbsoluteMs": null,
+          "p95AbsoluteMs": null,
+          "signedMeanMs": null,
+          "signedMedianMs": null
+        },
+        "expected": 48,
+        "extra": 0,
+        "matched": 0,
+        "missed": 48,
+        "onset": {
+          "count": 0,
+          "maxAbsoluteMs": null,
+          "medianAbsoluteMs": null,
+          "p95AbsoluteMs": null,
+          "signedMeanMs": null,
+          "signedMedianMs": null
+        },
+        "packetEndAfterOnset": {
+          "count": 0,
+          "maxAbsoluteMs": null,
+          "medianAbsoluteMs": null,
+          "p95AbsoluteMs": null,
+          "signedMeanMs": null,
+          "signedMedianMs": null
+        },
+        "precision": null,
+        "recall": 0
+      }
+    },
+    "challengeDrums": {
+      "all": {
+        "emittedAfterOnset": {
+          "count": 440,
+          "maxAbsoluteMs": 60.045000000000002,
+          "medianAbsoluteMs": 39.773000000000003,
+          "p95AbsoluteMs": 52.472000000000001,
+          "signedMeanMs": 38.555,
+          "signedMedianMs": 39.773000000000003
+        },
+        "expected": 465,
+        "extra": 15,
+        "matched": 440,
+        "missed": 25,
+        "onset": {
+          "count": 440,
+          "maxAbsoluteMs": 12.756,
+          "medianAbsoluteMs": 3.0510000000000002,
+          "p95AbsoluteMs": 8.6069999999999993,
+          "signedMeanMs": 3.02,
+          "signedMedianMs": 2.802
+        },
+        "packetEndAfterOnset": {
+          "count": 440,
+          "maxAbsoluteMs": 68.344999999999999,
+          "medianAbsoluteMs": 44.149999999999999,
+          "p95AbsoluteMs": 59.591999999999999,
+          "signedMeanMs": 44.354999999999997,
+          "signedMedianMs": 44.149999999999999
+        },
+        "precision": 0.96699999999999997,
+        "recall": 0.94599999999999995
+      },
+      "crash": {
+        "emittedAfterOnset": {
+          "count": 10,
+          "maxAbsoluteMs": 54.058999999999997,
+          "medianAbsoluteMs": 52.880000000000003,
+          "p95AbsoluteMs": 54.058999999999997,
+          "signedMeanMs": 52.499000000000002,
+          "signedMedianMs": 52.880000000000003
+        },
+        "expected": 10,
+        "extra": 0,
+        "matched": 10,
+        "missed": 0,
+        "onset": {
+          "count": 10,
+          "maxAbsoluteMs": 2.8900000000000001,
+          "medianAbsoluteMs": 1.2829999999999999,
+          "p95AbsoluteMs": 2.8900000000000001,
+          "signedMeanMs": 0.19900000000000001,
+          "signedMedianMs": 0.57999999999999996
+        },
+        "packetEndAfterOnset": {
+          "count": 10,
+          "maxAbsoluteMs": 64.558000000000007,
+          "medianAbsoluteMs": 60.771000000000001,
+          "p95AbsoluteMs": 64.558000000000007,
+          "signedMeanMs": 59.32,
+          "signedMedianMs": 60.771000000000001
+        },
+        "precision": 1,
+        "recall": 1
+      },
+      "hat": {
+        "emittedAfterOnset": {
+          "count": 17,
+          "maxAbsoluteMs": 60.045000000000002,
+          "medianAbsoluteMs": 53.378999999999998,
+          "p95AbsoluteMs": 59.161000000000001,
+          "signedMeanMs": 54.192,
+          "signedMedianMs": 53.378999999999998
+        },
+        "expected": 22,
+        "extra": 6,
+        "matched": 17,
+        "missed": 5,
+        "onset": {
+          "count": 17,
+          "maxAbsoluteMs": 7.7450000000000001,
+          "medianAbsoluteMs": 1.665,
+          "p95AbsoluteMs": 6.8609999999999998,
+          "signedMeanMs": 1.8919999999999999,
+          "signedMedianMs": 1.0780000000000001
+        },
+        "packetEndAfterOnset": {
+          "count": 17,
+          "maxAbsoluteMs": 68.344999999999999,
+          "medianAbsoluteMs": 61.134,
+          "p95AbsoluteMs": 67.370000000000005,
+          "signedMeanMs": 60.892000000000003,
+          "signedMedianMs": 61.134
+        },
+        "precision": 0.73899999999999999,
+        "recall": 0.77300000000000002
+      },
+      "kick": {
+        "emittedAfterOnset": {
+          "count": 96,
+          "maxAbsoluteMs": 47.868000000000002,
+          "medianAbsoluteMs": 42.607999999999997,
+          "p95AbsoluteMs": 45.805,
+          "signedMeanMs": 42.649000000000001,
+          "signedMedianMs": 42.607999999999997
+        },
+        "expected": 98,
+        "extra": 0,
+        "matched": 96,
+        "missed": 2,
+        "onset": {
+          "count": 96,
+          "maxAbsoluteMs": 5.5910000000000002,
+          "medianAbsoluteMs": 1.4390000000000001,
+          "p95AbsoluteMs": 3.8679999999999999,
+          "signedMeanMs": 0.371,
+          "signedMedianMs": 0.33000000000000002
+        },
+        "packetEndAfterOnset": {
+          "count": 96,
+          "maxAbsoluteMs": 57.165999999999997,
+          "medianAbsoluteMs": 48.526000000000003,
+          "p95AbsoluteMs": 55.057000000000002,
+          "signedMeanMs": 48.612000000000002,
+          "signedMedianMs": 48.526000000000003
+        },
+        "precision": 1,
+        "recall": 0.97999999999999998
+      },
+      "openHat": {
+        "emittedAfterOnset": {
+          "count": 7,
+          "maxAbsoluteMs": 54.807000000000002,
+          "medianAbsoluteMs": 53.832000000000001,
+          "p95AbsoluteMs": 54.807000000000002,
+          "signedMeanMs": 53.064,
+          "signedMedianMs": 53.832000000000001
+        },
+        "expected": 7,
+        "extra": 1,
+        "matched": 7,
+        "missed": 0,
+        "onset": {
+          "count": 7,
+          "maxAbsoluteMs": 2.5070000000000001,
+          "medianAbsoluteMs": 1.8009999999999999,
+          "p95AbsoluteMs": 2.5070000000000001,
+          "signedMeanMs": 0.76400000000000001,
+          "signedMedianMs": 1.532
+        },
+        "packetEndAfterOnset": {
+          "count": 7,
+          "maxAbsoluteMs": 64.331000000000003,
+          "medianAbsoluteMs": 55.917999999999999,
+          "p95AbsoluteMs": 64.331000000000003,
+          "signedMeanMs": 56.552999999999997,
+          "signedMedianMs": 55.917999999999999
+        },
+        "precision": 0.875,
+        "recall": 1
+      },
+      "snare": {
+        "emittedAfterOnset": {
+          "count": 220,
+          "maxAbsoluteMs": 40,
+          "medianAbsoluteMs": 31.814,
+          "p95AbsoluteMs": 36.439999999999998,
+          "signedMeanMs": 31.440999999999999,
+          "signedMedianMs": 31.814
+        },
+        "expected": 233,
+        "extra": 0,
+        "matched": 220,
+        "missed": 13,
+        "onset": {
+          "count": 220,
+          "maxAbsoluteMs": 12.756,
+          "medianAbsoluteMs": 4.5709999999999997,
+          "p95AbsoluteMs": 9.1959999999999997,
+          "signedMeanMs": 4.1970000000000001,
+          "signedMedianMs": 4.5709999999999997
+        },
+        "packetEndAfterOnset": {
+          "count": 220,
+          "maxAbsoluteMs": 49.252000000000002,
+          "medianAbsoluteMs": 37.234000000000002,
+          "p95AbsoluteMs": 44.762,
+          "signedMeanMs": 37.067999999999998,
+          "signedMedianMs": 37.234000000000002
+        },
+        "precision": 1,
+        "recall": 0.94399999999999995
+      },
+      "tomHigh": {
+        "emittedAfterOnset": {
+          "count": 45,
+          "maxAbsoluteMs": 50.884,
+          "medianAbsoluteMs": 45.963999999999999,
+          "p95AbsoluteMs": 48.570999999999998,
+          "signedMeanMs": 45.628,
+          "signedMedianMs": 45.963999999999999
+        },
+        "expected": 47,
+        "extra": 8,
+        "matched": 45,
+        "missed": 2,
+        "onset": {
+          "count": 45,
+          "maxAbsoluteMs": 8.6069999999999993,
+          "medianAbsoluteMs": 3.6859999999999999,
+          "p95AbsoluteMs": 6.2939999999999996,
+          "signedMeanMs": 3.351,
+          "signedMedianMs": 3.6859999999999999
+        },
+        "packetEndAfterOnset": {
+          "count": 45,
+          "maxAbsoluteMs": 59.615000000000002,
+          "medianAbsoluteMs": 51.110999999999997,
+          "p95AbsoluteMs": 57.936999999999998,
+          "signedMeanMs": 51.460999999999999,
+          "signedMedianMs": 51.110999999999997
+        },
+        "precision": 0.84899999999999998,
+        "recall": 0.95699999999999996
+      },
+      "tomLow": {
+        "emittedAfterOnset": {
+          "count": 45,
+          "maxAbsoluteMs": 50.951999999999998,
+          "medianAbsoluteMs": 46.189999999999998,
+          "p95AbsoluteMs": 50.590000000000003,
+          "signedMeanMs": 46.262,
+          "signedMedianMs": 46.189999999999998
+        },
+        "expected": 48,
+        "extra": 0,
+        "matched": 45,
+        "missed": 3,
+        "onset": {
+          "count": 45,
+          "maxAbsoluteMs": 8.6750000000000007,
+          "medianAbsoluteMs": 3.9129999999999998,
+          "p95AbsoluteMs": 8.3119999999999994,
+          "signedMeanMs": 3.984,
+          "signedMedianMs": 3.9129999999999998
+        },
+        "packetEndAfterOnset": {
+          "count": 45,
+          "maxAbsoluteMs": 60.658000000000001,
+          "medianAbsoluteMs": 52.426000000000002,
+          "p95AbsoluteMs": 60.158999999999999,
+          "signedMeanMs": 52.317999999999998,
+          "signedMedianMs": 52.426000000000002
+        },
+        "precision": 1,
+        "recall": 0.93799999999999994
+      }
+    },
+    "contours": {
+      "bass": {
+        "evaluatedFrames": 814,
+        "medianErrorCents": 2.3500000000000001,
+        "medianNoteDelayMs": 112.562,
+        "notes": 8,
+        "recognized": 8,
+        "withEstimate": 813,
+        "within50Cents": 0.999
+      },
+      "guitar": {
+        "evaluatedFrames": 814,
+        "medianErrorCents": 8.3320000000000007,
+        "medianNoteDelayMs": 67.302000000000007,
+        "notes": 8,
+        "recognized": 8,
+        "withEstimate": 814,
+        "within50Cents": 1
+      },
+      "keys": {
+        "evaluatedFrames": 814,
+        "medianErrorCents": 1.1679999999999999,
+        "medianNoteDelayMs": 67.302000000000007,
+        "notes": 8,
+        "recognized": 8,
+        "withEstimate": 814,
+        "within50Cents": 1
+      },
+      "vocal": {
+        "evaluatedFrames": 814,
+        "medianErrorCents": 15.465,
+        "medianNoteDelayMs": 85.623999999999995,
+        "notes": 8,
+        "recognized": 8,
+        "withEstimate": 769,
+        "within50Cents": 0.94499999999999995
+      }
+    },
+    "controls": {
+      "abruptSub": {
+        "activeFraction": {
+          "bass": 1,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0
+        },
+        "bandFallbackDominantFraction": {
+          "bass": 1,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0
+        },
+        "byVoice": {
+          "kick": 1
+        },
+        "confidentBeatFraction": 0,
+        "detectedDrums": 1,
+        "dominantFraction": {
+          "bass": 1,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0
+        },
+        "firstAboveThresholdMs": {
+          "bass": 140.31700000000001,
+          "guitar": null,
+          "keys": null,
+          "vocal": null
+        },
+        "guitarLeadFraction": 0,
+        "mean": {
+          "bass": 0.999,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0
+        },
+        "peakVocal": 0,
+        "possibleMouthFraction": 0,
+        "silentFraction": 0
+      },
+      "drumMute": {
+        "activeFraction": {
+          "bass": 0,
+          "guitar": 0,
+          "keys": 1,
+          "vocal": 0
+        },
+        "bandFallbackDominantFraction": {
+          "bass": 0.66900000000000004,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0
+        },
+        "byVoice": {},
+        "confidentBeatFraction": 0.043999999999999997,
+        "detectedDrums": 0,
+        "dominantFraction": {
+          "bass": 0,
+          "guitar": 0,
+          "keys": 1,
+          "vocal": 0
+        },
+        "firstAboveThresholdMs": {
+          "bass": null,
+          "guitar": null,
+          "keys": 0,
+          "vocal": null
+        },
+        "guitarLeadFraction": 0,
+        "mean": {
+          "bass": 0,
+          "guitar": 0,
+          "keys": 1,
+          "vocal": 0
+        },
+        "peakVocal": 0,
+        "possibleMouthFraction": 0,
+        "silentFraction": 0
+      },
+      "freePiano": {
+        "activeFraction": {
+          "bass": 0,
+          "guitar": 0.082000000000000003,
+          "keys": 0.998,
+          "vocal": 0
+        },
+        "bandFallbackDominantFraction": {
+          "bass": 0.71899999999999997,
+          "guitar": 0.28100000000000003,
+          "keys": 0,
+          "vocal": 0
+        },
+        "byVoice": {},
+        "confidentBeatFraction": 0,
+        "detectedDrums": 0,
+        "dominantFraction": {
+          "bass": 0,
+          "guitar": 0,
+          "keys": 0.998,
+          "vocal": 0
+        },
+        "firstAboveThresholdMs": {
+          "bass": null,
+          "guitar": 3608.163,
+          "keys": 200.45400000000001,
+          "vocal": null
+        },
+        "guitarLeadFraction": 0,
+        "mean": {
+          "bass": 0,
+          "guitar": 0.11700000000000001,
+          "keys": 0.88600000000000001,
+          "vocal": 0
+        },
+        "peakVocal": 0,
+        "possibleMouthFraction": 0,
+        "silentFraction": 0
+      },
+      "kickOnly": {
+        "activeFraction": {
+          "bass": 0.0050000000000000001,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0
+        },
+        "bandFallbackDominantFraction": {
+          "bass": 0.377,
+          "guitar": 0.002,
+          "keys": 0,
+          "vocal": 0
+        },
+        "byVoice": {
+          "kick": 23
+        },
+        "confidentBeatFraction": 0.84299999999999997,
+        "detectedDrums": 23,
+        "dominantFraction": {
+          "bass": 0.0050000000000000001,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0
+        },
+        "firstAboveThresholdMs": {
+          "bass": 9862.3130000000001,
+          "guitar": null,
+          "keys": null,
+          "vocal": null
+        },
+        "guitarLeadFraction": 0,
+        "mean": {
+          "bass": 0.010999999999999999,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0
+        },
+        "peakVocal": 0,
+        "possibleMouthFraction": 0,
+        "silentFraction": 0.095000000000000001
+      },
+      "noise": {
+        "activeFraction": {
+          "bass": 0,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0
+        },
+        "bandFallbackDominantFraction": {
+          "bass": 0,
+          "guitar": 1,
+          "keys": 0,
+          "vocal": 0
+        },
+        "byVoice": {},
+        "confidentBeatFraction": 0,
+        "detectedDrums": 0,
+        "dominantFraction": {
+          "bass": 0,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0
+        },
+        "firstAboveThresholdMs": {
+          "bass": null,
+          "guitar": null,
+          "keys": null,
+          "vocal": null
+        },
+        "guitarLeadFraction": 0,
+        "mean": {
+          "bass": 0,
+          "guitar": 0.014999999999999999,
+          "keys": 0.001,
+          "vocal": 0
+        },
+        "peakVocal": 0,
+        "possibleMouthFraction": 0,
+        "silentFraction": 0
+      },
+      "pauses": {
+        "count": 5,
+        "unexpectedDrums": 0
+      },
+      "pianoPulse": {
+        "activeFraction": {
+          "bass": 0,
+          "guitar": 0,
+          "keys": 0.96199999999999997,
+          "vocal": 0
+        },
+        "bandFallbackDominantFraction": {
+          "bass": 0.33600000000000002,
+          "guitar": 0.622,
+          "keys": 0,
+          "vocal": 0
+        },
+        "byVoice": {},
+        "confidentBeatFraction": 0.72199999999999998,
+        "detectedDrums": 0,
+        "dominantFraction": {
+          "bass": 0,
+          "guitar": 0,
+          "keys": 0.96199999999999997,
+          "vocal": 0
+        },
+        "firstAboveThresholdMs": {
+          "bass": null,
+          "guitar": null,
+          "keys": 200.45400000000001,
+          "vocal": null
+        },
+        "guitarLeadFraction": 0,
+        "mean": {
+          "bass": 0,
+          "guitar": 0.0089999999999999993,
+          "keys": 0.90500000000000003,
+          "vocal": 0
+        },
+        "peakVocal": 0,
+        "possibleMouthFraction": 0,
+        "silentFraction": 0.035999999999999997
+      },
+      "roll": {
+        "activeFraction": {
+          "bass": 0,
+          "guitar": 0.029999999999999999,
+          "keys": 0,
+          "vocal": 0
+        },
+        "bandFallbackDominantFraction": {
+          "bass": 0.86299999999999999,
+          "guitar": 0.028000000000000001,
+          "keys": 0,
+          "vocal": 0
+        },
+        "byVoice": {
+          "hat": 5,
+          "openHat": 1,
+          "snare": 150,
+          "tomHigh": 7
+        },
+        "confidentBeatFraction": 0.014,
+        "detectedDrums": 163,
+        "dominantFraction": {
+          "bass": 0,
+          "guitar": 0.029999999999999999,
+          "keys": 0,
+          "vocal": 0
+        },
+        "firstAboveThresholdMs": {
+          "bass": null,
+          "guitar": 1904.308,
+          "keys": null,
+          "vocal": null
+        },
+        "guitarLeadFraction": 0.016,
+        "mean": {
+          "bass": 0,
+          "guitar": 0.123,
+          "keys": 0.001,
+          "vocal": 0
+        },
+        "peakVocal": 0,
+        "possibleMouthFraction": 0,
+        "silentFraction": 0.075999999999999998
+      },
+      "silence": {
+        "activeFraction": {
+          "bass": 0,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0
+        },
+        "bandFallbackDominantFraction": {
+          "bass": 0,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0
+        },
+        "byVoice": {},
+        "confidentBeatFraction": 0,
+        "detectedDrums": 0,
+        "dominantFraction": {
+          "bass": 0,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0
+        },
+        "firstAboveThresholdMs": {
+          "bass": null,
+          "guitar": null,
+          "keys": null,
+          "vocal": null
+        },
+        "guitarLeadFraction": 0,
+        "mean": {
+          "bass": 0,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0
+        },
+        "peakVocal": 0,
+        "possibleMouthFraction": 0,
+        "silentFraction": 1
+      },
+      "speech": {
+        "activeFraction": {
+          "bass": 0.064000000000000001,
+          "guitar": 0.56399999999999995,
+          "keys": 0,
+          "vocal": 0.025999999999999999
+        },
+        "bandFallbackDominantFraction": {
+          "bass": 0.73199999999999998,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0
+        },
+        "byVoice": {},
+        "confidentBeatFraction": 0,
+        "detectedDrums": 0,
+        "dominantFraction": {
+          "bass": 0.064000000000000001,
+          "guitar": 0.56000000000000005,
+          "keys": 0,
+          "vocal": 0.021999999999999999
+        },
+        "firstAboveThresholdMs": {
+          "bass": 300.68000000000001,
+          "guitar": 481.08800000000002,
+          "keys": null,
+          "vocal": 3848.7069999999999
+        },
+        "guitarLeadFraction": 0.495,
+        "mean": {
+          "bass": 0.056000000000000001,
+          "guitar": 0.38200000000000001,
+          "keys": 0.0060000000000000001,
+          "vocal": 0.025000000000000001
+        },
+        "peakVocal": 0.99299999999999999,
+        "possibleMouthFraction": 0.021999999999999999,
+        "silentFraction": 0.11899999999999999
+      },
+      "subBass": {
+        "activeFraction": {
+          "bass": 1,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0
+        },
+        "bandFallbackDominantFraction": {
+          "bass": 1,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0
+        },
+        "byVoice": {},
+        "confidentBeatFraction": 0,
+        "detectedDrums": 0,
+        "dominantFraction": {
+          "bass": 1,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0
+        },
+        "firstAboveThresholdMs": {
+          "bass": 120.27200000000001,
+          "guitar": null,
+          "keys": null,
+          "vocal": null
+        },
+        "guitarLeadFraction": 0,
+        "mean": {
+          "bass": 0.998,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0
+        },
+        "peakVocal": 0,
+        "possibleMouthFraction": 0,
+        "silentFraction": 0
+      }
+    },
+    "hopCost": {
+      "fastAndTonal": {
+        "count": 700,
+        "p50Us": 9.625,
+        "p95Us": 10.334,
+        "p99Us": 10.709
+      },
+      "fastOnly": {
+        "count": 2100,
+        "p50Us": 4.8339999999999996,
+        "p95Us": 5.5,
+        "p99Us": 5.7919999999999998
+      }
+    },
+    "maskedFill": {
+      "activity": {
+        "activeFraction": {
+          "bass": 0.67500000000000004,
+          "guitar": 0.67500000000000004,
+          "keys": 0.049000000000000002,
+          "vocal": 0
+        },
+        "bandFallbackDominantFraction": {
+          "bass": 0.60999999999999999,
+          "guitar": 0.32600000000000001,
+          "keys": 0,
+          "vocal": 0
+        },
+        "byVoice": {
+          "crash": 8,
+          "hat": 10,
+          "kick": 26,
+          "openHat": 16,
+          "snare": 14,
+          "tomHigh": 3,
+          "tomLow": 2
+        },
+        "confidentBeatFraction": 0.90900000000000003,
+        "detectedDrums": 79,
+        "dominantFraction": {
+          "bass": 0.54800000000000004,
+          "guitar": 0.251,
+          "keys": 0.025000000000000001,
+          "vocal": 0
+        },
+        "firstAboveThresholdMs": {
+          "bass": 500,
+          "guitar": 440,
+          "keys": 1420,
+          "vocal": null
+        },
+        "guitarLeadFraction": 0.60399999999999998,
+        "mean": {
+          "bass": 0.57199999999999995,
+          "guitar": 0.47899999999999998,
+          "keys": 0.091999999999999998,
+          "vocal": 0
+        },
+        "peakVocal": 0,
+        "possibleMouthFraction": 0,
+        "silentFraction": 0.043999999999999997
+      },
+      "baseline": {
+        "all": {
+          "emittedAfterOnset": {
+            "count": 5,
+            "maxAbsoluteMs": 29.937999999999999,
+            "medianAbsoluteMs": 27.667000000000002,
+            "p95AbsoluteMs": 29.937999999999999,
+            "signedMeanMs": 20.832999999999998,
+            "signedMedianMs": 27.667000000000002
+          },
+          "expected": 136,
+          "extra": 183,
+          "matched": 5,
+          "missed": 131,
+          "onset": {
+            "count": 5,
+            "maxAbsoluteMs": 21.937999999999999,
+            "medianAbsoluteMs": 19.667000000000002,
+            "p95AbsoluteMs": 21.937999999999999,
+            "signedMeanMs": 12.833,
+            "signedMedianMs": 19.667000000000002
+          },
+          "packetEndAfterOnset": {
+            "count": 5,
+            "maxAbsoluteMs": 37.667000000000002,
+            "medianAbsoluteMs": 30.271000000000001,
+            "p95AbsoluteMs": 37.667000000000002,
+            "signedMeanMs": 25.100000000000001,
+            "signedMedianMs": 30.271000000000001
+          },
+          "precision": 0.027,
+          "recall": 0.036999999999999998
+        },
+        "crash": {
+          "emittedAfterOnset": {
+            "count": 0,
+            "maxAbsoluteMs": null,
+            "medianAbsoluteMs": null,
+            "p95AbsoluteMs": null,
+            "signedMeanMs": null,
+            "signedMedianMs": null
+          },
+          "expected": 10,
+          "extra": 0,
+          "matched": 0,
+          "missed": 10,
+          "onset": {
+            "count": 0,
+            "maxAbsoluteMs": null,
+            "medianAbsoluteMs": null,
+            "p95AbsoluteMs": null,
+            "signedMeanMs": null,
+            "signedMedianMs": null
+          },
+          "packetEndAfterOnset": {
+            "count": 0,
+            "maxAbsoluteMs": null,
+            "medianAbsoluteMs": null,
+            "p95AbsoluteMs": null,
+            "signedMeanMs": null,
+            "signedMedianMs": null
+          },
+          "precision": null,
+          "recall": 0
+        },
+        "hat": {
+          "emittedAfterOnset": {
+            "count": 1,
+            "maxAbsoluteMs": 17.603999999999999,
+            "medianAbsoluteMs": 17.603999999999999,
+            "p95AbsoluteMs": 17.603999999999999,
+            "signedMeanMs": 17.603999999999999,
+            "signedMedianMs": 17.603999999999999
+          },
+          "expected": 20,
+          "extra": 38,
+          "matched": 1,
+          "missed": 19,
+          "onset": {
+            "count": 1,
+            "maxAbsoluteMs": 9.6039999999999992,
+            "medianAbsoluteMs": 9.6039999999999992,
+            "p95AbsoluteMs": 9.6039999999999992,
+            "signedMeanMs": 9.6039999999999992,
+            "signedMedianMs": 9.6039999999999992
+          },
+          "packetEndAfterOnset": {
+            "count": 1,
+            "maxAbsoluteMs": 17.603999999999999,
+            "medianAbsoluteMs": 17.603999999999999,
+            "p95AbsoluteMs": 17.603999999999999,
+            "signedMeanMs": 17.603999999999999,
+            "signedMedianMs": 17.603999999999999
+          },
+          "precision": 0.025999999999999999,
+          "recall": 0.050000000000000003
+        },
+        "kick": {
+          "emittedAfterOnset": {
+            "count": 3,
+            "maxAbsoluteMs": 29.937999999999999,
+            "medianAbsoluteMs": 29.375,
+            "p95AbsoluteMs": 29.937999999999999,
+            "signedMeanMs": 19.632000000000001,
+            "signedMedianMs": 29.375
+          },
+          "expected": 20,
+          "extra": 80,
+          "matched": 3,
+          "missed": 17,
+          "onset": {
+            "count": 3,
+            "maxAbsoluteMs": 21.937999999999999,
+            "medianAbsoluteMs": 21.375,
+            "p95AbsoluteMs": 21.937999999999999,
+            "signedMeanMs": 11.632,
+            "signedMedianMs": 21.375
+          },
+          "packetEndAfterOnset": {
+            "count": 3,
+            "maxAbsoluteMs": 32.375,
+            "medianAbsoluteMs": 30.271000000000001,
+            "p95AbsoluteMs": 32.375,
+            "signedMeanMs": 23.41,
+            "signedMedianMs": 30.271000000000001
+          },
+          "precision": 0.035999999999999997,
+          "recall": 0.14999999999999999
+        },
+        "openHat": {
+          "emittedAfterOnset": {
+            "count": 0,
+            "maxAbsoluteMs": null,
+            "medianAbsoluteMs": null,
+            "p95AbsoluteMs": null,
+            "signedMeanMs": null,
+            "signedMedianMs": null
+          },
+          "expected": 0,
+          "extra": 0,
+          "matched": 0,
+          "missed": 0,
+          "onset": {
+            "count": 0,
+            "maxAbsoluteMs": null,
+            "medianAbsoluteMs": null,
+            "p95AbsoluteMs": null,
+            "signedMeanMs": null,
+            "signedMedianMs": null
+          },
+          "packetEndAfterOnset": {
+            "count": 0,
+            "maxAbsoluteMs": null,
+            "medianAbsoluteMs": null,
+            "p95AbsoluteMs": null,
+            "signedMeanMs": null,
+            "signedMedianMs": null
+          },
+          "precision": null,
+          "recall": null
+        },
+        "snare": {
+          "emittedAfterOnset": {
+            "count": 1,
+            "maxAbsoluteMs": 27.667000000000002,
+            "medianAbsoluteMs": 27.667000000000002,
+            "p95AbsoluteMs": 27.667000000000002,
+            "signedMeanMs": 27.667000000000002,
+            "signedMedianMs": 27.667000000000002
+          },
+          "expected": 29,
+          "extra": 65,
+          "matched": 1,
+          "missed": 28,
+          "onset": {
+            "count": 1,
+            "maxAbsoluteMs": 19.667000000000002,
+            "medianAbsoluteMs": 19.667000000000002,
+            "p95AbsoluteMs": 19.667000000000002,
+            "signedMeanMs": 19.667000000000002,
+            "signedMedianMs": 19.667000000000002
+          },
+          "packetEndAfterOnset": {
+            "count": 1,
+            "maxAbsoluteMs": 37.667000000000002,
+            "medianAbsoluteMs": 37.667000000000002,
+            "p95AbsoluteMs": 37.667000000000002,
+            "signedMeanMs": 37.667000000000002,
+            "signedMedianMs": 37.667000000000002
+          },
+          "precision": 0.014999999999999999,
+          "recall": 0.034000000000000002
+        },
+        "tomHigh": {
+          "emittedAfterOnset": {
+            "count": 0,
+            "maxAbsoluteMs": null,
+            "medianAbsoluteMs": null,
+            "p95AbsoluteMs": null,
+            "signedMeanMs": null,
+            "signedMedianMs": null
+          },
+          "expected": 29,
+          "extra": 0,
+          "matched": 0,
+          "missed": 29,
+          "onset": {
+            "count": 0,
+            "maxAbsoluteMs": null,
+            "medianAbsoluteMs": null,
+            "p95AbsoluteMs": null,
+            "signedMeanMs": null,
+            "signedMedianMs": null
+          },
+          "packetEndAfterOnset": {
+            "count": 0,
+            "maxAbsoluteMs": null,
+            "medianAbsoluteMs": null,
+            "p95AbsoluteMs": null,
+            "signedMeanMs": null,
+            "signedMedianMs": null
+          },
+          "precision": null,
+          "recall": 0
+        },
+        "tomLow": {
+          "emittedAfterOnset": {
+            "count": 0,
+            "maxAbsoluteMs": null,
+            "medianAbsoluteMs": null,
+            "p95AbsoluteMs": null,
+            "signedMeanMs": null,
+            "signedMedianMs": null
+          },
+          "expected": 28,
+          "extra": 0,
+          "matched": 0,
+          "missed": 28,
+          "onset": {
+            "count": 0,
+            "maxAbsoluteMs": null,
+            "medianAbsoluteMs": null,
+            "p95AbsoluteMs": null,
+            "signedMeanMs": null,
+            "signedMedianMs": null
+          },
+          "packetEndAfterOnset": {
+            "count": 0,
+            "maxAbsoluteMs": null,
+            "medianAbsoluteMs": null,
+            "p95AbsoluteMs": null,
+            "signedMeanMs": null,
+            "signedMedianMs": null
+          },
+          "precision": null,
+          "recall": 0
+        }
+      },
+      "drums": {
+        "all": {
+          "emittedAfterOnset": {
+            "count": 53,
+            "maxAbsoluteMs": 77,
+            "medianAbsoluteMs": 44.646000000000001,
+            "p95AbsoluteMs": 61.061999999999998,
+            "signedMeanMs": 45.805,
+            "signedMedianMs": 44.646000000000001
+          },
+          "expected": 136,
+          "extra": 26,
+          "matched": 53,
+          "missed": 83,
+          "onset": {
+            "count": 53,
+            "maxAbsoluteMs": 35.387,
+            "medianAbsoluteMs": 2.9700000000000002,
+            "p95AbsoluteMs": 7.2619999999999996,
+            "signedMeanMs": 3.0600000000000001,
+            "signedMedianMs": 2.9700000000000002
+          },
+          "packetEndAfterOnset": {
+            "count": 53,
+            "maxAbsoluteMs": 79.332999999999998,
+            "medianAbsoluteMs": 51.603999999999999,
+            "p95AbsoluteMs": 69.207999999999998,
+            "signedMeanMs": 51.106999999999999,
+            "signedMedianMs": 51.603999999999999
+          },
+          "precision": 0.67100000000000004,
+          "recall": 0.39000000000000001
+        },
+        "crash": {
+          "emittedAfterOnset": {
+            "count": 8,
+            "maxAbsoluteMs": 54.853999999999999,
+            "medianAbsoluteMs": 54.292000000000002,
+            "p95AbsoluteMs": 54.853999999999999,
+            "signedMeanMs": 54.258000000000003,
+            "signedMedianMs": 54.292000000000002
+          },
+          "expected": 10,
+          "extra": 0,
+          "matched": 8,
+          "missed": 2,
+          "onset": {
+            "count": 8,
+            "maxAbsoluteMs": 2.8839999999999999,
+            "medianAbsoluteMs": 2.468,
+            "p95AbsoluteMs": 2.8839999999999999,
+            "signedMeanMs": -2.3559999999999999,
+            "signedMedianMs": -2.3220000000000001
+          },
+          "packetEndAfterOnset": {
+            "count": 8,
+            "maxAbsoluteMs": 64.063000000000002,
+            "medianAbsoluteMs": 59.853999999999999,
+            "p95AbsoluteMs": 64.063000000000002,
+            "signedMeanMs": 59.423999999999999,
+            "signedMedianMs": 59.853999999999999
+          },
+          "precision": 1,
+          "recall": 0.80000000000000004
+        },
+        "hat": {
+          "emittedAfterOnset": {
+            "count": 10,
+            "maxAbsoluteMs": 63.728999999999999,
+            "medianAbsoluteMs": 60.771000000000001,
+            "p95AbsoluteMs": 63.728999999999999,
+            "signedMeanMs": 60.899999999999999,
+            "signedMedianMs": 60.771000000000001
+          },
+          "expected": 20,
+          "extra": 0,
+          "matched": 10,
+          "missed": 10,
+          "onset": {
+            "count": 10,
+            "maxAbsoluteMs": 7.1159999999999997,
+            "medianAbsoluteMs": 4.157,
+            "p95AbsoluteMs": 7.1159999999999997,
+            "signedMeanMs": 4.2869999999999999,
+            "signedMedianMs": 4.157
+          },
+          "packetEndAfterOnset": {
+            "count": 10,
+            "maxAbsoluteMs": 70.853999999999999,
+            "medianAbsoluteMs": 67.103999999999999,
+            "p95AbsoluteMs": 70.853999999999999,
+            "signedMeanMs": 66.632999999999996,
+            "signedMedianMs": 67.103999999999999
+          },
+          "precision": 1,
+          "recall": 0.5
+        },
+        "kick": {
+          "emittedAfterOnset": {
+            "count": 18,
+            "maxAbsoluteMs": 49.021000000000001,
+            "medianAbsoluteMs": 44.5,
+            "p95AbsoluteMs": 48.875,
+            "signedMeanMs": 44.613,
+            "signedMedianMs": 44.5
+          },
+          "expected": 20,
+          "extra": 8,
+          "matched": 18,
+          "missed": 2,
+          "onset": {
+            "count": 18,
+            "maxAbsoluteMs": 7.407,
+            "medianAbsoluteMs": 2.887,
+            "p95AbsoluteMs": 7.2619999999999996,
+            "signedMeanMs": 3,
+            "signedMedianMs": 2.887
+          },
+          "packetEndAfterOnset": {
+            "count": 18,
+            "maxAbsoluteMs": 58.207999999999998,
+            "medianAbsoluteMs": 51,
+            "p95AbsoluteMs": 55.042000000000002,
+            "signedMeanMs": 50.262,
+            "signedMedianMs": 51
+          },
+          "precision": 0.69199999999999995,
+          "recall": 0.90000000000000002
+        },
+        "openHat": {
+          "emittedAfterOnset": {
+            "count": 0,
+            "maxAbsoluteMs": null,
+            "medianAbsoluteMs": null,
+            "p95AbsoluteMs": null,
+            "signedMeanMs": null,
+            "signedMedianMs": null
+          },
+          "expected": 0,
+          "extra": 16,
+          "matched": 0,
+          "missed": 0,
+          "onset": {
+            "count": 0,
+            "maxAbsoluteMs": null,
+            "medianAbsoluteMs": null,
+            "p95AbsoluteMs": null,
+            "signedMeanMs": null,
+            "signedMedianMs": null
+          },
+          "packetEndAfterOnset": {
+            "count": 0,
+            "maxAbsoluteMs": null,
+            "medianAbsoluteMs": null,
+            "p95AbsoluteMs": null,
+            "signedMeanMs": null,
+            "signedMedianMs": null
+          },
+          "precision": 0,
+          "recall": null
+        },
+        "snare": {
+          "emittedAfterOnset": {
+            "count": 14,
+            "maxAbsoluteMs": 32.042000000000002,
+            "medianAbsoluteMs": 30.042000000000002,
+            "p95AbsoluteMs": 31.771000000000001,
+            "signedMeanMs": 29.359999999999999,
+            "signedMedianMs": 30.042000000000002
+          },
+          "expected": 29,
+          "extra": 0,
+          "matched": 14,
+          "missed": 15,
+          "onset": {
+            "count": 14,
+            "maxAbsoluteMs": 5.4279999999999999,
+            "medianAbsoluteMs": 3.4279999999999999,
+            "p95AbsoluteMs": 5.157,
+            "signedMeanMs": 2.7469999999999999,
+            "signedMedianMs": 3.4279999999999999
+          },
+          "packetEndAfterOnset": {
+            "count": 14,
+            "maxAbsoluteMs": 41,
+            "medianAbsoluteMs": 35.146000000000001,
+            "p95AbsoluteMs": 37.625,
+            "signedMeanMs": 33.954999999999998,
+            "signedMedianMs": 35.146000000000001
+          },
+          "precision": 1,
+          "recall": 0.48299999999999998
+        },
+        "tomHigh": {
+          "emittedAfterOnset": {
+            "count": 3,
+            "maxAbsoluteMs": 77,
+            "medianAbsoluteMs": 50.228999999999999,
+            "p95AbsoluteMs": 77,
+            "signedMeanMs": 56.847000000000001,
+            "signedMedianMs": 50.228999999999999
+          },
+          "expected": 29,
+          "extra": 0,
+          "matched": 3,
+          "missed": 26,
+          "onset": {
+            "count": 3,
+            "maxAbsoluteMs": 35.387,
+            "medianAbsoluteMs": 8.6159999999999997,
+            "p95AbsoluteMs": 35.387,
+            "signedMeanMs": 15.234,
+            "signedMedianMs": 8.6159999999999997
+          },
+          "packetEndAfterOnset": {
+            "count": 3,
+            "maxAbsoluteMs": 79.332999999999998,
+            "medianAbsoluteMs": 60.228999999999999,
+            "p95AbsoluteMs": 79.332999999999998,
+            "signedMeanMs": 62.292000000000002,
+            "signedMedianMs": 60.228999999999999
+          },
+          "precision": 1,
+          "recall": 0.10299999999999999
+        },
+        "tomLow": {
+          "emittedAfterOnset": {
+            "count": 0,
+            "maxAbsoluteMs": null,
+            "medianAbsoluteMs": null,
+            "p95AbsoluteMs": null,
+            "signedMeanMs": null,
+            "signedMedianMs": null
+          },
+          "expected": 28,
+          "extra": 2,
+          "matched": 0,
+          "missed": 28,
+          "onset": {
+            "count": 0,
+            "maxAbsoluteMs": null,
+            "medianAbsoluteMs": null,
+            "p95AbsoluteMs": null,
+            "signedMeanMs": null,
+            "signedMedianMs": null
+          },
+          "packetEndAfterOnset": {
+            "count": 0,
+            "maxAbsoluteMs": null,
+            "medianAbsoluteMs": null,
+            "p95AbsoluteMs": null,
+            "signedMeanMs": null,
+            "signedMedianMs": null
+          },
+          "precision": 0,
+          "recall": 0
+        }
+      },
+      "rhythm": {
+        "alternateWithin4Percent": 0,
+        "confident": 36,
+        "doubleErrors": 0,
+        "evaluatedBeats": 38,
+        "halfErrors": 0,
+        "lockSeconds": 1.268,
+        "medianAbsoluteBPMErrorAfterLock": 0.052999999999999999,
+        "medianAmbiguity": 0.32700000000000001,
+        "phaseAfterLock": {
+          "count": 34,
+          "maxAbsoluteMs": 16.501999999999999,
+          "medianAbsoluteMs": 3.907,
+          "p95AbsoluteMs": 8.6039999999999992,
+          "signedMeanMs": -4.7300000000000004,
+          "signedMedianMs": -3.665
+        },
+        "withAlternateBPM": 34,
+        "within4Percent": 36
+      }
+    },
+    "mixedBaseline": {
+      "all": {
+        "emittedAfterOnset": {
+          "count": 418,
+          "maxAbsoluteMs": 49.936999999999998,
+          "medianAbsoluteMs": 6.8330000000000002,
+          "p95AbsoluteMs": 34.262999999999998,
+          "signedMeanMs": 6.9489999999999998,
+          "signedMedianMs": 6.375
+        },
+        "expected": 1139,
+        "extra": 1050,
+        "matched": 418,
+        "missed": 721,
+        "onset": {
+          "count": 418,
+          "maxAbsoluteMs": 44.896000000000001,
+          "medianAbsoluteMs": 3.125,
+          "p95AbsoluteMs": 31.625,
+          "signedMeanMs": -1.0509999999999999,
+          "signedMedianMs": -1.625
+        },
+        "packetEndAfterOnset": {
+          "count": 418,
+          "maxAbsoluteMs": 57,
+          "medianAbsoluteMs": 12.417,
+          "p95AbsoluteMs": 37.896000000000001,
+          "signedMeanMs": 12.579000000000001,
+          "signedMedianMs": 11.75
+        },
+        "precision": 0.28499999999999998,
+        "recall": 0.36699999999999999
+      },
+      "crash": {
+        "emittedAfterOnset": {
+          "count": 0,
+          "maxAbsoluteMs": null,
+          "medianAbsoluteMs": null,
+          "p95AbsoluteMs": null,
+          "signedMeanMs": null,
+          "signedMedianMs": null
+        },
+        "expected": 30,
+        "extra": 0,
+        "matched": 0,
+        "missed": 30,
+        "onset": {
+          "count": 0,
+          "maxAbsoluteMs": null,
+          "medianAbsoluteMs": null,
+          "p95AbsoluteMs": null,
+          "signedMeanMs": null,
+          "signedMedianMs": null
+        },
+        "packetEndAfterOnset": {
+          "count": 0,
+          "maxAbsoluteMs": null,
+          "medianAbsoluteMs": null,
+          "p95AbsoluteMs": null,
+          "signedMeanMs": null,
+          "signedMedianMs": null
+        },
+        "precision": null,
+        "recall": 0
+      },
+      "hat": {
+        "emittedAfterOnset": {
+          "count": 157,
+          "maxAbsoluteMs": 33.042000000000002,
+          "medianAbsoluteMs": 7.875,
+          "p95AbsoluteMs": 19.978999999999999,
+          "signedMeanMs": 6.6440000000000001,
+          "signedMedianMs": 7.6040000000000001
+        },
+        "expected": 520,
+        "extra": 211,
+        "matched": 157,
+        "missed": 363,
+        "onset": {
+          "count": 157,
+          "maxAbsoluteMs": 41.042000000000002,
+          "medianAbsoluteMs": 3.9900000000000002,
+          "p95AbsoluteMs": 14.061999999999999,
+          "signedMeanMs": -1.3560000000000001,
+          "signedMedianMs": -0.39600000000000002
+        },
+        "packetEndAfterOnset": {
+          "count": 157,
+          "maxAbsoluteMs": 32.924999999999997,
+          "medianAbsoluteMs": 11.904999999999999,
+          "p95AbsoluteMs": 25.437000000000001,
+          "signedMeanMs": 12.007999999999999,
+          "signedMedianMs": 11.75
+        },
+        "precision": 0.42699999999999999,
+        "recall": 0.30199999999999999
+      },
+      "kick": {
+        "emittedAfterOnset": {
+          "count": 205,
+          "maxAbsoluteMs": 35.728999999999999,
+          "medianAbsoluteMs": 5.8730000000000002,
+          "p95AbsoluteMs": 8.0500000000000007,
+          "signedMeanMs": 5.2469999999999999,
+          "signedMedianMs": 5.8049999999999997
+        },
+        "expected": 274,
+        "extra": 397,
+        "matched": 205,
+        "missed": 69,
+        "onset": {
+          "count": 205,
+          "maxAbsoluteMs": 43.728999999999999,
+          "medianAbsoluteMs": 2.3540000000000001,
+          "p95AbsoluteMs": 5.2919999999999998,
+          "signedMeanMs": -2.7530000000000001,
+          "signedMedianMs": -2.1949999999999998
+        },
+        "packetEndAfterOnset": {
+          "count": 205,
+          "maxAbsoluteMs": 31.707999999999998,
+          "medianAbsoluteMs": 11.228999999999999,
+          "p95AbsoluteMs": 19.125,
+          "signedMeanMs": 10.981999999999999,
+          "signedMedianMs": 11.111000000000001
+        },
+        "precision": 0.34100000000000003,
+        "recall": 0.748
+      },
+      "openHat": {
+        "emittedAfterOnset": {
+          "count": 0,
+          "maxAbsoluteMs": null,
+          "medianAbsoluteMs": null,
+          "p95AbsoluteMs": null,
+          "signedMeanMs": null,
+          "signedMedianMs": null
+        },
+        "expected": 50,
+        "extra": 0,
+        "matched": 0,
+        "missed": 50,
+        "onset": {
+          "count": 0,
+          "maxAbsoluteMs": null,
+          "medianAbsoluteMs": null,
+          "p95AbsoluteMs": null,
+          "signedMeanMs": null,
+          "signedMedianMs": null
+        },
+        "packetEndAfterOnset": {
+          "count": 0,
+          "maxAbsoluteMs": null,
+          "medianAbsoluteMs": null,
+          "p95AbsoluteMs": null,
+          "signedMeanMs": null,
+          "signedMedianMs": null
+        },
+        "precision": null,
+        "recall": 0
+      },
+      "snare": {
+        "emittedAfterOnset": {
+          "count": 56,
+          "maxAbsoluteMs": 49.936999999999998,
+          "medianAbsoluteMs": 30.832999999999998,
+          "p95AbsoluteMs": 47.271000000000001,
+          "signedMeanMs": 14.034000000000001,
+          "signedMedianMs": 26.771000000000001
+        },
+        "expected": 265,
+        "extra": 442,
+        "matched": 56,
+        "missed": 209,
+        "onset": {
+          "count": 56,
+          "maxAbsoluteMs": 44.896000000000001,
+          "medianAbsoluteMs": 27.228999999999999,
+          "p95AbsoluteMs": 41.103999999999999,
+          "signedMeanMs": 6.0339999999999998,
+          "signedMedianMs": 18.771000000000001
+        },
+        "packetEndAfterOnset": {
+          "count": 56,
+          "maxAbsoluteMs": 57,
+          "medianAbsoluteMs": 29.812999999999999,
+          "p95AbsoluteMs": 53.125,
+          "signedMeanMs": 20.021000000000001,
+          "signedMedianMs": 29.812999999999999
+        },
+        "precision": 0.112,
+        "recall": 0.21099999999999999
+      },
+      "tomHigh": {
+        "emittedAfterOnset": {
+          "count": 0,
+          "maxAbsoluteMs": null,
+          "medianAbsoluteMs": null,
+          "p95AbsoluteMs": null,
+          "signedMeanMs": null,
+          "signedMedianMs": null
+        },
+        "expected": 0,
+        "extra": 0,
+        "matched": 0,
+        "missed": 0,
+        "onset": {
+          "count": 0,
+          "maxAbsoluteMs": null,
+          "medianAbsoluteMs": null,
+          "p95AbsoluteMs": null,
+          "signedMeanMs": null,
+          "signedMedianMs": null
+        },
+        "packetEndAfterOnset": {
+          "count": 0,
+          "maxAbsoluteMs": null,
+          "medianAbsoluteMs": null,
+          "p95AbsoluteMs": null,
+          "signedMeanMs": null,
+          "signedMedianMs": null
+        },
+        "precision": null,
+        "recall": null
+      },
+      "tomLow": {
+        "emittedAfterOnset": {
+          "count": 0,
+          "maxAbsoluteMs": null,
+          "medianAbsoluteMs": null,
+          "p95AbsoluteMs": null,
+          "signedMeanMs": null,
+          "signedMedianMs": null
+        },
+        "expected": 0,
+        "extra": 0,
+        "matched": 0,
+        "missed": 0,
+        "onset": {
+          "count": 0,
+          "maxAbsoluteMs": null,
+          "medianAbsoluteMs": null,
+          "p95AbsoluteMs": null,
+          "signedMeanMs": null,
+          "signedMedianMs": null
+        },
+        "packetEndAfterOnset": {
+          "count": 0,
+          "maxAbsoluteMs": null,
+          "medianAbsoluteMs": null,
+          "p95AbsoluteMs": null,
+          "signedMeanMs": null,
+          "signedMedianMs": null
+        },
+        "precision": null,
+        "recall": null
+      }
+    },
+    "mixedDrums": {
+      "all": {
+        "emittedAfterOnset": {
+          "count": 864,
+          "maxAbsoluteMs": 65.353999999999999,
+          "medianAbsoluteMs": 44.271000000000001,
+          "p95AbsoluteMs": 61.063000000000002,
+          "signedMeanMs": 45.223999999999997,
+          "signedMedianMs": 44.271000000000001
+        },
+        "expected": 1139,
+        "extra": 74,
+        "matched": 864,
+        "missed": 275,
+        "onset": {
+          "count": 864,
+          "maxAbsoluteMs": 12.699,
+          "medianAbsoluteMs": 1.597,
+          "p95AbsoluteMs": 5.835,
+          "signedMeanMs": 0.94499999999999995,
+          "signedMedianMs": 0.625
+        },
+        "packetEndAfterOnset": {
+          "count": 864,
+          "maxAbsoluteMs": 73.281000000000006,
+          "medianAbsoluteMs": 51.436999999999998,
+          "p95AbsoluteMs": 68.125,
+          "signedMeanMs": 50.631,
+          "signedMedianMs": 51.436999999999998
+        },
+        "precision": 0.92100000000000004,
+        "recall": 0.75900000000000001
+      },
+      "crash": {
+        "emittedAfterOnset": {
+          "count": 22,
+          "maxAbsoluteMs": 58.75,
+          "medianAbsoluteMs": 53.936999999999998,
+          "p95AbsoluteMs": 57.396000000000001,
+          "signedMeanMs": 53.698999999999998,
+          "signedMedianMs": 53.936999999999998
+        },
+        "expected": 30,
+        "extra": 0,
+        "matched": 22,
+        "missed": 8,
+        "onset": {
+          "count": 22,
+          "maxAbsoluteMs": 4.2590000000000003,
+          "medianAbsoluteMs": 2.137,
+          "p95AbsoluteMs": 3.8199999999999998,
+          "signedMeanMs": -1.5880000000000001,
+          "signedMedianMs": -1.905
+        },
+        "packetEndAfterOnset": {
+          "count": 22,
+          "maxAbsoluteMs": 64.75,
+          "medianAbsoluteMs": 59.417000000000002,
+          "p95AbsoluteMs": 63.396000000000001,
+          "signedMeanMs": 58.771999999999998,
+          "signedMedianMs": 59.417000000000002
+        },
+        "precision": 1,
+        "recall": 0.73299999999999998
+      },
+      "hat": {
+        "emittedAfterOnset": {
+          "count": 339,
+          "maxAbsoluteMs": 65.353999999999999,
+          "medianAbsoluteMs": 57.603999999999999,
+          "p95AbsoluteMs": 62.228999999999999,
+          "signedMeanMs": 57.475999999999999,
+          "signedMedianMs": 57.603999999999999
+        },
+        "expected": 520,
+        "extra": 16,
+        "matched": 339,
+        "missed": 181,
+        "onset": {
+          "count": 339,
+          "maxAbsoluteMs": 10.262,
+          "medianAbsoluteMs": 1.946,
+          "p95AbsoluteMs": 6.7249999999999996,
+          "signedMeanMs": 1.976,
+          "signedMedianMs": 1.762
+        },
+        "packetEndAfterOnset": {
+          "count": 339,
+          "maxAbsoluteMs": 73.281000000000006,
+          "medianAbsoluteMs": 62.902000000000001,
+          "p95AbsoluteMs": 70.271000000000001,
+          "signedMeanMs": 62.844000000000001,
+          "signedMedianMs": 62.902000000000001
+        },
+        "precision": 0.95499999999999996,
+        "recall": 0.65200000000000002
+      },
+      "kick": {
+        "emittedAfterOnset": {
+          "count": 249,
+          "maxAbsoluteMs": 47.780999999999999,
+          "medianAbsoluteMs": 42.082999999999998,
+          "p95AbsoluteMs": 46.969000000000001,
+          "signedMeanMs": 42.287999999999997,
+          "signedMedianMs": 42.082999999999998
+        },
+        "expected": 274,
+        "extra": 8,
+        "matched": 249,
+        "missed": 25,
+        "onset": {
+          "count": 249,
+          "maxAbsoluteMs": 5.1159999999999997,
+          "medianAbsoluteMs": 1.2829999999999999,
+          "p95AbsoluteMs": 3.3530000000000002,
+          "signedMeanMs": 0.17000000000000001,
+          "signedMedianMs": 0.158
+        },
+        "packetEndAfterOnset": {
+          "count": 249,
+          "maxAbsoluteMs": 59.219000000000001,
+          "medianAbsoluteMs": 47.688000000000002,
+          "p95AbsoluteMs": 54.670999999999999,
+          "signedMeanMs": 47.518999999999998,
+          "signedMedianMs": 47.688000000000002
+        },
+        "precision": 0.96899999999999997,
+        "recall": 0.90900000000000003
+      },
+      "openHat": {
+        "emittedAfterOnset": {
+          "count": 34,
+          "maxAbsoluteMs": 62.938000000000002,
+          "medianAbsoluteMs": 57.353999999999999,
+          "p95AbsoluteMs": 62.417000000000002,
+          "signedMeanMs": 57.366,
+          "signedMedianMs": 57.353999999999999
+        },
+        "expected": 50,
+        "extra": 41,
+        "matched": 34,
+        "missed": 16,
+        "onset": {
+          "count": 34,
+          "maxAbsoluteMs": 6.3239999999999998,
+          "medianAbsoluteMs": 1.7589999999999999,
+          "p95AbsoluteMs": 5.8029999999999999,
+          "signedMeanMs": 1.6299999999999999,
+          "signedMedianMs": 1.4490000000000001
+        },
+        "packetEndAfterOnset": {
+          "count": 34,
+          "maxAbsoluteMs": 71.186999999999998,
+          "medianAbsoluteMs": 62.082999999999998,
+          "p95AbsoluteMs": 68.656000000000006,
+          "signedMeanMs": 62.658999999999999,
+          "signedMedianMs": 62.082999999999998
+        },
+        "precision": 0.45300000000000001,
+        "recall": 0.68000000000000005
+      },
+      "snare": {
+        "emittedAfterOnset": {
+          "count": 220,
+          "maxAbsoluteMs": 39.311999999999998,
+          "medianAbsoluteMs": 26.562999999999999,
+          "p95AbsoluteMs": 32.271000000000001,
+          "signedMeanMs": 26.943999999999999,
+          "signedMedianMs": 26.562999999999999
+        },
+        "expected": 265,
+        "extra": 0,
+        "matched": 220,
+        "missed": 45,
+        "onset": {
+          "count": 220,
+          "maxAbsoluteMs": 12.699,
+          "medianAbsoluteMs": 1.4870000000000001,
+          "p95AbsoluteMs": 5.8869999999999996,
+          "signedMeanMs": 0.38200000000000001,
+          "signedMedianMs": -0.071999999999999995
+        },
+        "packetEndAfterOnset": {
+          "count": 220,
+          "maxAbsoluteMs": 45.125,
+          "medianAbsoluteMs": 31.917000000000002,
+          "p95AbsoluteMs": 40.469000000000001,
+          "signedMeanMs": 32.661000000000001,
+          "signedMedianMs": 31.917000000000002
+        },
+        "precision": 1,
+        "recall": 0.82999999999999996
+      },
+      "tomHigh": {
+        "emittedAfterOnset": {
+          "count": 0,
+          "maxAbsoluteMs": null,
+          "medianAbsoluteMs": null,
+          "p95AbsoluteMs": null,
+          "signedMeanMs": null,
+          "signedMedianMs": null
+        },
+        "expected": 0,
+        "extra": 9,
+        "matched": 0,
+        "missed": 0,
+        "onset": {
+          "count": 0,
+          "maxAbsoluteMs": null,
+          "medianAbsoluteMs": null,
+          "p95AbsoluteMs": null,
+          "signedMeanMs": null,
+          "signedMedianMs": null
+        },
+        "packetEndAfterOnset": {
+          "count": 0,
+          "maxAbsoluteMs": null,
+          "medianAbsoluteMs": null,
+          "p95AbsoluteMs": null,
+          "signedMeanMs": null,
+          "signedMedianMs": null
+        },
+        "precision": 0,
+        "recall": null
+      },
+      "tomLow": {
+        "emittedAfterOnset": {
+          "count": 0,
+          "maxAbsoluteMs": null,
+          "medianAbsoluteMs": null,
+          "p95AbsoluteMs": null,
+          "signedMeanMs": null,
+          "signedMedianMs": null
+        },
+        "expected": 0,
+        "extra": 0,
+        "matched": 0,
+        "missed": 0,
+        "onset": {
+          "count": 0,
+          "maxAbsoluteMs": null,
+          "medianAbsoluteMs": null,
+          "p95AbsoluteMs": null,
+          "signedMeanMs": null,
+          "signedMedianMs": null
+        },
+        "packetEndAfterOnset": {
+          "count": 0,
+          "maxAbsoluteMs": null,
+          "medianAbsoluteMs": null,
+          "p95AbsoluteMs": null,
+          "signedMeanMs": null,
+          "signedMedianMs": null
+        },
+        "precision": null,
+        "recall": null
+      }
+    },
+    "octaveProbe": {
+      "samePCMAs60": {
+        "alternateWithin4Percent": 9,
+        "confident": 10,
+        "doubleErrors": 10,
+        "evaluatedBeats": 11,
+        "halfErrors": 0,
+        "lockSeconds": null,
+        "medianAbsoluteBPMErrorAfterLock": null,
+        "medianAmbiguity": 0.29899999999999999,
+        "phaseAfterLock": {
+          "count": 0,
+          "maxAbsoluteMs": null,
+          "medianAbsoluteMs": null,
+          "p95AbsoluteMs": null,
+          "signedMeanMs": null,
+          "signedMedianMs": null
+        },
+        "withAlternateBPM": 9,
+        "within4Percent": 0
+      },
+      "samePCMAs120": {
+        "alternateWithin4Percent": 0,
+        "confident": 19,
+        "doubleErrors": 0,
+        "evaluatedBeats": 22,
+        "halfErrors": 0,
+        "lockSeconds": 1.9990000000000001,
+        "medianAbsoluteBPMErrorAfterLock": 0.80700000000000005,
+        "medianAmbiguity": 0.28299999999999997,
+        "phaseAfterLock": {
+          "count": 17,
+          "maxAbsoluteMs": 7.2990000000000004,
+          "medianAbsoluteMs": 2.5350000000000001,
+          "p95AbsoluteMs": 6.4480000000000004,
+          "signedMeanMs": -1.3939999999999999,
+          "signedMedianMs": -1.288
+        },
+        "withAlternateBPM": 17,
+        "within4Percent": 19
+      }
+    },
+    "rhythm": {
+      "afterChange151": {
+        "alternateWithin4Percent": 0,
+        "confident": 25,
+        "doubleErrors": 0,
+        "evaluatedBeats": 27,
+        "halfErrors": 0,
+        "lockSeconds": 2.7810000000000001,
+        "medianAbsoluteBPMErrorAfterLock": 0.064000000000000001,
+        "medianAmbiguity": 0.28699999999999998,
+        "phaseAfterLock": {
+          "count": 19,
+          "maxAbsoluteMs": 7.3680000000000003,
+          "medianAbsoluteMs": 1.869,
+          "p95AbsoluteMs": 7.1509999999999998,
+          "signedMeanMs": -1.956,
+          "signedMedianMs": -1.702
+        },
+        "withAlternateBPM": 25,
+        "within4Percent": 21
+      },
+      "afterDrumMute120": {
+        "alternateWithin4Percent": 0,
+        "confident": 7,
+        "doubleErrors": 0,
+        "evaluatedBeats": 9,
+        "halfErrors": 0,
+        "lockSeconds": 1.5,
+        "medianAbsoluteBPMErrorAfterLock": 0,
+        "medianAmbiguity": 0.246,
+        "phaseAfterLock": {
+          "count": 5,
+          "maxAbsoluteMs": 1.613,
+          "medianAbsoluteMs": 1.613,
+          "p95AbsoluteMs": 1.613,
+          "signedMeanMs": 1.613,
+          "signedMedianMs": 1.613
+        },
+        "withAlternateBPM": 5,
+        "within4Percent": 7
+      },
+      "beforeChange90": {
+        "alternateWithin4Percent": 0,
+        "confident": 11,
+        "doubleErrors": 0,
+        "evaluatedBeats": 14,
+        "halfErrors": 0,
+        "lockSeconds": 2.6669999999999998,
+        "medianAbsoluteBPMErrorAfterLock": 0.099000000000000005,
+        "medianAmbiguity": 0.65200000000000002,
+        "phaseAfterLock": {
+          "count": 9,
+          "maxAbsoluteMs": 4.7930000000000001,
+          "medianAbsoluteMs": 2.056,
+          "p95AbsoluteMs": 4.7930000000000001,
+          "signedMeanMs": -2.1749999999999998,
+          "signedMedianMs": -2.056
+        },
+        "withAlternateBPM": 11,
+        "within4Percent": 11
+      },
+      "drift": {
+        "alternateWithin4Percent": 0,
+        "confident": 38,
+        "doubleErrors": 0,
+        "evaluatedBeats": 41,
+        "halfErrors": 0,
+        "lockSeconds": 2.298,
+        "medianAbsoluteBPMErrorAfterLock": 2.7170000000000001,
+        "medianAmbiguity": 0.27300000000000002,
+        "phaseAfterLock": {
+          "count": 36,
+          "maxAbsoluteMs": 32.905999999999999,
+          "medianAbsoluteMs": 16.623999999999999,
+          "p95AbsoluteMs": 27.077999999999999,
+          "signedMeanMs": -17.919,
+          "signedMedianMs": -16.199000000000002
+        },
+        "withAlternateBPM": 38,
+        "within4Percent": 38
+      },
+      "meter": {
+        "alternateWithin4Percent": 0,
+        "confident": 40,
+        "doubleErrors": 0,
+        "evaluatedBeats": 42,
+        "halfErrors": 0,
+        "lockSeconds": 1.5129999999999999,
+        "medianAbsoluteBPMErrorAfterLock": 0.021999999999999999,
+        "medianAmbiguity": 0.28399999999999997,
+        "phaseAfterLock": {
+          "count": 38,
+          "maxAbsoluteMs": 6.9390000000000001,
+          "medianAbsoluteMs": 1.516,
+          "p95AbsoluteMs": 4.2190000000000003,
+          "signedMeanMs": 0.876,
+          "signedMedianMs": 0.60999999999999999
+        },
+        "withAlternateBPM": 38,
+        "within4Percent": 40
+      },
+      "offbeats": {
+        "alternateWithin4Percent": 0,
+        "confident": 44,
+        "doubleErrors": 0,
+        "evaluatedBeats": 47,
+        "halfErrors": 0,
+        "lockSeconds": 1.7909999999999999,
+        "medianAbsoluteBPMErrorAfterLock": 0.065000000000000002,
+        "medianAmbiguity": 0.36099999999999999,
+        "phaseAfterLock": {
+          "count": 42,
+          "maxAbsoluteMs": 7.0789999999999997,
+          "medianAbsoluteMs": 2.9790000000000001,
+          "p95AbsoluteMs": 5.7709999999999999,
+          "signedMeanMs": 0.12,
+          "signedMedianMs": 0.34000000000000002
+        },
+        "withAlternateBPM": 42,
+        "within4Percent": 44
+      },
+      "pianoPulse": {
+        "alternateWithin4Percent": 0,
+        "confident": 11,
+        "doubleErrors": 0,
+        "evaluatedBeats": 16,
+        "halfErrors": 0,
+        "lockSeconds": 3,
+        "medianAbsoluteBPMErrorAfterLock": 0.012,
+        "medianAmbiguity": 0.27900000000000003,
+        "phaseAfterLock": {
+          "count": 9,
+          "maxAbsoluteMs": 3.355,
+          "medianAbsoluteMs": 1.915,
+          "p95AbsoluteMs": 3.355,
+          "signedMeanMs": -2.0390000000000001,
+          "signedMedianMs": -1.915
+        },
+        "withAlternateBPM": 11,
+        "within4Percent": 11
+      },
+      "randomSeek120": {
+        "alternateWithin4Percent": 0,
+        "confident": 28,
+        "doubleErrors": 0,
+        "evaluatedBeats": 30,
+        "halfErrors": 0,
+        "lockSeconds": 1.5,
+        "medianAbsoluteBPMErrorAfterLock": 0.051999999999999998,
+        "medianAmbiguity": 0.28399999999999997,
+        "offset": 6.1029999999999998,
+        "phaseAfterLock": {
+          "count": 26,
+          "maxAbsoluteMs": 4.8559999999999999,
+          "medianAbsoluteMs": 2.9460000000000002,
+          "p95AbsoluteMs": 4.7889999999999997,
+          "signedMeanMs": -1.526,
+          "signedMedianMs": -1.5149999999999999
+        },
+        "withAlternateBPM": 26,
+        "within4Percent": 28
+      },
+      "steady60": {
+        "alternateWithin4Percent": 0,
+        "confident": 18,
+        "doubleErrors": 0,
+        "evaluatedBeats": 21,
+        "halfErrors": 0,
+        "lockSeconds": 4,
+        "medianAbsoluteBPMErrorAfterLock": 0.017999999999999999,
+        "medianAmbiguity": 0.70899999999999996,
+        "phaseAfterLock": {
+          "count": 16,
+          "maxAbsoluteMs": 5.3419999999999996,
+          "medianAbsoluteMs": 1.7889999999999999,
+          "p95AbsoluteMs": 5.0359999999999996,
+          "signedMeanMs": 1.339,
+          "signedMedianMs": 1.399
+        },
+        "sampleRate": 44100,
+        "withAlternateBPM": 18,
+        "within4Percent": 18
+      },
+      "steady90": {
+        "alternateWithin4Percent": 0,
+        "confident": 28,
+        "doubleErrors": 0,
+        "evaluatedBeats": 31,
+        "halfErrors": 0,
+        "lockSeconds": 2.6669999999999998,
+        "medianAbsoluteBPMErrorAfterLock": 0.063,
+        "medianAmbiguity": 0.65200000000000002,
+        "phaseAfterLock": {
+          "count": 26,
+          "maxAbsoluteMs": 6.274,
+          "medianAbsoluteMs": 2.3359999999999999,
+          "p95AbsoluteMs": 6.0140000000000002,
+          "signedMeanMs": -0.76900000000000002,
+          "signedMedianMs": -0.999
+        },
+        "sampleRate": 48000,
+        "withAlternateBPM": 28,
+        "within4Percent": 28
+      },
+      "steady120": {
+        "alternateWithin4Percent": 0,
+        "confident": 40,
+        "doubleErrors": 0,
+        "evaluatedBeats": 42,
+        "halfErrors": 0,
+        "lockSeconds": 1.5,
+        "medianAbsoluteBPMErrorAfterLock": 0.070999999999999994,
+        "medianAmbiguity": 0.28399999999999997,
+        "phaseAfterLock": {
+          "count": 38,
+          "maxAbsoluteMs": 6.391,
+          "medianAbsoluteMs": 2.7229999999999999,
+          "p95AbsoluteMs": 5.2539999999999996,
+          "signedMeanMs": 0.125,
+          "signedMedianMs": 0.49199999999999999
+        },
+        "sampleRate": 32000,
+        "withAlternateBPM": 38,
+        "within4Percent": 40
+      },
+      "steady150": {
+        "alternateWithin4Percent": 0,
+        "confident": 46,
+        "doubleErrors": 0,
+        "evaluatedBeats": 52,
+        "halfErrors": 0,
+        "lockSeconds": 3.2000000000000002,
+        "medianAbsoluteBPMErrorAfterLock": 0.055,
+        "medianAmbiguity": 0.33600000000000002,
+        "phaseAfterLock": {
+          "count": 43,
+          "maxAbsoluteMs": 8.5510000000000002,
+          "medianAbsoluteMs": 1.8720000000000001,
+          "p95AbsoluteMs": 7.726,
+          "signedMeanMs": -1.28,
+          "signedMedianMs": -0.503
+        },
+        "sampleRate": 96000,
+        "withAlternateBPM": 43,
+        "within4Percent": 46
+      },
+      "steady180": {
+        "alternateWithin4Percent": 0,
+        "confident": 61,
+        "doubleErrors": 0,
+        "evaluatedBeats": 63,
+        "halfErrors": 0,
+        "lockSeconds": 1,
+        "medianAbsoluteBPMErrorAfterLock": 0.059999999999999998,
+        "medianAmbiguity": 0.27400000000000002,
+        "phaseAfterLock": {
+          "count": 59,
+          "maxAbsoluteMs": 7.2930000000000001,
+          "medianAbsoluteMs": 2.0099999999999998,
+          "p95AbsoluteMs": 4.1059999999999999,
+          "signedMeanMs": -0.65200000000000002,
+          "signedMedianMs": -1.036
+        },
+        "sampleRate": 44100,
+        "withAlternateBPM": 59,
+        "within4Percent": 61
+      },
+      "swing": {
+        "alternateWithin4Percent": 0,
+        "confident": 30,
+        "doubleErrors": 0,
+        "evaluatedBeats": 33,
+        "halfErrors": 0,
+        "lockSeconds": 2.5,
+        "medianAbsoluteBPMErrorAfterLock": 0.032000000000000001,
+        "medianAmbiguity": 0.27000000000000002,
+        "phaseAfterLock": {
+          "count": 28,
+          "maxAbsoluteMs": 5.6210000000000004,
+          "medianAbsoluteMs": 2.25,
+          "p95AbsoluteMs": 5.3440000000000003,
+          "signedMeanMs": 0.39400000000000002,
+          "signedMedianMs": 0.22900000000000001
+        },
+        "withAlternateBPM": 30,
+        "within4Percent": 30
+      }
+    },
+    "roles": {
+      "full": {
+        "activeFraction": {
+          "bass": 1,
+          "guitar": 0.41099999999999998,
+          "keys": 0.57099999999999995,
+          "vocal": 0.87
+        },
+        "bandFallbackDominantFraction": {
+          "bass": 1,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0
+        },
+        "byVoice": {},
+        "confidentBeatFraction": 0,
+        "detectedDrums": 0,
+        "dominantFraction": {
+          "bass": 0.19800000000000001,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0.80200000000000005
+        },
+        "firstAboveThresholdMs": {
+          "bass": 140,
+          "guitar": 100,
+          "keys": 120,
+          "vocal": 520
+        },
+        "guitarLeadFraction": 0,
+        "mean": {
+          "bass": 0.69399999999999995,
+          "guitar": 0.29999999999999999,
+          "keys": 0.377,
+          "vocal": 0.83499999999999996
+        },
+        "peakVocal": 1,
+        "possibleMouthFraction": 0.71799999999999997,
+        "silentFraction": 0
+      },
+      "guitarBend": {
+        "activeFraction": {
+          "bass": 0,
+          "guitar": 1,
+          "keys": 0,
+          "vocal": 0
+        },
+        "bandFallbackDominantFraction": {
+          "bass": 0,
+          "guitar": 0.77700000000000002,
+          "keys": 0,
+          "vocal": 0
+        },
+        "byVoice": {},
+        "confidentBeatFraction": 0,
+        "detectedDrums": 0,
+        "dominantFraction": {
+          "bass": 0,
+          "guitar": 1,
+          "keys": 0,
+          "vocal": 0
+        },
+        "firstAboveThresholdMs": {
+          "bass": null,
+          "guitar": 80,
+          "keys": null,
+          "vocal": null
+        },
+        "guitarLeadFraction": 1,
+        "mean": {
+          "bass": 0,
+          "guitar": 0.999,
+          "keys": 0,
+          "vocal": 0
+        },
+        "peakVocal": 0,
+        "possibleMouthFraction": 0,
+        "silentFraction": 0
+      },
+      "melody_bass": {
+        "activeFraction": {
+          "bass": 0.90400000000000003,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0
+        },
+        "bandFallbackDominantFraction": {
+          "bass": 0.97199999999999998,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0
+        },
+        "byVoice": {
+          "kick": 4
+        },
+        "confidentBeatFraction": 0,
+        "detectedDrums": 4,
+        "dominantFraction": {
+          "bass": 0.90400000000000003,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0
+        },
+        "firstAboveThresholdMs": {
+          "bass": 220.499,
+          "guitar": null,
+          "keys": null,
+          "vocal": null
+        },
+        "guitarLeadFraction": 0,
+        "mean": {
+          "bass": 0.84799999999999998,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0
+        },
+        "peakVocal": 0,
+        "possibleMouthFraction": 0,
+        "silentFraction": 0.021999999999999999
+      },
+      "melody_guitar": {
+        "activeFraction": {
+          "bass": 0,
+          "guitar": 0.97499999999999998,
+          "keys": 0,
+          "vocal": 0
+        },
+        "bandFallbackDominantFraction": {
+          "bass": 0.36599999999999999,
+          "guitar": 0.60299999999999998,
+          "keys": 0,
+          "vocal": 0
+        },
+        "byVoice": {},
+        "confidentBeatFraction": 0.39800000000000002,
+        "detectedDrums": 0,
+        "dominantFraction": {
+          "bass": 0,
+          "guitar": 0.97499999999999998,
+          "keys": 0,
+          "vocal": 0
+        },
+        "firstAboveThresholdMs": {
+          "bass": null,
+          "guitar": 200.45400000000001,
+          "keys": null,
+          "vocal": null
+        },
+        "guitarLeadFraction": 0.97199999999999998,
+        "mean": {
+          "bass": 0,
+          "guitar": 0.90100000000000002,
+          "keys": 0.031,
+          "vocal": 0
+        },
+        "peakVocal": 0,
+        "possibleMouthFraction": 0,
+        "silentFraction": 0.021999999999999999
+      },
+      "melody_keys": {
+        "activeFraction": {
+          "bass": 0,
+          "guitar": 0,
+          "keys": 0.97399999999999998,
+          "vocal": 0
+        },
+        "bandFallbackDominantFraction": {
+          "bass": 0.72699999999999998,
+          "guitar": 0.24199999999999999,
+          "keys": 0,
+          "vocal": 0
+        },
+        "byVoice": {},
+        "confidentBeatFraction": 0.39800000000000002,
+        "detectedDrums": 0,
+        "dominantFraction": {
+          "bass": 0,
+          "guitar": 0,
+          "keys": 0.97399999999999998,
+          "vocal": 0
+        },
+        "firstAboveThresholdMs": {
+          "bass": null,
+          "guitar": null,
+          "keys": 200.45400000000001,
+          "vocal": null
+        },
+        "guitarLeadFraction": 0,
+        "mean": {
+          "bass": 0,
+          "guitar": 0.002,
+          "keys": 0.93500000000000005,
+          "vocal": 0
+        },
+        "peakVocal": 0,
+        "possibleMouthFraction": 0,
+        "silentFraction": 0.023
+      },
+      "melody_vocal": {
+        "activeFraction": {
+          "bass": 0.070999999999999994,
+          "guitar": 0.32900000000000001,
+          "keys": 0,
+          "vocal": 0.60399999999999998
+        },
+        "bandFallbackDominantFraction": {
+          "bass": 0.97499999999999998,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0
+        },
+        "byVoice": {},
+        "confidentBeatFraction": 0,
+        "detectedDrums": 0,
+        "dominantFraction": {
+          "bass": 0.070999999999999994,
+          "guitar": 0.28000000000000003,
+          "keys": 0,
+          "vocal": 0.57799999999999996
+        },
+        "firstAboveThresholdMs": {
+          "bass": 3387.6640000000002,
+          "guitar": 200.45400000000001,
+          "keys": null,
+          "vocal": 521.17899999999997
+        },
+        "guitarLeadFraction": 0.25800000000000001,
+        "mean": {
+          "bass": 0.057000000000000002,
+          "guitar": 0.27000000000000002,
+          "keys": 0.001,
+          "vocal": 0.56799999999999995
+        },
+        "peakVocal": 1,
+        "possibleMouthFraction": 0.53300000000000003,
+        "silentFraction": 0.023
+      },
+      "muted_bass": {
+        "activeFraction": {
+          "bass": 0,
+          "guitar": 0.51800000000000002,
+          "keys": 0.35799999999999998,
+          "vocal": 0.93100000000000005
+        },
+        "bandFallbackDominantFraction": {
+          "bass": 1,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0
+        },
+        "byVoice": {},
+        "confidentBeatFraction": 0,
+        "detectedDrums": 0,
+        "dominantFraction": {
+          "bass": 0,
+          "guitar": 0.084000000000000005,
+          "keys": 0,
+          "vocal": 0.91600000000000004
+        },
+        "firstAboveThresholdMs": {
+          "bass": null,
+          "guitar": 100,
+          "keys": 120,
+          "vocal": 360
+        },
+        "guitarLeadFraction": 0.069000000000000006,
+        "mean": {
+          "bass": 0,
+          "guitar": 0.39300000000000002,
+          "keys": 0.28499999999999998,
+          "vocal": 0.92400000000000004
+        },
+        "peakVocal": 1,
+        "possibleMouthFraction": 0.56599999999999995,
+        "silentFraction": 0
+      },
+      "muted_guitar": {
+        "activeFraction": {
+          "bass": 1,
+          "guitar": 0.069000000000000006,
+          "keys": 0.45700000000000002,
+          "vocal": 0.93100000000000005
+        },
+        "bandFallbackDominantFraction": {
+          "bass": 1,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0
+        },
+        "byVoice": {},
+        "confidentBeatFraction": 0,
+        "detectedDrums": 0,
+        "dominantFraction": {
+          "bass": 0.090999999999999998,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0.90900000000000003
+        },
+        "firstAboveThresholdMs": {
+          "bass": 140,
+          "guitar": 180,
+          "keys": 100,
+          "vocal": 360
+        },
+        "guitarLeadFraction": 0,
+        "mean": {
+          "bass": 0.72399999999999998,
+          "guitar": 0.19500000000000001,
+          "keys": 0.35599999999999998,
+          "vocal": 0.92400000000000004
+        },
+        "peakVocal": 1,
+        "possibleMouthFraction": 0.92400000000000004,
+        "silentFraction": 0
+      },
+      "muted_keys": {
+        "activeFraction": {
+          "bass": 1,
+          "guitar": 0.39600000000000002,
+          "keys": 0,
+          "vocal": 0.93100000000000005
+        },
+        "bandFallbackDominantFraction": {
+          "bass": 1,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0
+        },
+        "byVoice": {},
+        "confidentBeatFraction": 0,
+        "detectedDrums": 0,
+        "dominantFraction": {
+          "bass": 0.090999999999999998,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0.90900000000000003
+        },
+        "firstAboveThresholdMs": {
+          "bass": 100,
+          "guitar": 100,
+          "keys": null,
+          "vocal": 360
+        },
+        "guitarLeadFraction": 0.075999999999999998,
+        "mean": {
+          "bass": 0.72399999999999998,
+          "guitar": 0.32200000000000001,
+          "keys": 0.091999999999999998,
+          "vocal": 0.92200000000000004
+        },
+        "peakVocal": 1,
+        "possibleMouthFraction": 0.66500000000000004,
+        "silentFraction": 0
+      },
+      "muted_vocal": {
+        "activeFraction": {
+          "bass": 1,
+          "guitar": 1,
+          "keys": 1,
+          "vocal": 0
+        },
+        "bandFallbackDominantFraction": {
+          "bass": 0.99199999999999999,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0
+        },
+        "byVoice": {},
+        "confidentBeatFraction": 0,
+        "detectedDrums": 0,
+        "dominantFraction": {
+          "bass": 1,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0
+        },
+        "firstAboveThresholdMs": {
+          "bass": 140,
+          "guitar": 100,
+          "keys": 100,
+          "vocal": null
+        },
+        "guitarLeadFraction": 0,
+        "mean": {
+          "bass": 0.79600000000000004,
+          "guitar": 0.64700000000000002,
+          "keys": 0.65500000000000003,
+          "vocal": 0
+        },
+        "peakVocal": 0,
+        "possibleMouthFraction": 0,
+        "silentFraction": 0
+      },
+      "solo_bass": {
+        "activeFraction": {
+          "bass": 1,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0
+        },
+        "bandFallbackDominantFraction": {
+          "bass": 0.99399999999999999,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0
+        },
+        "byVoice": {},
+        "confidentBeatFraction": 0,
+        "detectedDrums": 0,
+        "dominantFraction": {
+          "bass": 1,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0
+        },
+        "firstAboveThresholdMs": {
+          "bass": 100,
+          "guitar": null,
+          "keys": null,
+          "vocal": null
+        },
+        "guitarLeadFraction": 0,
+        "mean": {
+          "bass": 0.999,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0
+        },
+        "peakVocal": 0,
+        "pitchWithin50Cents": 1,
+        "possibleMouthFraction": 0,
+        "silentFraction": 0
+      },
+      "solo_guitar": {
+        "activeFraction": {
+          "bass": 0,
+          "guitar": 1,
+          "keys": 0,
+          "vocal": 0
+        },
+        "bandFallbackDominantFraction": {
+          "bass": 0,
+          "guitar": 0.77900000000000003,
+          "keys": 0,
+          "vocal": 0
+        },
+        "byVoice": {},
+        "confidentBeatFraction": 0,
+        "detectedDrums": 0,
+        "dominantFraction": {
+          "bass": 0,
+          "guitar": 1,
+          "keys": 0,
+          "vocal": 0
+        },
+        "firstAboveThresholdMs": {
+          "bass": null,
+          "guitar": 80,
+          "keys": null,
+          "vocal": null
+        },
+        "guitarLeadFraction": 1,
+        "mean": {
+          "bass": 0,
+          "guitar": 0.999,
+          "keys": 0,
+          "vocal": 0
+        },
+        "peakVocal": 0,
+        "pitchWithin50Cents": 1,
+        "possibleMouthFraction": 0,
+        "silentFraction": 0
+      },
+      "solo_keys": {
+        "activeFraction": {
+          "bass": 0,
+          "guitar": 0,
+          "keys": 1,
+          "vocal": 0
+        },
+        "bandFallbackDominantFraction": {
+          "bass": 0.996,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0
+        },
+        "byVoice": {},
+        "confidentBeatFraction": 0,
+        "detectedDrums": 0,
+        "dominantFraction": {
+          "bass": 0,
+          "guitar": 0,
+          "keys": 1,
+          "vocal": 0
+        },
+        "firstAboveThresholdMs": {
+          "bass": null,
+          "guitar": null,
+          "keys": 80,
+          "vocal": null
+        },
+        "guitarLeadFraction": 0,
+        "mean": {
+          "bass": 0,
+          "guitar": 0,
+          "keys": 0.999,
+          "vocal": 0
+        },
+        "peakVocal": 0,
+        "pitchWithin50Cents": 1,
+        "possibleMouthFraction": 0,
+        "silentFraction": 0
+      },
+      "solo_vocal": {
+        "activeFraction": {
+          "bass": 0,
+          "guitar": 0.084000000000000005,
+          "keys": 0,
+          "vocal": 0.93100000000000005
+        },
+        "bandFallbackDominantFraction": {
+          "bass": 1,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0
+        },
+        "byVoice": {},
+        "confidentBeatFraction": 0,
+        "detectedDrums": 0,
+        "dominantFraction": {
+          "bass": 0,
+          "guitar": 0.069000000000000006,
+          "keys": 0,
+          "vocal": 0.93100000000000005
+        },
+        "firstAboveThresholdMs": {
+          "bass": null,
+          "guitar": 80,
+          "keys": null,
+          "vocal": 360
+        },
+        "guitarLeadFraction": 0.069000000000000006,
+        "mean": {
+          "bass": 0,
+          "guitar": 0.073999999999999996,
+          "keys": 0,
+          "vocal": 0.92800000000000005
+        },
+        "peakVocal": 1,
+        "pitchWithin50Cents": 1,
+        "possibleMouthFraction": 0.92400000000000004,
+        "silentFraction": 0
+      },
+      "swap0_bass": {
+        "activeFraction": {
+          "bass": 1,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0
+        },
+        "bandFallbackDominantFraction": {
+          "bass": 0.996,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0
+        },
+        "byVoice": {},
+        "confidentBeatFraction": 0,
+        "detectedDrums": 0,
+        "dominantFraction": {
+          "bass": 1,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0
+        },
+        "firstAboveThresholdMs": {
+          "bass": 100,
+          "guitar": null,
+          "keys": null,
+          "vocal": null
+        },
+        "guitarLeadFraction": 0,
+        "mean": {
+          "bass": 0.999,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0
+        },
+        "peakVocal": 0,
+        "possibleMouthFraction": 0,
+        "silentFraction": 0
+      },
+      "swap1_keys": {
+        "activeFraction": {
+          "bass": 0,
+          "guitar": 0,
+          "keys": 1,
+          "vocal": 0
+        },
+        "bandFallbackDominantFraction": {
+          "bass": 0.998,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0
+        },
+        "byVoice": {},
+        "confidentBeatFraction": 0,
+        "detectedDrums": 0,
+        "dominantFraction": {
+          "bass": 0,
+          "guitar": 0,
+          "keys": 1,
+          "vocal": 0
+        },
+        "firstAboveThresholdMs": {
+          "bass": 0,
+          "guitar": null,
+          "keys": 80,
+          "vocal": null
+        },
+        "guitarLeadFraction": 0,
+        "mean": {
+          "bass": 0.0040000000000000001,
+          "guitar": 0,
+          "keys": 0.999,
+          "vocal": 0
+        },
+        "peakVocal": 0,
+        "possibleMouthFraction": 0,
+        "silentFraction": 0
+      },
+      "swap2_guitar": {
+        "activeFraction": {
+          "bass": 0,
+          "guitar": 1,
+          "keys": 0,
+          "vocal": 0
+        },
+        "bandFallbackDominantFraction": {
+          "bass": 0,
+          "guitar": 0.78100000000000003,
+          "keys": 0,
+          "vocal": 0
+        },
+        "byVoice": {},
+        "confidentBeatFraction": 0,
+        "detectedDrums": 0,
+        "dominantFraction": {
+          "bass": 0,
+          "guitar": 1,
+          "keys": 0,
+          "vocal": 0
+        },
+        "firstAboveThresholdMs": {
+          "bass": null,
+          "guitar": 80,
+          "keys": 0,
+          "vocal": null
+        },
+        "guitarLeadFraction": 1,
+        "mean": {
+          "bass": 0,
+          "guitar": 0.999,
+          "keys": 0.0050000000000000001,
+          "vocal": 0
+        },
+        "peakVocal": 0,
+        "possibleMouthFraction": 0,
+        "silentFraction": 0
+      },
+      "swap3_vocal": {
+        "activeFraction": {
+          "bass": 0,
+          "guitar": 0.091999999999999998,
+          "keys": 0,
+          "vocal": 0.93100000000000005
+        },
+        "bandFallbackDominantFraction": {
+          "bass": 1,
+          "guitar": 0,
+          "keys": 0,
+          "vocal": 0
+        },
+        "byVoice": {},
+        "confidentBeatFraction": 0,
+        "detectedDrums": 0,
+        "dominantFraction": {
+          "bass": 0,
+          "guitar": 0.075999999999999998,
+          "keys": 0,
+          "vocal": 0.92400000000000004
+        },
+        "firstAboveThresholdMs": {
+          "bass": null,
+          "guitar": 0,
+          "keys": null,
+          "vocal": 360
+        },
+        "guitarLeadFraction": 0.069000000000000006,
+        "mean": {
+          "bass": 0,
+          "guitar": 0.075999999999999998,
+          "keys": 0,
+          "vocal": 0.92500000000000004
+        },
+        "peakVocal": 1,
+        "possibleMouthFraction": 0.91600000000000004,
+        "silentFraction": 0
+      },
+      "swap4_guitar": {
+        "activeFraction": {
+          "bass": 0,
+          "guitar": 1,
+          "keys": 0,
+          "vocal": 0
+        },
+        "bandFallbackDominantFraction": {
+          "bass": 0,
+          "guitar": 0.78100000000000003,
+          "keys": 0,
+          "vocal": 0
+        },
+        "byVoice": {},
+        "confidentBeatFraction": 0,
+        "detectedDrums": 0,
+        "dominantFraction": {
+          "bass": 0,
+          "guitar": 1,
+          "keys": 0,
+          "vocal": 0
+        },
+        "firstAboveThresholdMs": {
+          "bass": null,
+          "guitar": 80,
+          "keys": null,
+          "vocal": 0
+        },
+        "guitarLeadFraction": 1,
+        "mean": {
+          "bass": 0,
+          "guitar": 0.999,
+          "keys": 0,
+          "vocal": 0.0070000000000000001
+        },
+        "peakVocal": 0.184,
+        "possibleMouthFraction": 0,
+        "silentFraction": 0
+      }
+    },
+    "seed": 11473880
+  }
+}

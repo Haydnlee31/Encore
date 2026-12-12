@@ -1,0 +1,13 @@
+Smoke (1136.0, 682.0) · Tuning up… at 0.0 · 0 frames · 0 missed · 0 unavailable
+Draw interval ms no samples
+Schedule ms no samples
+CPU encode ms no samples
+GPU ms no samples
+Presented 0 · zero or stale timestamp 0
+Present interval ms no samples
+Frame start to present ms no samples
+Absolute local display prediction error ms no samples
+Window visible to compositor: false · scale 1.0
+64.62 s elapsed · 0.30% of one CPU · peak 83.4 MiB · final 68.6 MiB
+Last decode + direction per observed advance ms no samples
+Inspection · 0 playlist loads · 0 reprises · 0 checks · 0 failures

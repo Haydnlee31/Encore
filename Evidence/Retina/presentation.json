@@ -1,0 +1,610 @@
+{
+  "advance" : {
+    "callbacks" : 3631,
+    "contacts" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 13,
+          "matches" : 9,
+          "observed" : 10,
+          "precision" : 0.90000000000000002,
+          "recall" : 0.69199999999999995
+        },
+        "hat" : {
+          "expected" : 162,
+          "matches" : 114,
+          "observed" : 116,
+          "precision" : 0.98299999999999998,
+          "recall" : 0.70399999999999996
+        },
+        "kick" : {
+          "expected" : 101,
+          "matches" : 90,
+          "observed" : 93,
+          "precision" : 0.96799999999999997,
+          "recall" : 0.89100000000000001
+        },
+        "openHat" : {
+          "expected" : 33,
+          "matches" : 32,
+          "observed" : 37,
+          "precision" : 0.86499999999999999,
+          "recall" : 0.96999999999999997
+        },
+        "snare" : {
+          "expected" : 92,
+          "matches" : 78,
+          "observed" : 81,
+          "precision" : 0.96299999999999997,
+          "recall" : 0.84799999999999998
+        },
+        "tomHigh" : {
+          "expected" : 4,
+          "matches" : 4,
+          "observed" : 6,
+          "precision" : 0.66700000000000004,
+          "recall" : 1
+        },
+        "tomLow" : {
+          "expected" : 12,
+          "matches" : 6,
+          "observed" : 10,
+          "precision" : 0.59999999999999998,
+          "recall" : 0.5
+        }
+      },
+      "count" : 333,
+      "estimatedAtDisplay" : {
+        "byVoice" : {
+          "crash" : {
+            "expected" : 13,
+            "matches" : 9,
+            "observed" : 10,
+            "precision" : 0.90000000000000002,
+            "recall" : 0.69199999999999995
+          },
+          "hat" : {
+            "expected" : 162,
+            "matches" : 114,
+            "observed" : 116,
+            "precision" : 0.98299999999999998,
+            "recall" : 0.70399999999999996
+          },
+          "kick" : {
+            "expected" : 101,
+            "matches" : 90,
+            "observed" : 93,
+            "precision" : 0.96799999999999997,
+            "recall" : 0.89100000000000001
+          },
+          "openHat" : {
+            "expected" : 33,
+            "matches" : 32,
+            "observed" : 37,
+            "precision" : 0.86499999999999999,
+            "recall" : 0.96999999999999997
+          },
+          "snare" : {
+            "expected" : 92,
+            "matches" : 78,
+            "observed" : 81,
+            "precision" : 0.96299999999999997,
+            "recall" : 0.84799999999999998
+          },
+          "tomHigh" : {
+            "expected" : 4,
+            "matches" : 4,
+            "observed" : 6,
+            "precision" : 0.66700000000000004,
+            "recall" : 1
+          },
+          "tomLow" : {
+            "expected" : 12,
+            "matches" : 6,
+            "observed" : 10,
+            "precision" : 0.59999999999999998,
+            "recall" : 0.5
+          }
+        },
+        "count" : 333,
+        "expected" : 417,
+        "extra" : 20,
+        "forecast" : {
+          "count" : 0,
+          "maxAbsoluteMs" : null,
+          "medianAbsoluteMs" : null,
+          "p95AbsoluteMs" : null,
+          "signedMeanMs" : null,
+          "signedMedianMs" : null
+        },
+        "lockedDownstrokes" : {
+          "count" : 157,
+          "maxAbsoluteMs" : 97.796000000000006,
+          "medianAbsoluteMs" : 74.453000000000003,
+          "p95AbsoluteMs" : 86.492999999999995,
+          "signedMeanMs" : -74.432000000000002,
+          "signedMedianMs" : -74.453000000000003
+        },
+        "maxAbsoluteMs" : 97.796000000000006,
+        "medianAbsoluteMs" : 73.221999999999994,
+        "missed" : 84,
+        "notForecast" : {
+          "count" : 333,
+          "maxAbsoluteMs" : 97.796000000000006,
+          "medianAbsoluteMs" : 73.221999999999994,
+          "p95AbsoluteMs" : 85.790999999999997,
+          "signedMeanMs" : -73.203999999999994,
+          "signedMedianMs" : -73.221999999999994
+        },
+        "p95AbsoluteMs" : 85.790999999999997,
+        "signedMeanMs" : -73.203999999999994,
+        "signedMedianMs" : -73.221999999999994,
+        "unmatchedForecasts" : 0
+      },
+      "expected" : 417,
+      "extra" : 20,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 7,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 157,
+        "maxAbsoluteMs" : 19.105,
+        "medianAbsoluteMs" : 4.9619999999999997,
+        "p95AbsoluteMs" : 12.363,
+        "signedMeanMs" : 2.3370000000000002,
+        "signedMedianMs" : 2.1739999999999999
+      },
+      "maxAbsoluteMs" : 19.105,
+      "maxReachMM" : 688.00400000000002,
+      "medianAbsoluteMs" : 5.266,
+      "medianGapMM" : 0,
+      "missed" : 84,
+      "notForecast" : {
+        "count" : 333,
+        "maxAbsoluteMs" : 19.105,
+        "medianAbsoluteMs" : 5.266,
+        "p95AbsoluteMs" : 13.6,
+        "signedMeanMs" : 3.371,
+        "signedMedianMs" : 3.7189999999999999
+      },
+      "p95AbsoluteMs" : 13.6,
+      "p95GapMM" : 0,
+      "planned" : 360,
+      "signedMeanMs" : 3.371,
+      "signedMedianMs" : 3.7189999999999999,
+      "skipped" : 8,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "firstSongSecond" : 0,
+    "lastSongSecond" : 60.981999999999999,
+    "observedPoseLeadMS" : {
+      "count" : 3630,
+      "maxAbsoluteMs" : 92.608000000000004,
+      "medianAbsoluteMs" : 79.471000000000004,
+      "p95AbsoluteMs" : 80.233999999999995,
+      "signedMeanMs" : 76.707999999999998,
+      "signedMedianMs" : 79.471000000000004
+    },
+    "offsetMS" : 80,
+    "outputLatencyMS" : 1.542,
+    "presented" : 3630,
+    "targetFPS" : 60
+  },
+  "companion" : {
+    "callbacks" : 1825,
+    "contacts" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 13,
+          "matches" : 9,
+          "observed" : 10,
+          "precision" : 0.90000000000000002,
+          "recall" : 0.69199999999999995
+        },
+        "hat" : {
+          "expected" : 162,
+          "matches" : 118,
+          "observed" : 120,
+          "precision" : 0.98299999999999998,
+          "recall" : 0.72799999999999998
+        },
+        "kick" : {
+          "expected" : 101,
+          "matches" : 91,
+          "observed" : 94,
+          "precision" : 0.96799999999999997,
+          "recall" : 0.90100000000000002
+        },
+        "openHat" : {
+          "expected" : 33,
+          "matches" : 32,
+          "observed" : 37,
+          "precision" : 0.86499999999999999,
+          "recall" : 0.96999999999999997
+        },
+        "snare" : {
+          "expected" : 92,
+          "matches" : 78,
+          "observed" : 81,
+          "precision" : 0.96299999999999997,
+          "recall" : 0.84799999999999998
+        },
+        "tomHigh" : {
+          "expected" : 4,
+          "matches" : 4,
+          "observed" : 7,
+          "precision" : 0.57099999999999995,
+          "recall" : 1
+        },
+        "tomLow" : {
+          "expected" : 12,
+          "matches" : 6,
+          "observed" : 10,
+          "precision" : 0.59999999999999998,
+          "recall" : 0.5
+        }
+      },
+      "count" : 338,
+      "estimatedAtDisplay" : {
+        "byVoice" : {
+          "crash" : {
+            "expected" : 13,
+            "matches" : 9,
+            "observed" : 10,
+            "precision" : 0.90000000000000002,
+            "recall" : 0.69199999999999995
+          },
+          "hat" : {
+            "expected" : 162,
+            "matches" : 118,
+            "observed" : 120,
+            "precision" : 0.98299999999999998,
+            "recall" : 0.72799999999999998
+          },
+          "kick" : {
+            "expected" : 101,
+            "matches" : 91,
+            "observed" : 94,
+            "precision" : 0.96799999999999997,
+            "recall" : 0.90100000000000002
+          },
+          "openHat" : {
+            "expected" : 33,
+            "matches" : 32,
+            "observed" : 37,
+            "precision" : 0.86499999999999999,
+            "recall" : 0.96999999999999997
+          },
+          "snare" : {
+            "expected" : 92,
+            "matches" : 78,
+            "observed" : 81,
+            "precision" : 0.96299999999999997,
+            "recall" : 0.84799999999999998
+          },
+          "tomHigh" : {
+            "expected" : 4,
+            "matches" : 4,
+            "observed" : 7,
+            "precision" : 0.57099999999999995,
+            "recall" : 1
+          },
+          "tomLow" : {
+            "expected" : 12,
+            "matches" : 6,
+            "observed" : 10,
+            "precision" : 0.59999999999999998,
+            "recall" : 0.5
+          }
+        },
+        "count" : 338,
+        "expected" : 417,
+        "extra" : 21,
+        "forecast" : {
+          "count" : 0,
+          "maxAbsoluteMs" : null,
+          "medianAbsoluteMs" : null,
+          "p95AbsoluteMs" : null,
+          "signedMeanMs" : null,
+          "signedMedianMs" : null
+        },
+        "lockedDownstrokes" : {
+          "count" : 159,
+          "maxAbsoluteMs" : 33.143999999999998,
+          "medianAbsoluteMs" : 8.8569999999999993,
+          "p95AbsoluteMs" : 25.449000000000002,
+          "signedMeanMs" : 2.5739999999999998,
+          "signedMedianMs" : 3.093
+        },
+        "maxAbsoluteMs" : 37.222999999999999,
+        "medianAbsoluteMs" : 9.8559999999999999,
+        "missed" : 79,
+        "notForecast" : {
+          "count" : 338,
+          "maxAbsoluteMs" : 37.222999999999999,
+          "medianAbsoluteMs" : 9.8559999999999999,
+          "p95AbsoluteMs" : 25.449000000000002,
+          "signedMeanMs" : 3.6000000000000001,
+          "signedMedianMs" : 4.4790000000000001
+        },
+        "p95AbsoluteMs" : 25.449000000000002,
+        "signedMeanMs" : 3.6000000000000001,
+        "signedMedianMs" : 4.4790000000000001,
+        "unmatchedForecasts" : 0
+      },
+      "expected" : 417,
+      "extra" : 21,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 30,
+      "geometryMiss" : 1,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 159,
+        "maxAbsoluteMs" : 20.998999999999999,
+        "medianAbsoluteMs" : 7.0220000000000002,
+        "p95AbsoluteMs" : 15.534000000000001,
+        "signedMeanMs" : 1.966,
+        "signedMedianMs" : 2.5720000000000001
+      },
+      "maxAbsoluteMs" : 30.050000000000001,
+      "maxReachMM" : 686.22699999999998,
+      "medianAbsoluteMs" : 8.0879999999999992,
+      "medianGapMM" : 0,
+      "missed" : 79,
+      "notForecast" : {
+        "count" : 338,
+        "maxAbsoluteMs" : 30.050000000000001,
+        "medianAbsoluteMs" : 8.0879999999999992,
+        "p95AbsoluteMs" : 19.314,
+        "signedMeanMs" : 3.0459999999999998,
+        "signedMedianMs" : 3.4740000000000002
+      },
+      "p95AbsoluteMs" : 19.314,
+      "p95GapMM" : 0,
+      "planned" : 360,
+      "signedMeanMs" : 3.0459999999999998,
+      "signedMedianMs" : 3.4740000000000002,
+      "skipped" : 8,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "firstSongSecond" : 0,
+    "lastSongSecond" : 60.972999999999999,
+    "observedPoseLeadMS" : {
+      "count" : 1825,
+      "maxAbsoluteMs" : 59.082000000000001,
+      "medianAbsoluteMs" : 3.5059999999999998,
+      "p95AbsoluteMs" : 18.846,
+      "signedMeanMs" : -0.441,
+      "signedMedianMs" : -0.032000000000000001
+    },
+    "offsetMS" : 0,
+    "outputLatencyMS" : 1.542,
+    "presented" : 1825,
+    "targetFPS" : 30
+  },
+  "concert" : {
+    "callbacks" : 3608,
+    "contacts" : {
+      "byVoice" : {
+        "crash" : {
+          "expected" : 13,
+          "matches" : 9,
+          "observed" : 10,
+          "precision" : 0.90000000000000002,
+          "recall" : 0.69199999999999995
+        },
+        "hat" : {
+          "expected" : 162,
+          "matches" : 116,
+          "observed" : 118,
+          "precision" : 0.98299999999999998,
+          "recall" : 0.71599999999999997
+        },
+        "kick" : {
+          "expected" : 101,
+          "matches" : 91,
+          "observed" : 94,
+          "precision" : 0.96799999999999997,
+          "recall" : 0.90100000000000002
+        },
+        "openHat" : {
+          "expected" : 33,
+          "matches" : 32,
+          "observed" : 37,
+          "precision" : 0.86499999999999999,
+          "recall" : 0.96999999999999997
+        },
+        "snare" : {
+          "expected" : 92,
+          "matches" : 77,
+          "observed" : 79,
+          "precision" : 0.97499999999999998,
+          "recall" : 0.83699999999999997
+        },
+        "tomHigh" : {
+          "expected" : 4,
+          "matches" : 3,
+          "observed" : 6,
+          "precision" : 0.5,
+          "recall" : 0.75
+        },
+        "tomLow" : {
+          "expected" : 12,
+          "matches" : 6,
+          "observed" : 10,
+          "precision" : 0.59999999999999998,
+          "recall" : 0.5
+        }
+      },
+      "count" : 334,
+      "estimatedAtDisplay" : {
+        "byVoice" : {
+          "crash" : {
+            "expected" : 13,
+            "matches" : 9,
+            "observed" : 10,
+            "precision" : 0.90000000000000002,
+            "recall" : 0.69199999999999995
+          },
+          "hat" : {
+            "expected" : 162,
+            "matches" : 116,
+            "observed" : 118,
+            "precision" : 0.98299999999999998,
+            "recall" : 0.71599999999999997
+          },
+          "kick" : {
+            "expected" : 101,
+            "matches" : 91,
+            "observed" : 94,
+            "precision" : 0.96799999999999997,
+            "recall" : 0.90100000000000002
+          },
+          "openHat" : {
+            "expected" : 33,
+            "matches" : 32,
+            "observed" : 37,
+            "precision" : 0.86499999999999999,
+            "recall" : 0.96999999999999997
+          },
+          "snare" : {
+            "expected" : 92,
+            "matches" : 77,
+            "observed" : 79,
+            "precision" : 0.97499999999999998,
+            "recall" : 0.83699999999999997
+          },
+          "tomHigh" : {
+            "expected" : 4,
+            "matches" : 3,
+            "observed" : 6,
+            "precision" : 0.5,
+            "recall" : 0.75
+          },
+          "tomLow" : {
+            "expected" : 12,
+            "matches" : 6,
+            "observed" : 10,
+            "precision" : 0.59999999999999998,
+            "recall" : 0.5
+          }
+        },
+        "count" : 334,
+        "expected" : 417,
+        "extra" : 20,
+        "forecast" : {
+          "count" : 0,
+          "maxAbsoluteMs" : null,
+          "medianAbsoluteMs" : null,
+          "p95AbsoluteMs" : null,
+          "signedMeanMs" : null,
+          "signedMedianMs" : null
+        },
+        "lockedDownstrokes" : {
+          "count" : 156,
+          "maxAbsoluteMs" : 41.582999999999998,
+          "medianAbsoluteMs" : 5.6710000000000003,
+          "p95AbsoluteMs" : 16.756,
+          "signedMeanMs" : 4.681,
+          "signedMedianMs" : 4.2110000000000003
+        },
+        "maxAbsoluteMs" : 43.185000000000002,
+        "medianAbsoluteMs" : 6.0300000000000002,
+        "missed" : 83,
+        "notForecast" : {
+          "count" : 334,
+          "maxAbsoluteMs" : 43.185000000000002,
+          "medianAbsoluteMs" : 6.0300000000000002,
+          "p95AbsoluteMs" : 18.181999999999999,
+          "signedMeanMs" : 5.46,
+          "signedMedianMs" : 5.133
+        },
+        "p95AbsoluteMs" : 18.181999999999999,
+        "signedMeanMs" : 5.46,
+        "signedMedianMs" : 5.133,
+        "unmatchedForecasts" : 0
+      },
+      "expected" : 417,
+      "extra" : 20,
+      "forecast" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      },
+      "fps" : 60,
+      "geometryMiss" : 6,
+      "gripOverlapFrames" : 0,
+      "impossibleRecovery" : 0,
+      "lockedDownstrokes" : {
+        "count" : 156,
+        "maxAbsoluteMs" : 21.321999999999999,
+        "medianAbsoluteMs" : 4.6369999999999996,
+        "p95AbsoluteMs" : 12.598000000000001,
+        "signedMeanMs" : 2.6339999999999999,
+        "signedMedianMs" : 2.927
+      },
+      "maxAbsoluteMs" : 21.321999999999999,
+      "maxReachMM" : 684.13300000000004,
+      "medianAbsoluteMs" : 4.8209999999999997,
+      "medianGapMM" : 0,
+      "missed" : 83,
+      "notForecast" : {
+        "count" : 334,
+        "maxAbsoluteMs" : 21.321999999999999,
+        "medianAbsoluteMs" : 4.8209999999999997,
+        "p95AbsoluteMs" : 12.452999999999999,
+        "signedMeanMs" : 2.9119999999999999,
+        "signedMedianMs" : 3.0640000000000001
+      },
+      "p95AbsoluteMs" : 12.452999999999999,
+      "p95GapMM" : 0,
+      "planned" : 360,
+      "signedMeanMs" : 2.9119999999999999,
+      "signedMedianMs" : 3.0640000000000001,
+      "skipped" : 8,
+      "stickLengthErrorMM" : 0,
+      "unconfirmedForecasts" : 0,
+      "unmatchedForecasts" : 0
+    },
+    "firstSongSecond" : 0,
+    "lastSongSecond" : 60.990000000000002,
+    "observedPoseLeadMS" : {
+      "count" : 3607,
+      "maxAbsoluteMs" : 52.262999999999998,
+      "medianAbsoluteMs" : 0.249,
+      "p95AbsoluteMs" : 8.0329999999999995,
+      "signedMeanMs" : -2.1099999999999999,
+      "signedMedianMs" : -0.014999999999999999
+    },
+    "offsetMS" : 0,
+    "outputLatencyMS" : 1.542,
+    "presented" : 3607,
+    "targetFPS" : 60
+  },
+  "method" : "Reconstruct contact geometry at visual times of presented local frames. Extrapolate the output-latency-adjusted playhead from draw start to CAMetalDrawable.presentedTime. No microphone, screen capture, or external clock.",
+  "missingData" : "Reject absent or stale callbacks. Partial coverage counts against recall."
+}

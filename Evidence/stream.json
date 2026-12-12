@@ -1,0 +1,75 @@
+{
+  "analysisLagBehindVirtualNowMs" : {
+    "count" : 3659,
+    "maxAbsoluteMs" : 34.829999999999998,
+    "medianAbsoluteMs" : 12.676,
+    "p95AbsoluteMs" : 25.102,
+    "signedMeanMs" : 13.561999999999999,
+    "signedMedianMs" : 12.676
+  },
+  "clockResets" : 2,
+  "endsIdle" : true,
+  "forcedDrops" : 4,
+  "frameRate" : 60,
+  "hostStampNoiseMs" : 0.25,
+  "hostToTimelineErrorMs" : {
+    "count" : 3659,
+    "maxAbsoluteMs" : 0.11899999999999999,
+    "medianAbsoluteMs" : 0.0070000000000000001,
+    "p95AbsoluteMs" : 0.019,
+    "signedMeanMs" : -0.002,
+    "signedMedianMs" : -0.002
+  },
+  "independentLocalReplayChecks" : 14,
+  "maxRetainedSeconds" : 5.9889999999999999,
+  "maxSyntheticQueue" : 2,
+  "offsetDeltaMs" : 240,
+  "packetFrames" : [
+    192,
+    384,
+    512,
+    128,
+    512,
+    960,
+    128,
+    256,
+    480,
+    384
+  ],
+  "packets" : 6832,
+  "peakStarts" : [
+    33.450000000000003
+  ],
+  "sampleMs" : {
+    "count" : 3660,
+    "maxAbsoluteMs" : 0.039,
+    "medianAbsoluteMs" : 0.0030000000000000001,
+    "p95AbsoluteMs" : 0.0040000000000000001,
+    "signedMeanMs" : 0.0030000000000000001,
+    "signedMedianMs" : 0.0030000000000000001
+  },
+  "seed" : 2213877,
+  "sessionPublishMs" : {
+    "count" : 6832,
+    "maxAbsoluteMs" : 0.40300000000000002,
+    "medianAbsoluteMs" : 0.012,
+    "p95AbsoluteMs" : 0.059999999999999998,
+    "signedMeanMs" : 0.017000000000000001,
+    "signedMedianMs" : 0.012
+  },
+  "source" : "injected synthetic TapPacket timestamps, no HAL, display or speaker",
+  "staleInputFallsIdle" : true,
+  "virtualDeliveryJitterMs" : [
+    1,
+    9
+  ],
+  "voicesObserved" : [
+    "crash",
+    "hat",
+    "kick",
+    "openHat",
+    "snare",
+    "tomHigh",
+    "tomLow"
+  ]
+}

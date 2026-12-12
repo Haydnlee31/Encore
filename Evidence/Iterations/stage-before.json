@@ -1,0 +1,109 @@
+{
+  "audience" : {
+    "density0" : {
+      "insideDeckProxy" : 0,
+      "occupiedPhaseBinsOf32" : 0,
+      "participation" : null,
+      "rear" : 0,
+      "total" : 0,
+      "waveDelaySeconds" : {
+        "count" : 0,
+        "maxAbsoluteMs" : null,
+        "medianAbsoluteMs" : null,
+        "p95AbsoluteMs" : null,
+        "signedMeanMs" : null,
+        "signedMedianMs" : null
+      }
+    },
+    "density1" : {
+      "insideDeckProxy" : 3,
+      "occupiedPhaseBinsOf32" : 28,
+      "participation" : 0.85699999999999998,
+      "rear" : 6253,
+      "total" : 6488,
+      "waveDelaySeconds" : {
+        "count" : 5562,
+        "maxAbsoluteMs" : 1209.569,
+        "medianAbsoluteMs" : 737.22799999999995,
+        "p95AbsoluteMs" : 1096.8109999999999,
+        "signedMeanMs" : 690.93499999999995,
+        "signedMedianMs" : 737.22799999999995
+      }
+    },
+    "density2" : {
+      "insideDeckProxy" : 5,
+      "occupiedPhaseBinsOf32" : 28,
+      "participation" : 0.85399999999999998,
+      "rear" : 9098,
+      "total" : 9333,
+      "waveDelaySeconds" : {
+        "count" : 7975,
+        "maxAbsoluteMs" : 1213.422,
+        "medianAbsoluteMs" : 742.36099999999999,
+        "p95AbsoluteMs" : 1098.0429999999999,
+        "signedMeanMs" : 697.822,
+        "signedMedianMs" : 742.36099999999999
+      }
+    }
+  },
+  "camera" : {
+    "closestBox" : "catTail",
+    "closestSecond" : 31.649999999999999,
+    "croppedTips" : 0,
+    "frames" : 985,
+    "interruptionsReturned" : 90,
+    "maxAngularDegreesPerFrame" : 3.343,
+    "maxDeltaSpeed" : 0.43099999999999999,
+    "maxInterruptedStep" : 0.122,
+    "maxSpeed" : 7.7350000000000003,
+    "minClearanceMM" : 0,
+    "postTravelTipChecks" : 1158,
+    "starts" : [
+      12.909000000000001,
+      29.908000000000001
+    ],
+    "within74mm" : 15
+  },
+  "replay" : {
+    "checkpoints" : [
+      0.69999999999999996,
+      1.45,
+      7.4000000000000004,
+      8.9000000000000004,
+      16.5,
+      20.949999999999999,
+      21.399999999999999,
+      25.5,
+      32.5,
+      33.399999999999999,
+      33.700000000000003,
+      34.100000000000001,
+      34.899999999999999,
+      40.399999999999999,
+      46.399999999999999,
+      51.399999999999999,
+      59.799999999999997
+    ],
+    "matchingHashes" : 170,
+    "sha256" : [
+      "6b315167c37321d6e128a776f57d4a376a50d29293920fc7ad1d3aac016ff758",
+      "504f392aa782bd4d8040be21943fe249fdf53cf67ffb912bd885502f74105905",
+      "e49424fc8df07c4641453cc918af4f17b8ee1808f37585cfe2a3f5b2c498a050",
+      "0f69f8faf962bcc35619d81b39f90e8a561cbe8794a5b25c6ee95eacf8509765",
+      "d39fd5594c054cec376c20615c43ab74dfbbabd964eb54cd8c43eda02cd97631",
+      "fb9bb7fcf0912ef4fa594fe66b4e2f06fab275221344bb48e5b4a85414846979",
+      "2334ff2df02ad854a154be206d38ba62531fe89aedb41af146a0b926d5bbb11e",
+      "566535dc831f50fca6cd6a533916e6513905b2ac1507fd1e81d82e34a6b148bf",
+      "2155959a547262f59d41c1ebaf3e4fbfa6eb9628ddacff3a320e7af3b589bd1b",
+      "4420ae382adeecd9870b4e9d1ec48130a83086b680682270936edd6e2d5d2455",
+      "4e4d2f5853366ad11048ff5d0e25df47c1b957ad35e634f2c432883fef1cd80d",
+      "2e2a747573009639fc76c89c61d560a0bafb78cf57810cfe0da5059d067242aa",
+      "e30764e608df57b6640161a077b1cf582f90771a7894081456b1b89b53ef8a90",
+      "02c8180688b64947cafdf75e698d0ffd6396e371859ea9d635c7f4708a4aa48a",
+      "99c5564c98dcef394dbaa4e8c52121aab64cc672b455c37df1e64f7738752f9b",
+      "02cce1ed302e752d635a36950f35e2beaa05ff1c8f4d617a58405071b6b38db8",
+      "3bc659249a8f31dacb9369773895bae383c80173a81f11704b654266f81c3205"
+    ]
+  },
+  "seed" : 21465
+}

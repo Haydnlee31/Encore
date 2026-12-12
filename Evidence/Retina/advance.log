@@ -1,0 +1,29 @@
+0.000 · idle
+1.273 · intimate
+4.285 · groove
+10.143 · rising
+20.846 · breakdown
+22.112 · groove
+29.286 · rising
+30s RSS 87.2 MiB · ahead 3.85 · history 33.62 · 1767 frames
+33.300 · peak
+50.697 · breakdown
+51.483 · intimate
+53.959 · breakdown
+55.296 · recovery
+58.039 · idle
+60s RSS 81.1 MiB · ahead 3.81 · history 63.68 · 3565 frames
+Smoke (1664.0, 1000.0) · Last notes at 61.99999783327803 · 3663 frames · 0 missed · 0 unavailable
+Draw interval ms n=3662 mean=16.927 p50=16.660 p95=20.062 p99=33.311 max=173.240
+Schedule ms n=3663 mean=0.044 p50=0.029 p95=0.056 p99=0.085 max=39.105
+CPU encode ms n=3663 mean=0.409 p50=0.371 p95=0.735 p99=0.950 max=1.736
+GPU ms n=3663 mean=13.773 p50=13.555 p95=17.474 p99=21.960 max=32.162
+Presented 3661 · zero or stale timestamp 1
+Present interval ms n=3660 mean=16.921 p50=16.666 p95=16.667 p99=33.333 max=199.997
+Frame start to present ms n=3661 mean=75.728 p50=73.978 p95=80.831 p99=82.210 max=108.302
+Absolute local display prediction error ms n=3630 mean=3.612 p50=0.651 p95=9.157 p99=52.556 max=90.196
+Window visible to compositor: true · scale 2.0
+62.15 s elapsed · 6.99% of one CPU · peak 93.6 MiB · final 86.0 MiB
+Buffered history max 63.684 s · ahead min 2.381 max 4.056 s · 0 frames <200 ms ahead
+Last decode + direction per observed advance ms n=38 mean=0.350 p50=0.277 p95=0.731 p99=1.050 max=1.131
+Inspection · 0 playlist loads · 0 reprises · 0 checks · 0 failures

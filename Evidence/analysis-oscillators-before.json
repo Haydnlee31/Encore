@@ -1,0 +1,7 @@
+{
+  "conditions": "Before the crest-envelope correction. 31 through 82 Hz, 8 phases per frequency; same cases as oscillatorSweep.",
+  "32000": {"pairs": 416, "sustainedWithHits": 254, "burstsWithoutExactlyOneKick": 55},
+  "44100": {"pairs": 416, "sustainedWithHits": 186, "burstsWithoutExactlyOneKick": 56},
+  "48000": {"pairs": 416, "sustainedWithHits": 194, "burstsWithoutExactlyOneKick": 69},
+  "96000": {"pairs": 416, "sustainedWithHits": 194, "burstsWithoutExactlyOneKick": 69}
+}

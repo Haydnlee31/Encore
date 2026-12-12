@@ -1,0 +1,41 @@
+#!/bin/zsh
+set -euo pipefail
+cd "${0:A:h:h}"
+binary=dist/ENCORE.app/Contents/MacOS/Encore
+if [[ ! -x "$binary" ]]; then scripts/build; fi
+if [[ -n ${FFMPEG:-} ]]; then
+  encoder=$FFMPEG
+elif (( $+commands[ffmpeg] )); then
+  encoder=$commands[ffmpeg]
+else
+  encoder=$(PYTHONPATH=".work/tools/ffmpeg:${PYTHONPATH:-}" python3 -c 'import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())')
+fi
+mkdir -p Evidence/Film .work/film
+take() {
+  local title=$1 audio=$2 begin=$3 finish=$4 sampleHz=$5 framesHz=$6
+  shift 6
+  local count=$(( (finish - begin) * sampleHz ))
+  local -a mix
+  if [[ $audio == silent ]]; then
+    mix=(-an)
+  else
+    mix=(-ss "$begin" -t "$((finish - begin))" -i "Resources/$audio.wav" -c:a aac -b:a 256k)
+  fi
+  echo "Filming $title · $count samples"
+  "$binary" --raw --bench "$count" --from "$begin" --to "$finish" --width 1280 --height 720 "$@" \
+    | "$encoder" -hide_banner -loglevel warning -y -f rawvideo -pix_fmt bgra -s 1280x720 -r "$framesHz" -i pipe:0 \
+        "${mix[@]}" -c:v libx264 -preset fast -threads 4 -crf 18 -maxrate 6000k -bufsize 8600k \
+        -vf scale=out_color_matrix=bt709 -pix_fmt yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 \
+        -movflags +faststart -metadata title="ENCORE · $title · offline Metal render" \
+        -metadata comment="Original score and animation. Not a recording of live input." ".work/film/$title.mp4"
+  mv ".work/film/$title.mp4" "Evidence/Film/$title.mp4"
+}
+showcase() { take Last-Light Soundcheck 0 61 60 60; }
+tracking() { take Thread-the-Needle Soundcheck 12 37 60 60 --options 127; }
+rooftop() { take After-Rain AfterRain 0 46 30 30 --nocturne; }
+study() { take At-the-Kit silent 31 34 120 30 --shot side --contacts; }
+case ${1:-all} in
+  showcase|tracking|rooftop|study) "$1" ;;
+  all) showcase; tracking; rooftop; study ;;
+  *) echo 'Usage: scripts/film [showcase|tracking|rooftop|study|all]' >&2; exit 1 ;;
+esac
